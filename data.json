@@ -20468,6 +20468,164 @@
       },
       "ts": 1797118142.016279,
       "collage": "collages\\37d1dcdf-8a02-4157-9869-86e449d01f06.webp"
+    },
+    {
+      "id": "8879a373-6887-42ae-9bb2-8e84a4681fa3",
+      "text": "Kevin De Bruyne (4th Belgium) surpasses Sargis Hovsepyan, Peter Jehle and Simon Kjær and reaches Xavi, Andreas Isaksson, Sebastian Larsson, Teemu Pukki and Harry Kane as 46th UEFA, 148th global player with 133 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Kevin De Bruyne",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 133,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Sargis Hovsepyan",
+                "pais": "Armenia"
+              },
+              {
+                "nom": "Peter Jehle",
+                "pais": "Liechtenstein"
+              },
+              {
+                "nom": "Simon Kjær",
+                "pais": "Denmark"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Xavi",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Andreas Isaksson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Sebastian Larsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Teemu Pukki",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Harry Kane",
+                "pais": "England"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 46,
+        "rank_global": 148,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118212.025095,
+      "collage": "collages\\8879a373-6887-42ae-9bb2-8e84a4681fa3.webp"
+    },
+    {
+      "id": "3d0967be-670c-42a6-be8e-c5d1a2ce35fd",
+      "text": "Hakan Çalhanoğlu (2nd Turkey) surpasses Viktor Onopko, Martin Stocklasa, Philipp Lahm, Răzvan Raț, Birkir Bjarnason and Memphis Depay and reaches Björn Nordqvist, Kristen Viikmäe, Stipe Pletikosa, Steven Gerrard, Xabi Alonso, Raio Piiroja, Dmitri Kruglov, Sergei Zenjov, Toni Kroos, Nicolas Hasler and Kylian Mbappé as 116th UEFA, 333rd global player with 114 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Hakan Çalhanoğlu",
+        "pais": "Turkey",
+        "confederacio": "UEFA",
+        "valor": 114,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Viktor Onopko",
+                "pais": "CIS"
+              },
+              {
+                "nom": "Martin Stocklasa",
+                "pais": "Liechtenstein"
+              },
+              {
+                "nom": "Philipp Lahm",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Răzvan Raț",
+                "pais": "Romania"
+              },
+              {
+                "nom": "Birkir Bjarnason",
+                "pais": "Iceland"
+              },
+              {
+                "nom": "Memphis Depay",
+                "pais": "Netherlands"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Björn Nordqvist",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Kristen Viikmäe",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Stipe Pletikosa",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Steven Gerrard",
+                "pais": "England"
+              },
+              {
+                "nom": "Xabi Alonso",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Raio Piiroja",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Dmitri Kruglov",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Sergei Zenjov",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Toni Kroos",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Nicolas Hasler",
+                "pais": "Liechtenstein"
+              },
+              {
+                "nom": "Kylian Mbappé",
+                "pais": "France"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 116,
+        "rank_global": 333,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118212.547168,
+      "collage": "collages\\3d0967be-670c-42a6-be8e-c5d1a2ce35fd.webp"
     }
   ],
   "baseline": {
@@ -20755,7 +20913,7 @@
         "alias": "Kevin De Bruyne",
         "pais": "Belgium",
         "confederacio": "UEFA",
-        "valor": 132,
+        "valor": 133,
         "inici": "2010",
         "final": "2026",
         "actiu": true
@@ -21071,7 +21229,7 @@
         "alias": "Hakan Çalhanoğlu",
         "pais": "Turkey",
         "confederacio": "UEFA",
-        "valor": 113,
+        "valor": 114,
         "inici": "2013",
         "final": "2026",
         "actiu": true,

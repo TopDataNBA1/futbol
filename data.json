@@ -13488,6 +13488,311 @@
       },
       "ts": 1797115505.192097,
       "collage": "collages\\f83c144d-8219-4228-b37e-3e4ac63b9878.webp"
+    },
+    {
+      "id": "b27d4470-c178-4aa6-8872-34bddcad6981",
+      "text": "211th international cap for Lionel Messi. 1st Argentina, 1st CONMEBOL, 2nd global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Lionel Messi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 211,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 1,
+        "rank_global": 2,
+        "ambit": "cap"
+      },
+      "ts": 1797115534.888342,
+      "collage": "collages\\b27d4470-c178-4aa6-8872-34bddcad6981.webp"
+    },
+    {
+      "id": "173ca104-b3cf-4a34-9a39-254d1e0b7776",
+      "text": "Ricardo Rodriguez (2nd Switzerland) surpasses Lothar Matthäus and reaches Christian Eriksen as 14th UEFA, 48th global player with 151 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ricardo Rodriguez",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 151,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Lothar Matthäus",
+                "pais": "West Germany"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Christian Eriksen",
+                "pais": "Denmark"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 14,
+        "rank_global": 48,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115535.097272,
+      "collage": "collages\\173ca104-b3cf-4a34-9a39-254d1e0b7776.webp"
+    },
+    {
+      "id": "03cb0f0b-a364-426b-ac7f-08c29553d8fb",
+      "text": "Remo Freuler (8th Switzerland) surpasses Ulf Kirsten, Rúnar Kristinsson, Henning Berg, Dario Šimić, Angelos Basinas, Goce Sedloski, Igors Stepanovs, Damien Duff, Carles Puyol, Arda Turan, Roderick Briffa, Ruslan Rotan, Bojan Jokić, Alexandru Epureanu, Aleksandar Dragović, Grzegorz Krychowiak, Taijo Teniste, Matteo Vitaioli, Lars Gerson, Jóan Símun Edmundsson and Virgil van Dijk and reaches Oleg Blokhin, László Bölöni, Thomas Häßler, Joe Brincat, Phillip Cocu, Levan Kobiashvili, Alyaksandr Kulchy, Thomas Sørensen, Vasiliy Berezutskiy, Yossi Benayoun, Boštjan Cesar, Emre Belözoğlu, Vasilis Torosidis, Daniel da Mota, Saulius Mikoliūnas, Jaba Kankava and Kamil Grosicki as 239th UEFA, 626th global player with 101 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Remo Freuler",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 101,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Ulf Kirsten",
+                "pais": "East Germany"
+              },
+              {
+                "nom": "Rúnar Kristinsson",
+                "pais": "Iceland"
+              },
+              {
+                "nom": "Henning Berg",
+                "pais": "Norway"
+              },
+              {
+                "nom": "Dario Šimić",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Angelos Basinas",
+                "pais": "Greece"
+              },
+              {
+                "nom": "Goce Sedloski",
+                "pais": "North Macedonia"
+              },
+              {
+                "nom": "Igors Stepanovs",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Damien Duff",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "Carles Puyol",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Arda Turan",
+                "pais": "Turkey"
+              },
+              {
+                "nom": "Roderick Briffa",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Ruslan Rotan",
+                "pais": "Ukraine"
+              },
+              {
+                "nom": "Bojan Jokić",
+                "pais": "Slovenia"
+              },
+              {
+                "nom": "Alexandru Epureanu",
+                "pais": "Moldova"
+              },
+              {
+                "nom": "Aleksandar Dragović",
+                "pais": "Austria"
+              },
+              {
+                "nom": "Grzegorz Krychowiak",
+                "pais": "Poland"
+              },
+              {
+                "nom": "Taijo Teniste",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Matteo Vitaioli",
+                "pais": "San Marino"
+              },
+              {
+                "nom": "Lars Gerson",
+                "pais": "Luxembourg"
+              },
+              {
+                "nom": "Jóan Símun Edmundsson",
+                "pais": "Faroe Islands"
+              },
+              {
+                "nom": "Virgil van Dijk",
+                "pais": "Netherlands"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Oleg Blokhin",
+                "pais": "Soviet Union"
+              },
+              {
+                "nom": "László Bölöni",
+                "pais": "Romania"
+              },
+              {
+                "nom": "Thomas Häßler",
+                "pais": "West Germany"
+              },
+              {
+                "nom": "Joe Brincat",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Phillip Cocu",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Levan Kobiashvili",
+                "pais": "Georgia"
+              },
+              {
+                "nom": "Alyaksandr Kulchy",
+                "pais": "Belarus"
+              },
+              {
+                "nom": "Thomas Sørensen",
+                "pais": "Denmark"
+              },
+              {
+                "nom": "Vasiliy Berezutskiy",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Yossi Benayoun",
+                "pais": "Israel"
+              },
+              {
+                "nom": "Boštjan Cesar",
+                "pais": "Slovenia"
+              },
+              {
+                "nom": "Emre Belözoğlu",
+                "pais": "Turkey"
+              },
+              {
+                "nom": "Vasilis Torosidis",
+                "pais": "Greece"
+              },
+              {
+                "nom": "Daniel da Mota",
+                "pais": "Luxembourg"
+              },
+              {
+                "nom": "Saulius Mikoliūnas",
+                "pais": "Lithuania"
+              },
+              {
+                "nom": "Jaba Kankava",
+                "pais": "Georgia"
+              },
+              {
+                "nom": "Kamil Grosicki",
+                "pais": "Poland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 8,
+        "rank_confederacio": 239,
+        "rank_global": 626,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115535.328059,
+      "collage": "collages\\03cb0f0b-a364-426b-ac7f-08c29553d8fb.webp"
+    },
+    {
+      "id": "5b89c7e5-f37a-4c5f-9492-31f679bbc7d2",
+      "text": "Granit Xhaka (1st Switzerland) surpasses Edin Džeko as 12th UEFA, 44th global player with 153 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Granit Xhaka",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 153,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Edin Džeko",
+                "pais": "Bosnia and Herzegovina"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 12,
+        "rank_global": 44,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115535.619961,
+      "collage": "collages\\5b89c7e5-f37a-4c5f-9492-31f679bbc7d2.webp"
+    },
+    {
+      "id": "9218e883-7dad-4a0e-826d-ba409dcf23a0",
+      "text": "Nicolás Otamendi (5th Argentina) surpasses Cafu and reaches Luis Suárez and Tomás Rincón as 13th CONMEBOL, 82nd global player with 143 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Nicolás Otamendi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 143,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Cafu",
+                "pais": "Brazil"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Luis Suárez",
+                "pais": "Uruguay"
+              },
+              {
+                "nom": "Tomás Rincón",
+                "pais": "Venezuela"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 13,
+        "rank_global": 82,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115536.288723,
+      "collage": "collages\\9218e883-7dad-4a0e-826d-ba409dcf23a0.webp"
     }
   ],
   "baseline": {
@@ -13883,7 +14188,7 @@
         "alias": "Ricardo Rodriguez",
         "pais": "Switzerland",
         "confederacio": "UEFA",
-        "valor": 150,
+        "valor": 151,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -14063,7 +14368,7 @@
         "alias": "Nicolás Otamendi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 142,
+        "valor": 143,
         "inici": "2009",
         "final": "2026",
         "actiu": false
@@ -14072,7 +14377,7 @@
         "alias": "Lionel Messi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 210,
+        "valor": 211,
         "inici": "2005",
         "final": "2026",
         "actiu": true
@@ -14221,7 +14526,7 @@
         "alias": "Remo Freuler",
         "pais": "Switzerland",
         "confederacio": "UEFA",
-        "valor": 100,
+        "valor": 101,
         "inici": "2017",
         "final": "2026",
         "actiu": true,
@@ -14246,6 +14551,16 @@
         "final": "2009",
         "actiu": false,
         "ultim_partit": "2009-08-12"
+      },
+      "Granit Xhaka": {
+        "alias": "Granit Xhaka",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 153,
+        "inici": "2011",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-07-11"
       }
     },
     "Gols": {

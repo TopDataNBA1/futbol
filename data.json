@@ -17892,6 +17892,38 @@
       },
       "ts": 1797116808.693977,
       "collage": "collages\\43787fc5-ea61-47a7-9f05-f1039aad1bd6.webp"
+    },
+    {
+      "id": "666f2211-24d6-465e-a7ed-066e8deee6f0",
+      "text": "Christian Eriksen (1st Denmark) reaches Edin Džeko and Ricardo Rodriguez as 12th UEFA, 44th global player with 153 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Christian Eriksen",
+        "pais": "Denmark",
+        "confederacio": "UEFA",
+        "valor": 153,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Edin Džeko",
+                "pais": "Bosnia and Herzegovina"
+              },
+              {
+                "nom": "Ricardo Rodriguez",
+                "pais": "Switzerland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 12,
+        "rank_global": 44,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116844.403341,
+      "collage": "collages\\666f2211-24d6-465e-a7ed-066e8deee6f0.webp"
     }
   ],
   "baseline": {
@@ -18915,7 +18947,7 @@
         "alias": "Christian Eriksen",
         "pais": "Denmark",
         "confederacio": "UEFA",
-        "valor": 152,
+        "valor": 153,
         "inici": "2010",
         "final": "2026",
         "actiu": false,

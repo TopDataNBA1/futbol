@@ -17480,6 +17480,99 @@
       },
       "ts": 1797116621.014214,
       "collage": "collages\\32b735b1-e957-434c-9ff8-5aee9407401b.webp"
+    },
+    {
+      "id": "8acd4f75-539a-4736-9e7c-92d9aef0f6b1",
+      "text": "Edson Álvarez reaches Héctor Herrera as 18th Mexico, 69th CONCACAF, 512th global player with 105 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Edson Álvarez",
+        "pais": "Mexico",
+        "confederacio": "CONCACAF",
+        "valor": 105,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Héctor Herrera",
+                "pais": "Mexico"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 18,
+        "rank_confederacio": 69,
+        "rank_global": 512,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116655.056825,
+      "collage": "collages\\8acd4f75-539a-4736-9e7c-92d9aef0f6b1.webp"
+    },
+    {
+      "id": "29d9fb8e-e93f-40f5-80cf-9124ccbf5569",
+      "text": "Guillermo Ochoa (3rd Mexico, 8th CONCACAF) reaches Granit Xhaka as 42nd global player with 155 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Guillermo Ochoa",
+        "pais": "Mexico",
+        "confederacio": "CONCACAF",
+        "valor": 155,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Granit Xhaka",
+                "pais": "Switzerland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 8,
+        "rank_global": 42,
+        "ambit": "global"
+      },
+      "ts": 1797116655.508683,
+      "collage": "collages\\29d9fb8e-e93f-40f5-80cf-9124ccbf5569.webp"
+    },
+    {
+      "id": "f8121442-6d88-4ba7-9c81-eb28eddc3101",
+      "text": "Jesús Gallardo surpasses Raúl Jiménez and reaches Héctor Moreno as 7th Mexico, 25th CONCACAF, 156th global player with 132 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Jesús Gallardo",
+        "pais": "Mexico",
+        "confederacio": "CONCACAF",
+        "valor": 132,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Raúl Jiménez",
+                "pais": "Mexico"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Héctor Moreno",
+                "pais": "Mexico"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 7,
+        "rank_confederacio": 25,
+        "rank_global": 156,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116655.749595,
+      "collage": "collages\\f8121442-6d88-4ba7-9c81-eb28eddc3101.webp"
     }
   ],
   "baseline": {
@@ -17902,7 +17995,7 @@
         "alias": "Jesús Gallardo",
         "pais": "Mexico",
         "confederacio": "CONCACAF",
-        "valor": 131,
+        "valor": 132,
         "inici": "2016",
         "final": "2026",
         "actiu": true
@@ -18293,7 +18386,7 @@
         "alias": "Edson Álvarez",
         "pais": "Mexico",
         "confederacio": "CONCACAF",
-        "valor": 104,
+        "valor": 105,
         "inici": "2017",
         "final": "2026",
         "actiu": true,
@@ -18488,6 +18581,16 @@
         "final": "2026",
         "actiu": false,
         "ultim_partit": "2026-06-29"
+      },
+      "Guillermo Ochoa": {
+        "alias": "Guillermo Ochoa",
+        "pais": "Mexico",
+        "confederacio": "CONCACAF",
+        "valor": 155,
+        "inici": "2005",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-06-24"
       }
     },
     "Gols": {

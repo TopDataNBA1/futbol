@@ -17956,6 +17956,222 @@
       },
       "ts": 1797116889.687116,
       "collage": "collages\\c66bb427-66fa-472a-8d91-1512a83b6b3d.webp"
+    },
+    {
+      "id": "d42142bf-41b0-465c-9921-7d5740e69da8",
+      "text": "Piotr Zieliński (2nd Poland) surpasses Björn Nordqvist, Kristen Viikmäe, Stipe Pletikosa, Steven Gerrard, Xabi Alonso, Raio Piiroja, Dmitri Kruglov, Sergei Zenjov, Toni Kroos and Nicolas Hasler and reaches Gheorghe Popescu, David Beckham, Andrejs Rubins and Miralem Pjanić as 111th UEFA, 319th global player with 115 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Piotr Zieliński",
+        "pais": "Poland",
+        "confederacio": "UEFA",
+        "valor": 115,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Björn Nordqvist",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Kristen Viikmäe",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Stipe Pletikosa",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Steven Gerrard",
+                "pais": "England"
+              },
+              {
+                "nom": "Xabi Alonso",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Raio Piiroja",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Dmitri Kruglov",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Sergei Zenjov",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Toni Kroos",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Nicolas Hasler",
+                "pais": "Liechtenstein"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Gheorghe Popescu",
+                "pais": "Romania"
+              },
+              {
+                "nom": "David Beckham",
+                "pais": "England"
+              },
+              {
+                "nom": "Andrejs Rubins",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Miralem Pjanić",
+                "pais": "Bosnia and Herzegovina"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 111,
+        "rank_global": 319,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116936.238904,
+      "collage": "collages\\d42142bf-41b0-465c-9921-7d5740e69da8.webp"
+    },
+    {
+      "id": "1cbe9a40-339f-4dd7-97b6-609381627c6d",
+      "text": "173rd international cap for Robert Lewandowski. 1st Poland, 5th UEFA, 16th global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Robert Lewandowski",
+        "pais": "Poland",
+        "confederacio": "UEFA",
+        "valor": 173,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 5,
+        "rank_global": 16,
+        "ambit": "cap"
+      },
+      "ts": 1797116936.599694,
+      "collage": "collages\\1cbe9a40-339f-4dd7-97b6-609381627c6d.webp"
+    },
+    {
+      "id": "71d7c1a9-fb29-4603-83ff-6156781a09c8",
+      "text": "Elseid Hysaj (1st Albania) surpasses Billy Wright, Jürgen Kohler, Mihails Zemļinskis, Sami Hyypiä, Jonatan Johansson, Stiliyan Petrov, Josip Šimunić, Tomáš Rosický, Branislav Ivanović, Yuri Zhirkov, Domagoj Vida and Ben Davies and reaches Bobby Charlton, Imants Bleidelis, Henrik Larsson, Giovanni van Bronckhorst, Frank Lampard, Óscar Sonejee, Joel Lindpere, Aleksandr Dmitrijev and Ivan Rakitić as 180th UEFA, 493rd global player with 106 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Elseid Hysaj",
+        "pais": "Albania",
+        "confederacio": "UEFA",
+        "valor": 106,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Billy Wright",
+                "pais": "England"
+              },
+              {
+                "nom": "Jürgen Kohler",
+                "pais": "West Germany"
+              },
+              {
+                "nom": "Mihails Zemļinskis",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Sami Hyypiä",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Jonatan Johansson",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Stiliyan Petrov",
+                "pais": "Bulgaria"
+              },
+              {
+                "nom": "Josip Šimunić",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Tomáš Rosický",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "Branislav Ivanović",
+                "pais": "Serbia and Montenegro"
+              },
+              {
+                "nom": "Yuri Zhirkov",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Domagoj Vida",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Ben Davies",
+                "pais": "Wales"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Bobby Charlton",
+                "pais": "England"
+              },
+              {
+                "nom": "Imants Bleidelis",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Henrik Larsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Giovanni van Bronckhorst",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Frank Lampard",
+                "pais": "England"
+              },
+              {
+                "nom": "Óscar Sonejee",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Joel Lindpere",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Aleksandr Dmitrijev",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Ivan Rakitić",
+                "pais": "Croatia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 180,
+        "rank_global": 493,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116936.839173,
+      "collage": "collages\\71d7c1a9-fb29-4603-83ff-6156781a09c8.webp"
     }
   ],
   "baseline": {
@@ -18216,7 +18432,7 @@
         "alias": "Robert Lewandowski",
         "pais": "Poland",
         "confederacio": "UEFA",
-        "valor": 172,
+        "valor": 173,
         "inici": "2008",
         "final": "2026",
         "actiu": true
@@ -18270,7 +18486,7 @@
         "alias": "Piotr Zieliński",
         "pais": "Poland",
         "confederacio": "UEFA",
-        "valor": 114,
+        "valor": 115,
         "inici": "2013",
         "final": "2026",
         "actiu": true
@@ -18405,7 +18621,7 @@
         "alias": "Elseid Hysaj",
         "pais": "Albania",
         "confederacio": "UEFA",
-        "valor": 105,
+        "valor": 106,
         "inici": "2013",
         "final": "2026",
         "actiu": true

@@ -14791,6 +14791,165 @@
       },
       "ts": 1797115791.441292,
       "collage": "collages\\5f27d66d-c6ba-452f-b47d-26bd239f1feb.webp"
+    },
+    {
+      "id": "8849878f-f73c-451f-990d-08bb01a13aa0",
+      "text": "Jesús Gallardo surpasses Jorge Campos and Raúl Jiménez as 8th Mexico, 26th CONCACAF, 160th global player with 131 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Jesús Gallardo",
+        "pais": "Mexico",
+        "confederacio": "CONCACAF",
+        "valor": 131,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Jorge Campos",
+                "pais": "Mexico"
+              },
+              {
+                "nom": "Raúl Jiménez",
+                "pais": "Mexico"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 8,
+        "rank_confederacio": 26,
+        "rank_global": 160,
+        "ambit": "compatriota"
+      },
+      "ts": 1797115824.275923,
+      "collage": "collages\\8849878f-f73c-451f-990d-08bb01a13aa0.webp"
+    },
+    {
+      "id": "08c4355b-971f-4f84-aead-9e73d75cff63",
+      "text": "Raúl Jiménez surpasses Jorge Campos and reaches Jesús Gallardo as 8th Mexico, 26th CONCACAF, 160th global player with 131 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Raúl Jiménez",
+        "pais": "Mexico",
+        "confederacio": "CONCACAF",
+        "valor": 131,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Jorge Campos",
+                "pais": "Mexico"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Jesús Gallardo",
+                "pais": "Mexico"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 8,
+        "rank_confederacio": 26,
+        "rank_global": 160,
+        "ambit": "compatriota"
+      },
+      "ts": 1797115824.533837,
+      "collage": "collages\\08c4355b-971f-4f84-aead-9e73d75cff63.webp"
+    },
+    {
+      "id": "1f87d712-a754-4cfe-aac3-9be27421dd12",
+      "text": "Harry Kane (1st England) surpasses Ragnar Klavan and Guram Kashia and reaches Edwin van der Sar, Lukas Podolski and Kevin De Bruyne as 56th UEFA, 171st global player with 130 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Harry Kane",
+        "pais": "England",
+        "confederacio": "UEFA",
+        "valor": 130,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Ragnar Klavan",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Guram Kashia",
+                "pais": "Georgia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Edwin van der Sar",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Lukas Podolski",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Kevin De Bruyne",
+                "pais": "Belgium"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 56,
+        "rank_global": 171,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115824.811745,
+      "collage": "collages\\1f87d712-a754-4cfe-aac3-9be27421dd12.webp"
+    },
+    {
+      "id": "dc136088-6f68-469c-ad71-ee9c556865ea",
+      "text": "Edson Álvarez (19th Mexico) surpasses Michael Umaña and Felipe Baloy and reaches Gustavo Cabrera as 72nd CONCACAF, 540th global player with 104 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Edson Álvarez",
+        "pais": "Mexico",
+        "confederacio": "CONCACAF",
+        "valor": 104,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Michael Umaña",
+                "pais": "Costa Rica"
+              },
+              {
+                "nom": "Felipe Baloy",
+                "pais": "Panama"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Gustavo Cabrera",
+                "pais": "Guatemala"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 19,
+        "rank_confederacio": 72,
+        "rank_global": 540,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115825.276367,
+      "collage": "collages\\dc136088-6f68-469c-ad71-ee9c556865ea.webp"
     }
   ],
   "baseline": {
@@ -15213,7 +15372,7 @@
         "alias": "Jesús Gallardo",
         "pais": "Mexico",
         "confederacio": "CONCACAF",
-        "valor": 130,
+        "valor": 131,
         "inici": "2016",
         "final": "2026",
         "actiu": true
@@ -15222,7 +15381,7 @@
         "alias": "Harry Kane",
         "pais": "England",
         "confederacio": "UEFA",
-        "valor": 129,
+        "valor": 130,
         "inici": "2015",
         "final": "2026",
         "actiu": true
@@ -15589,6 +15748,26 @@
         "final": "2026",
         "actiu": false,
         "ultim_partit": "2026-07-07"
+      },
+      "Raúl Jiménez": {
+        "alias": "Raúl Jiménez",
+        "pais": "Mexico",
+        "confederacio": "CONCACAF",
+        "valor": 131,
+        "inici": "2013",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-07-05"
+      },
+      "Edson Álvarez": {
+        "alias": "Edson Álvarez",
+        "pais": "Mexico",
+        "confederacio": "CONCACAF",
+        "valor": 104,
+        "inici": "2017",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-07-05"
       }
     },
     "Gols": {

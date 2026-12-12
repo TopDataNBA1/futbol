@@ -20332,6 +20332,142 @@
       },
       "ts": 1797118104.343898,
       "collage": "collages\\ffb7651d-70a4-4b9d-b35a-62beb469b4ea.webp"
+    },
+    {
+      "id": "30245785-f4c4-431e-97bf-6c2e2443600a",
+      "text": "Harry Kane (1st England) surpasses Sargis Hovsepyan, Peter Jehle, Simon Kjær and Kevin De Bruyne and reaches Xavi, Andreas Isaksson, Sebastian Larsson and Teemu Pukki as 46th UEFA, 148th global player with 133 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Harry Kane",
+        "pais": "England",
+        "confederacio": "UEFA",
+        "valor": 133,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Sargis Hovsepyan",
+                "pais": "Armenia"
+              },
+              {
+                "nom": "Peter Jehle",
+                "pais": "Liechtenstein"
+              },
+              {
+                "nom": "Simon Kjær",
+                "pais": "Denmark"
+              },
+              {
+                "nom": "Kevin De Bruyne",
+                "pais": "Belgium"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Xavi",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Andreas Isaksson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Sebastian Larsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Teemu Pukki",
+                "pais": "Finland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 46,
+        "rank_global": 148,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118141.048827,
+      "collage": "collages\\30245785-f4c4-431e-97bf-6c2e2443600a.webp"
+    },
+    {
+      "id": "f2b900c4-db83-4cdb-bf52-0a30b23a38e0",
+      "text": "Mateo Kovačić (4th Croatia) surpasses Gheorghe Hagi, Petr Čech and Marc Pujol and reaches Peter Shilton, Mario Frick, David Silva and Xherdan Shaqiri as 74th UEFA, 215th global player with 125 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Mateo Kovačić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 125,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Gheorghe Hagi",
+                "pais": "Romania"
+              },
+              {
+                "nom": "Petr Čech",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "Marc Pujol",
+                "pais": "Andorra"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Peter Shilton",
+                "pais": "England"
+              },
+              {
+                "nom": "Mario Frick",
+                "pais": "Liechtenstein"
+              },
+              {
+                "nom": "David Silva",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Xherdan Shaqiri",
+                "pais": "Switzerland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 74,
+        "rank_global": 215,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118141.372494,
+      "collage": "collages\\f2b900c4-db83-4cdb-bf52-0a30b23a38e0.webp"
+    },
+    {
+      "id": "37d1dcdf-8a02-4157-9869-86e449d01f06",
+      "text": "211th international cap for Luka Modrić. 1st Croatia, 2nd UEFA, 2nd global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Luka Modrić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 211,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 2,
+        "rank_global": 2,
+        "ambit": "cap"
+      },
+      "ts": 1797118142.016279,
+      "collage": "collages\\37d1dcdf-8a02-4157-9869-86e449d01f06.webp"
     }
   ],
   "baseline": {
@@ -20709,7 +20845,7 @@
         "alias": "Luka Modrić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 210,
+        "valor": 211,
         "inici": "2006",
         "final": "2026",
         "actiu": true
@@ -20763,7 +20899,7 @@
         "alias": "Harry Kane",
         "pais": "England",
         "confederacio": "UEFA",
-        "valor": 132,
+        "valor": 133,
         "inici": "2015",
         "final": "2026",
         "actiu": true
@@ -20772,7 +20908,7 @@
         "alias": "Mateo Kovačić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 124,
+        "valor": 125,
         "inici": "2013",
         "final": "2026",
         "actiu": true

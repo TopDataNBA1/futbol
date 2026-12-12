@@ -13793,6 +13793,59 @@
       },
       "ts": 1797115536.288723,
       "collage": "collages\\9218e883-7dad-4a0e-826d-ba409dcf23a0.webp"
+    },
+    {
+      "id": "30b60ce5-d2cb-490e-9afe-96bdb2e4cd48",
+      "text": "Harry Kane (1st England) surpasses Márcio Vieira, Manuel Neuer and Laurent Jans and reaches Ragnar Klavan, Guram Kashia and Kevin De Bruyne as 58th UEFA, 180th global player with 129 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Harry Kane",
+        "pais": "England",
+        "confederacio": "UEFA",
+        "valor": 129,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Márcio Vieira",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Manuel Neuer",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Laurent Jans",
+                "pais": "Luxembourg"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Ragnar Klavan",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Guram Kashia",
+                "pais": "Georgia"
+              },
+              {
+                "nom": "Kevin De Bruyne",
+                "pais": "Belgium"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 58,
+        "rank_global": 180,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115577.035943,
+      "collage": "collages\\30b60ce5-d2cb-490e-9afe-96bdb2e4cd48.webp"
     }
   ],
   "baseline": {
@@ -14224,7 +14277,7 @@
         "alias": "Harry Kane",
         "pais": "England",
         "confederacio": "UEFA",
-        "valor": 128,
+        "valor": 129,
         "inici": "2015",
         "final": "2026",
         "actiu": true

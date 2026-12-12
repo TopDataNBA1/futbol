@@ -17297,6 +17297,34 @@
       },
       "ts": 1797116560.626979,
       "collage": "collages\\d9cfb10b-a111-4ec9-8ca2-78e8b5190ab3.webp"
+    },
+    {
+      "id": "17f2d318-d5a0-4097-9716-5b39b0892349",
+      "text": "Franck Kessié (4th Ivory Coast) reaches Abdel-Zaher El-Saqqa as 28th CAF, 368th global player with 112 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Franck Kessié",
+        "pais": "Ivory Coast",
+        "confederacio": "CAF",
+        "valor": 112,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Abdel-Zaher El-Saqqa",
+                "pais": "Egypt"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 28,
+        "rank_global": 368,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116591.791325,
+      "collage": "collages\\17f2d318-d5a0-4097-9716-5b39b0892349.webp"
     }
   ],
   "baseline": {
@@ -17530,7 +17558,7 @@
         "alias": "Franck Kessié",
         "pais": "Ivory Coast",
         "confederacio": "CAF",
-        "valor": 111,
+        "valor": 112,
         "inici": "2014",
         "final": "2026",
         "actiu": true

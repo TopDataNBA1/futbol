@@ -19097,6 +19097,131 @@
       },
       "ts": 1797117482.306059,
       "collage": "collages\\78bfae37-7440-4fb5-9743-b6af5575ab91.webp"
+    },
+    {
+      "id": "ac3a47bd-07b2-4b4c-b5b6-ce87eb407596",
+      "text": "Kylian Mbappé (7th France) surpasses Viktor Onopko, Martin Stocklasa, Philipp Lahm, Răzvan Raț, Birkir Bjarnason and Memphis Depay and reaches Björn Nordqvist, Kristen Viikmäe, Stipe Pletikosa, Steven Gerrard, Xabi Alonso, Raio Piiroja, Dmitri Kruglov, Sergei Zenjov, Toni Kroos, Aron Gunnarsson and Nicolas Hasler as 116th UEFA, 333rd global player with 114 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Kylian Mbappé",
+        "pais": "France",
+        "confederacio": "UEFA",
+        "valor": 114,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Viktor Onopko",
+                "pais": "CIS"
+              },
+              {
+                "nom": "Martin Stocklasa",
+                "pais": "Liechtenstein"
+              },
+              {
+                "nom": "Philipp Lahm",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Răzvan Raț",
+                "pais": "Romania"
+              },
+              {
+                "nom": "Birkir Bjarnason",
+                "pais": "Iceland"
+              },
+              {
+                "nom": "Memphis Depay",
+                "pais": "Netherlands"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Björn Nordqvist",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Kristen Viikmäe",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Stipe Pletikosa",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Steven Gerrard",
+                "pais": "England"
+              },
+              {
+                "nom": "Xabi Alonso",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Raio Piiroja",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Dmitri Kruglov",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Sergei Zenjov",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Toni Kroos",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Aron Gunnarsson",
+                "pais": "Iceland"
+              },
+              {
+                "nom": "Nicolas Hasler",
+                "pais": "Liechtenstein"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 7,
+        "rank_confederacio": 116,
+        "rank_global": 333,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117513.985532,
+      "collage": "collages\\ac3a47bd-07b2-4b4c-b5b6-ce87eb407596.webp"
+    },
+    {
+      "id": "62a9ee7a-d9b7-4e09-9e13-3b716ae1b761",
+      "text": "Hakan Çalhanoğlu surpasses Hakan Şükür as 2nd Turkey, 127th UEFA, 354th global player with 113 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Hakan Çalhanoğlu",
+        "pais": "Turkey",
+        "confederacio": "UEFA",
+        "valor": 113,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Hakan Şükür",
+                "pais": "Turkey"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 127,
+        "rank_global": 354,
+        "ambit": "compatriota"
+      },
+      "ts": 1797117514.447379,
+      "collage": "collages\\62a9ee7a-d9b7-4e09-9e13-3b716ae1b761.webp"
     }
   ],
   "baseline": {
@@ -19420,7 +19545,7 @@
         "alias": "Kylian Mbappé",
         "pais": "France",
         "confederacio": "UEFA",
-        "valor": 113,
+        "valor": 114,
         "inici": "2017",
         "final": "2026",
         "actiu": true
@@ -19700,7 +19825,7 @@
         "alias": "Hakan Çalhanoğlu",
         "pais": "Turkey",
         "confederacio": "UEFA",
-        "valor": 112,
+        "valor": 113,
         "inici": "2013",
         "final": "2026",
         "actiu": true,

@@ -20626,6 +20626,99 @@
       },
       "ts": 1797118212.547168,
       "collage": "collages\\3d0967be-670c-42a6-be8e-c5d1a2ce35fd.webp"
+    },
+    {
+      "id": "ae901c47-1185-4d1e-86c0-825ceeacd664",
+      "text": "Elseid Hysaj (1st Albania) surpasses Bobby Moore, Jürgen Klinsmann, Zinedine Zidane, Thomas Helveg, Rashad Sadygov, Stephan Lichtsteiner, Rui Patrício, Daley Blind and Moisés San Nicolás and reaches Niclas Alexandersson, Rafael van der Vaart, Balázs Dzsudzsák, Chris Gunter, Dries Mertens, Jakub Błaszczykowski and Wayne Hennessey as 154th UEFA, 429th global player with 109 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Elseid Hysaj",
+        "pais": "Albania",
+        "confederacio": "UEFA",
+        "valor": 109,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Bobby Moore",
+                "pais": "England"
+              },
+              {
+                "nom": "Jürgen Klinsmann",
+                "pais": "West Germany"
+              },
+              {
+                "nom": "Zinedine Zidane",
+                "pais": "France"
+              },
+              {
+                "nom": "Thomas Helveg",
+                "pais": "Denmark"
+              },
+              {
+                "nom": "Rashad Sadygov",
+                "pais": "Azerbaijan"
+              },
+              {
+                "nom": "Stephan Lichtsteiner",
+                "pais": "Switzerland"
+              },
+              {
+                "nom": "Rui Patrício",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Daley Blind",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Moisés San Nicolás",
+                "pais": "Andorra"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Niclas Alexandersson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Rafael van der Vaart",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Balázs Dzsudzsák",
+                "pais": "Hungary"
+              },
+              {
+                "nom": "Chris Gunter",
+                "pais": "Wales"
+              },
+              {
+                "nom": "Dries Mertens",
+                "pais": "Belgium"
+              },
+              {
+                "nom": "Jakub Błaszczykowski",
+                "pais": "Poland"
+              },
+              {
+                "nom": "Wayne Hennessey",
+                "pais": "Wales"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 154,
+        "rank_global": 429,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118262.933871,
+      "collage": "collages\\ae901c47-1185-4d1e-86c0-825ceeacd664.webp"
     }
   ],
   "baseline": {
@@ -21075,7 +21168,7 @@
         "alias": "Elseid Hysaj",
         "pais": "Albania",
         "confederacio": "UEFA",
-        "valor": 108,
+        "valor": 109,
         "inici": "2013",
         "final": "2026",
         "actiu": true

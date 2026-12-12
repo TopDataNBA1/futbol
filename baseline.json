@@ -487,7 +487,7 @@
       "valor": 151,
       "inici": "2010",
       "final": "2026",
-      "actiu": true,
+      "actiu": false,
       "ultim_partit": "2026-06-06"
     },
     "Claudio Bravo": {
@@ -4730,6 +4730,16 @@
       "actiu": true,
       "ultim_partit": "2026-09-29"
     },
+    "Juan Barrera": {
+      "alias": "Juan Barrera",
+      "pais": "Nicaragua",
+      "confederacio": "CONCACAF",
+      "valor": 107,
+      "inici": "2009",
+      "final": "2026",
+      "actiu": true,
+      "ultim_partit": "2026-11-17"
+    },
     "Ashley Cole": {
       "alias": "Ashley Cole",
       "pais": "England",
@@ -5120,6 +5130,16 @@
       "actiu": true,
       "ultim_partit": "2026-11-14"
     },
+    "Karim Ansarifard": {
+      "alias": "Karim Ansarifard",
+      "pais": "Iran",
+      "confederacio": "AFC",
+      "valor": 105,
+      "inici": "2009",
+      "final": "2024",
+      "actiu": false,
+      "ultim_partit": "2024-02-03"
+    },
     "Didier Drogba": {
       "alias": "Didier Drogba",
       "pais": "Ivory Coast",
@@ -5399,16 +5419,6 @@
       "final": "2026",
       "actiu": true,
       "ultim_partit": "2025-09-09"
-    },
-    "Karim Ansarifard": {
-      "alias": "Karim Ansarifard",
-      "pais": "Iran",
-      "confederacio": "AFC",
-      "valor": 104,
-      "inici": "2009",
-      "final": "2024",
-      "actiu": false,
-      "ultim_partit": "2024-02-03"
     },
     "Gustavo Cabrera": {
       "alias": "Gustavo Cabrera",
@@ -5840,6 +5850,16 @@
       "actiu": false,
       "ultim_partit": "2009-01-27"
     },
+    "Michael Umaña": {
+      "alias": "Michael Umaña",
+      "pais": "Costa Rica",
+      "confederacio": "CONCACAF",
+      "valor": 103,
+      "inici": "2004",
+      "final": "2017",
+      "actiu": false,
+      "ultim_partit": "2017-10-10"
+    },
     "Māris Verpakovskis": {
       "alias": "Māris Verpakovskis",
       "pais": "Latvia",
@@ -5900,16 +5920,6 @@
       "actiu": false,
       "ultim_partit": "2015-10-13"
     },
-    "Juan Barrera": {
-      "alias": "Juan Barrera",
-      "pais": "Nicaragua",
-      "confederacio": "CONCACAF",
-      "valor": 102,
-      "inici": "2009",
-      "final": "2026",
-      "actiu": true,
-      "ultim_partit": "2026-11-17"
-    },
     "Warren Barrett": {
       "alias": "Warren Barrett",
       "pais": "Jamaica",
@@ -5939,6 +5949,16 @@
       "final": "1986",
       "actiu": false,
       "ultim_partit": "1986-11-12"
+    },
+    "Fidel Escobar": {
+      "alias": "Fidel Escobar",
+      "pais": "Panama",
+      "confederacio": "CONCACAF",
+      "valor": 102,
+      "inici": "2015",
+      "final": "2026",
+      "actiu": true,
+      "ultim_partit": "2026-06-27"
     },
     "Jefferson Farfán": {
       "alias": "Jefferson Farfán",
@@ -6189,16 +6209,6 @@
       "final": "2026",
       "actiu": true,
       "ultim_partit": "2026-11-17"
-    },
-    "Michael Umaña": {
-      "alias": "Michael Umaña",
-      "pais": "Costa Rica",
-      "confederacio": "CONCACAF",
-      "valor": 102,
-      "inici": "2004",
-      "final": "2017",
-      "actiu": false,
-      "ultim_partit": "2017-10-10"
     },
     "Robin van Persie": {
       "alias": "Robin van Persie",
@@ -6480,6 +6490,16 @@
       "actiu": false,
       "ultim_partit": "2022-11-16"
     },
+    "Carlos Pavón": {
+      "alias": "Carlos Pavón",
+      "pais": "Honduras",
+      "confederacio": "CONCACAF",
+      "valor": 101,
+      "inici": "1993",
+      "final": "2010",
+      "actiu": false,
+      "ultim_partit": "2010-06-16"
+    },
     "Mohammed Rabia": {
       "alias": "Mohammed Rabia",
       "pais": "Oman",
@@ -6579,6 +6599,16 @@
       "final": "2019",
       "actiu": false,
       "ultim_partit": "2019-09-05"
+    },
+    "Harold Wallace": {
+      "alias": "Harold Wallace",
+      "pais": "Costa Rica",
+      "confederacio": "CONCACAF",
+      "valor": 101,
+      "inici": "1995",
+      "final": "2009",
+      "actiu": false,
+      "ultim_partit": "2009-08-12"
     },
     "Joseph Yobo": {
       "alias": "Joseph Yobo",
@@ -6760,16 +6790,6 @@
       "actiu": false,
       "ultim_partit": "2021-03-31"
     },
-    "Fidel Escobar": {
-      "alias": "Fidel Escobar",
-      "pais": "Panama",
-      "confederacio": "CONCACAF",
-      "valor": 100,
-      "inici": "2015",
-      "final": "2026",
-      "actiu": true,
-      "ultim_partit": "2026-06-27"
-    },
     "Remo Freuler": {
       "alias": "Remo Freuler",
       "pais": "Switzerland",
@@ -6879,16 +6899,6 @@
       "final": "2004",
       "actiu": false,
       "ultim_partit": "2004-07-12"
-    },
-    "Carlos Pavón": {
-      "alias": "Carlos Pavón",
-      "pais": "Honduras",
-      "confederacio": "CONCACAF",
-      "valor": 100,
-      "inici": "1993",
-      "final": "2010",
-      "actiu": false,
-      "ultim_partit": "2010-06-16"
     },
     "Carles Puyol": {
       "alias": "Carles Puyol",
@@ -7171,16 +7181,6 @@
       "final": "1971",
       "actiu": false,
       "data_50e_gol": "1965-07-04"
-    },
-    "Vivian Woodward": {
-      "alias": "Vivian Woodward",
-      "pais": "England",
-      "confederacio": "UEFA",
-      "valor": 75,
-      "inici": "1903",
-      "final": "1914",
-      "actiu": false,
-      "data_50e_gol": "1909-05-31"
     },
     "Sándor Kocsis": {
       "alias": "Sándor Kocsis",

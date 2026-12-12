@@ -18949,6 +18949,97 @@
       },
       "ts": 1797117414.368733,
       "collage": "collages\\4216be8d-fe0d-4dbf-a9d3-5c8194061475.webp"
+    },
+    {
+      "id": "8fc9bcdd-1967-4457-ac6b-3e7c7796f6c6",
+      "text": "210th international cap for Luka Modrić. 1st Croatia, 2nd UEFA, 2nd global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Luka Modrić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 210,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 2,
+        "rank_global": 2,
+        "ambit": "cap"
+      },
+      "ts": 1797117444.960141,
+      "collage": "collages\\8fc9bcdd-1967-4457-ac6b-3e7c7796f6c6.webp"
+    },
+    {
+      "id": "bf28c375-3765-48a6-9fb8-53f81bf1e34c",
+      "text": "Mateo Kovačić (4th Croatia) surpasses Thierry Henry and reaches Gheorghe Hagi, Petr Čech and Marc Pujol as 78th UEFA, 224th global player with 124 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Mateo Kovačić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 124,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Thierry Henry",
+                "pais": "France"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Gheorghe Hagi",
+                "pais": "Romania"
+              },
+              {
+                "nom": "Petr Čech",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "Marc Pujol",
+                "pais": "Andorra"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 78,
+        "rank_global": 224,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117445.184223,
+      "collage": "collages\\bf28c375-3765-48a6-9fb8-53f81bf1e34c.webp"
+    },
+    {
+      "id": "34194222-0143-4bcb-8c1d-7ca2f58dcaeb",
+      "text": "Ivan Perišić (2nd Croatia, 8th UEFA) surpasses Cobi Jones as 23rd global player with 165 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ivan Perišić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 165,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Cobi Jones",
+                "pais": "United States"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 8,
+        "rank_global": 23,
+        "ambit": "global"
+      },
+      "ts": 1797117445.46213,
+      "collage": "collages\\34194222-0143-4bcb-8c1d-7ca2f58dcaeb.webp"
     }
   ],
   "baseline": {
@@ -19326,7 +19417,7 @@
         "alias": "Luka Modrić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 209,
+        "valor": 210,
         "inici": "2006",
         "final": "2026",
         "actiu": true
@@ -19335,7 +19426,7 @@
         "alias": "Ivan Perišić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 164,
+        "valor": 165,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -19389,7 +19480,7 @@
         "alias": "Mateo Kovačić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 123,
+        "valor": 124,
         "inici": "2013",
         "final": "2026",
         "actiu": true

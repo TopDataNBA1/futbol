@@ -15615,6 +15615,233 @@
       },
       "ts": 1797116056.804503,
       "collage": "collages\\07847520-622d-4481-931a-e22053fe1b61.webp"
+    },
+    {
+      "id": "18b875df-5195-45d2-8b4f-3d2fa59c92c8",
+      "text": "Aïssa Mandi (1st Algeria) surpasses Domingues and reaches Mohamed Salah as 11th CAF, 215th global player with 125 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Aïssa Mandi",
+        "pais": "Algeria",
+        "confederacio": "CAF",
+        "valor": 125,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Domingues",
+                "pais": "Mozambique"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Mohamed Salah",
+                "pais": "Egypt"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 11,
+        "rank_global": 215,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116096.385912,
+      "collage": "collages\\18b875df-5195-45d2-8b4f-3d2fa59c92c8.webp"
+    },
+    {
+      "id": "146a506a-22c7-4e34-8788-8a0b2c004e2f",
+      "text": "Riyad Mahrez (2nd Algeria) reaches Hany Ramzy and Kolo Touré as 15th CAF, 241st global player with 122 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Riyad Mahrez",
+        "pais": "Algeria",
+        "confederacio": "CAF",
+        "valor": 122,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Hany Ramzy",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Kolo Touré",
+                "pais": "Ivory Coast"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 15,
+        "rank_global": 241,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116096.656822,
+      "collage": "collages\\146a506a-22c7-4e34-8788-8a0b2c004e2f.webp"
+    },
+    {
+      "id": "6467e4be-33d6-4a44-a967-0274610e6215",
+      "text": "David Alaba (2nd Austria) surpasses Olof Mellberg, Daniele De Rossi, Giorgio Chiellini, Dušan Tadić, Thibaut Courtois and Bernardo Silva and reaches Heinz Hermann, Karel Poborský, John O'Shea and Joshua Kimmich as 97th UEFA, 278th global player with 118 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "David Alaba",
+        "pais": "Austria",
+        "confederacio": "UEFA",
+        "valor": 118,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Olof Mellberg",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Daniele De Rossi",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Giorgio Chiellini",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Dušan Tadić",
+                "pais": "Serbia"
+              },
+              {
+                "nom": "Thibaut Courtois",
+                "pais": "Belgium"
+              },
+              {
+                "nom": "Bernardo Silva",
+                "pais": "Portugal"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Heinz Hermann",
+                "pais": "Switzerland"
+              },
+              {
+                "nom": "Karel Poborský",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "John O'Shea",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "Joshua Kimmich",
+                "pais": "Germany"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 97,
+        "rank_global": 278,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116096.931926,
+      "collage": "collages\\6467e4be-33d6-4a44-a967-0274610e6215.webp"
+    },
+    {
+      "id": "d3a69dfc-b245-4846-8118-04d5daff76f9",
+      "text": "Marcel Sabitzer reaches Andi Herzog as 3rd Austria, 209th UEFA, 563rd global player with 103 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Marcel Sabitzer",
+        "pais": "Austria",
+        "confederacio": "UEFA",
+        "valor": 103,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Andi Herzog",
+                "pais": "Austria"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 209,
+        "rank_global": 563,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116097.274815,
+      "collage": "collages\\d3a69dfc-b245-4846-8118-04d5daff76f9.webp"
+    },
+    {
+      "id": "ab1841ef-25e3-409a-aae0-ffd587bd1f25",
+      "text": "Marko Arnautović (1st Austria) surpasses Jari Litmanen, Miroslav Klose, Ildefons Lima, Olivier Giroud, Antoine Griezmann and Romelu Lukaku and reaches Marek Hamšík and Peter Pekarík as 31st UEFA, 104th global player with 138 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Marko Arnautović",
+        "pais": "Austria",
+        "confederacio": "UEFA",
+        "valor": 138,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Jari Litmanen",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Miroslav Klose",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Ildefons Lima",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Olivier Giroud",
+                "pais": "France"
+              },
+              {
+                "nom": "Antoine Griezmann",
+                "pais": "France"
+              },
+              {
+                "nom": "Romelu Lukaku",
+                "pais": "Belgium"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Marek Hamšík",
+                "pais": "Slovakia"
+              },
+              {
+                "nom": "Peter Pekarík",
+                "pais": "Slovakia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 31,
+        "rank_global": 104,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116097.572165,
+      "collage": "collages\\ab1841ef-25e3-409a-aae0-ffd587bd1f25.webp"
     }
   ],
   "baseline": {
@@ -16458,7 +16685,7 @@
         "alias": "Aïssa Mandi",
         "pais": "Algeria",
         "confederacio": "CAF",
-        "valor": 124,
+        "valor": 125,
         "inici": "2014",
         "final": "2026",
         "actiu": false,
@@ -16468,8 +16695,38 @@
         "alias": "Riyad Mahrez",
         "pais": "Algeria",
         "confederacio": "CAF",
-        "valor": 121,
+        "valor": 122,
         "inici": "2014",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-07-02"
+      },
+      "David Alaba": {
+        "alias": "David Alaba",
+        "pais": "Austria",
+        "confederacio": "UEFA",
+        "valor": 118,
+        "inici": "2009",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-07-02"
+      },
+      "Marcel Sabitzer": {
+        "alias": "Marcel Sabitzer",
+        "pais": "Austria",
+        "confederacio": "UEFA",
+        "valor": 103,
+        "inici": "2012",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-07-02"
+      },
+      "Marko Arnautović": {
+        "alias": "Marko Arnautović",
+        "pais": "Austria",
+        "confederacio": "UEFA",
+        "valor": 138,
+        "inici": "2008",
         "final": "2026",
         "actiu": false,
         "ultim_partit": "2026-07-02"

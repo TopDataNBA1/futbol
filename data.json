@@ -13846,6 +13846,176 @@
       },
       "ts": 1797115577.035943,
       "collage": "collages\\30b60ce5-d2cb-490e-9afe-96bdb2e4cd48.webp"
+    },
+    {
+      "id": "188c48ae-5fa5-48fc-8ebf-7cf8afad8ba2",
+      "text": "Thibaut Courtois (7th Belgium) surpasses Gheorghe Popescu, David Beckham, Andrejs Rubins and Miralem Pjanić and reaches Roland Nilsson, Marcel Desailly, Andrea Pirlo, Kostas Katsouranis and Bernardo Silva as 106th UEFA, 304th global player with 116 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Thibaut Courtois",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 116,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Gheorghe Popescu",
+                "pais": "Romania"
+              },
+              {
+                "nom": "David Beckham",
+                "pais": "England"
+              },
+              {
+                "nom": "Andrejs Rubins",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Miralem Pjanić",
+                "pais": "Bosnia and Herzegovina"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Roland Nilsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Marcel Desailly",
+                "pais": "France"
+              },
+              {
+                "nom": "Andrea Pirlo",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Kostas Katsouranis",
+                "pais": "Greece"
+              },
+              {
+                "nom": "Bernardo Silva",
+                "pais": "Portugal"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 7,
+        "rank_confederacio": 106,
+        "rank_global": 304,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115606.217888,
+      "collage": "collages\\188c48ae-5fa5-48fc-8ebf-7cf8afad8ba2.webp"
+    },
+    {
+      "id": "55e22875-78ba-4345-8766-9216f14b648d",
+      "text": "Kevin De Bruyne (4th Belgium) surpasses Ragnar Klavan, Guram Kashia and Harry Kane and reaches Edwin van der Sar and Lukas Podolski as 56th UEFA, 171st global player with 130 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Kevin De Bruyne",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 130,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Ragnar Klavan",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Guram Kashia",
+                "pais": "Georgia"
+              },
+              {
+                "nom": "Harry Kane",
+                "pais": "England"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Edwin van der Sar",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Lukas Podolski",
+                "pais": "Germany"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 56,
+        "rank_global": 171,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115606.548778,
+      "collage": "collages\\55e22875-78ba-4345-8766-9216f14b648d.webp"
+    },
+    {
+      "id": "0c27df68-88f7-4b18-967e-001ffec4edb4",
+      "text": "Axel Witsel (2nd Belgium) reaches Pepe as 27th UEFA, 94th global player with 141 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Axel Witsel",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 141,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Pepe",
+                "pais": "Portugal"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 27,
+        "rank_global": 94,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115607.007624,
+      "collage": "collages\\0c27df68-88f7-4b18-967e-001ffec4edb4.webp"
+    },
+    {
+      "id": "994a9203-a5ae-4f85-8d40-2226b3455da4",
+      "text": "Romelu Lukaku (3rd Belgium) reaches Fabio Cannavaro as 39th UEFA, 122nd global player with 136 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Romelu Lukaku",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 136,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Fabio Cannavaro",
+                "pais": "Italy"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 39,
+        "rank_global": 122,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115607.243546,
+      "collage": "collages\\994a9203-a5ae-4f85-8d40-2226b3455da4.webp"
     }
   ],
   "baseline": {
@@ -14124,7 +14294,7 @@
         "alias": "Romelu Lukaku",
         "pais": "Belgium",
         "confederacio": "UEFA",
-        "valor": 135,
+        "valor": 136,
         "inici": "2010",
         "final": "2026",
         "actiu": true
@@ -14133,7 +14303,7 @@
         "alias": "Kevin De Bruyne",
         "pais": "Belgium",
         "confederacio": "UEFA",
-        "valor": 129,
+        "valor": 130,
         "inici": "2010",
         "final": "2026",
         "actiu": true
@@ -14614,6 +14784,26 @@
         "final": "2026",
         "actiu": true,
         "ultim_partit": "2026-07-11"
+      },
+      "Thibaut Courtois": {
+        "alias": "Thibaut Courtois",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 116,
+        "inici": "2011",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-07-10"
+      },
+      "Axel Witsel": {
+        "alias": "Axel Witsel",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 141,
+        "inici": "2008",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-07-10"
       }
     },
     "Gols": {

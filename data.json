@@ -13138,6 +13138,55 @@
       },
       "ts": 1795029956.780111,
       "collage": "collages\\71ae590b-22b1-4fa9-9b06-0050e00ce29a.webp"
+    },
+    {
+      "id": "82d095d3-b200-45d4-8c07-c5849db8ae03",
+      "text": "Harold Wallace (12th Costa Rica) surpasses Joe-Max Moore and Tony Meola and reaches Earnie Stewart, Carlos Pavón and Michael Amir Murillo as 80th CONCACAF, 626th global player with 101 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Harold Wallace",
+        "pais": "Costa Rica",
+        "confederacio": "CONCACAF",
+        "valor": 101,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Joe-Max Moore",
+                "pais": "United States"
+              },
+              {
+                "nom": "Tony Meola",
+                "pais": "United States"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Earnie Stewart",
+                "pais": "United States"
+              },
+              {
+                "nom": "Carlos Pavón",
+                "pais": "Honduras"
+              },
+              {
+                "nom": "Michael Amir Murillo",
+                "pais": "Panama"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 12,
+        "rank_confederacio": 80,
+        "rank_global": 626,
+        "ambit": "confederacio"
+      },
+      "ts": 1250071200.0,
+      "collage": "collages\\82d095d3-b200-45d4-8c07-c5849db8ae03.webp"
     }
   ],
   "baseline": {
@@ -13886,6 +13935,16 @@
         "final": "2026",
         "actiu": true,
         "ultim_partit": "2026-11-17"
+      },
+      "Harold Wallace": {
+        "alias": "Harold Wallace",
+        "pais": "Costa Rica",
+        "confederacio": "CONCACAF",
+        "valor": 101,
+        "inici": "1995",
+        "final": "2009",
+        "actiu": false,
+        "ultim_partit": "2009-08-12"
       }
     },
     "Gols": {
@@ -13956,5 +14015,5 @@
       }
     }
   },
-  "ultima_conciliacio": "2026-11-18"
+  "ultima_conciliacio": "2026-12-12"
 }

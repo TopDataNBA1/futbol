@@ -13288,6 +13288,113 @@
       },
       "ts": 1797115440.631579,
       "collage": "collages\\430054d8-2fc1-4a1c-b86b-ba18e254ce89.webp"
+    },
+    {
+      "id": "e5e9978f-5b89-4cb3-bca1-e5051c0763f8",
+      "text": "Harry Kane (1st England) surpasses Luís Figo, Dennis Rommedahl, Sergei Ignashevich, Toby Alderweireld and Andriy Yarmolenko and reaches Márcio Vieira, Manuel Neuer and Laurent Jans as 61st UEFA, 184th global player with 128 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Harry Kane",
+        "pais": "England",
+        "confederacio": "UEFA",
+        "valor": 128,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Luís Figo",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Dennis Rommedahl",
+                "pais": "Denmark"
+              },
+              {
+                "nom": "Sergei Ignashevich",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Toby Alderweireld",
+                "pais": "Belgium"
+              },
+              {
+                "nom": "Andriy Yarmolenko",
+                "pais": "Ukraine"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Márcio Vieira",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Manuel Neuer",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Laurent Jans",
+                "pais": "Luxembourg"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 61,
+        "rank_global": 184,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115469.629147,
+      "collage": "collages\\e5e9978f-5b89-4cb3-bca1-e5051c0763f8.webp"
+    },
+    {
+      "id": "b1ddfd2f-9c0d-40eb-b04c-0e7a5a16794c",
+      "text": "210th international cap for Lionel Messi. 1st Argentina, 1st CONMEBOL, 2nd global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Lionel Messi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 210,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 1,
+        "rank_global": 2,
+        "ambit": "cap"
+      },
+      "ts": 1797115470.027014,
+      "collage": "collages\\b1ddfd2f-9c0d-40eb-b04c-0e7a5a16794c.webp"
+    },
+    {
+      "id": "cbc8c605-3061-4b58-bda2-0b5ea3857ca0",
+      "text": "Nicolás Otamendi (5th Argentina) reaches Cafu as 15th CONMEBOL, 87th global player with 142 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Nicolás Otamendi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 142,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Cafu",
+                "pais": "Brazil"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 15,
+        "rank_global": 87,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115470.392892,
+      "collage": "collages\\cbc8c605-3061-4b58-bda2-0b5ea3857ca0.webp"
     }
   ],
   "baseline": {
@@ -13719,7 +13826,7 @@
         "alias": "Harry Kane",
         "pais": "England",
         "confederacio": "UEFA",
-        "valor": 127,
+        "valor": 128,
         "inici": "2015",
         "final": "2026",
         "actiu": true
@@ -13863,7 +13970,7 @@
         "alias": "Nicolás Otamendi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 141,
+        "valor": 142,
         "inici": "2009",
         "final": "2026",
         "actiu": false
@@ -13872,7 +13979,7 @@
         "alias": "Lionel Messi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 209,
+        "valor": 210,
         "inici": "2005",
         "final": "2026",
         "actiu": true

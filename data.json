@@ -14150,6 +14150,261 @@
       },
       "ts": 1797115644.487734,
       "collage": "collages\\83f3aacb-62f5-41ce-a9de-e1a39d08cd0b.webp"
+    },
+    {
+      "id": "98d3cf83-2a2e-453b-ae49-37289d2b978d",
+      "text": "Ricardo Rodriguez (1st Switzerland) surpasses Christian Eriksen and reaches Edin Džeko as 12th UEFA, 44th global player with 152 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ricardo Rodriguez",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 152,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Christian Eriksen",
+                "pais": "Denmark"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Edin Džeko",
+                "pais": "Bosnia and Herzegovina"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 12,
+        "rank_global": 44,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115676.137522,
+      "collage": "collages\\98d3cf83-2a2e-453b-ae49-37289d2b978d.webp"
+    },
+    {
+      "id": "825a6b7d-89ac-4c83-9ac7-d3ac8dfccf99",
+      "text": "Remo Freuler (8th Switzerland) surpasses Oleg Blokhin, László Bölöni, Thomas Häßler, Joe Brincat, Phillip Cocu, Levan Kobiashvili, Alyaksandr Kulchy, Thomas Sørensen, Vasiliy Berezutskiy, Yossi Benayoun, Boštjan Cesar, Emre Belözoğlu, Vasilis Torosidis, Daniel da Mota, Saulius Mikoliūnas, Jaba Kankava and Kamil Grosicki and reaches Kenny Dalglish, Steve Staunton, Bülent Korkmaz, Raúl, Savo Milošević, Martin Jørgensen, Michał Żewłakow, Robin van Persie, Gerard Piqué, Mario Mutsch, Birkir Már Sævarsson, Andriy Pyatov, Jóhann Berg Guðmundsson and Marcel Sabitzer as 225th UEFA, 589th global player with 102 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Remo Freuler",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 102,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Oleg Blokhin",
+                "pais": "Soviet Union"
+              },
+              {
+                "nom": "László Bölöni",
+                "pais": "Romania"
+              },
+              {
+                "nom": "Thomas Häßler",
+                "pais": "West Germany"
+              },
+              {
+                "nom": "Joe Brincat",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Phillip Cocu",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Levan Kobiashvili",
+                "pais": "Georgia"
+              },
+              {
+                "nom": "Alyaksandr Kulchy",
+                "pais": "Belarus"
+              },
+              {
+                "nom": "Thomas Sørensen",
+                "pais": "Denmark"
+              },
+              {
+                "nom": "Vasiliy Berezutskiy",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Yossi Benayoun",
+                "pais": "Israel"
+              },
+              {
+                "nom": "Boštjan Cesar",
+                "pais": "Slovenia"
+              },
+              {
+                "nom": "Emre Belözoğlu",
+                "pais": "Turkey"
+              },
+              {
+                "nom": "Vasilis Torosidis",
+                "pais": "Greece"
+              },
+              {
+                "nom": "Daniel da Mota",
+                "pais": "Luxembourg"
+              },
+              {
+                "nom": "Saulius Mikoliūnas",
+                "pais": "Lithuania"
+              },
+              {
+                "nom": "Jaba Kankava",
+                "pais": "Georgia"
+              },
+              {
+                "nom": "Kamil Grosicki",
+                "pais": "Poland"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Kenny Dalglish",
+                "pais": "Scotland"
+              },
+              {
+                "nom": "Steve Staunton",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "Bülent Korkmaz",
+                "pais": "Turkey"
+              },
+              {
+                "nom": "Raúl",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Savo Milošević",
+                "pais": "Serbia and Montenegro"
+              },
+              {
+                "nom": "Martin Jørgensen",
+                "pais": "Denmark"
+              },
+              {
+                "nom": "Michał Żewłakow",
+                "pais": "Poland"
+              },
+              {
+                "nom": "Robin van Persie",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Gerard Piqué",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Mario Mutsch",
+                "pais": "Luxembourg"
+              },
+              {
+                "nom": "Birkir Már Sævarsson",
+                "pais": "Iceland"
+              },
+              {
+                "nom": "Andriy Pyatov",
+                "pais": "Ukraine"
+              },
+              {
+                "nom": "Jóhann Berg Guðmundsson",
+                "pais": "Iceland"
+              },
+              {
+                "nom": "Marcel Sabitzer",
+                "pais": "Austria"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 8,
+        "rank_confederacio": 225,
+        "rank_global": 589,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115676.358449,
+      "collage": "collages\\825a6b7d-89ac-4c83-9ac7-d3ac8dfccf99.webp"
+    },
+    {
+      "id": "ca78d03e-9db5-4b32-8cd3-849ed1c014b0",
+      "text": "Granit Xhaka (1st Switzerland, 12th UEFA) surpasses Son Heung-min and reaches Guillermo Ochoa as 43rd global player with 154 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Granit Xhaka",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 154,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Son Heung-min",
+                "pais": "South Korea"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Guillermo Ochoa",
+                "pais": "Mexico"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 12,
+        "rank_global": 43,
+        "ambit": "global"
+      },
+      "ts": 1797115676.689339,
+      "collage": "collages\\ca78d03e-9db5-4b32-8cd3-849ed1c014b0.webp"
+    },
+    {
+      "id": "45466cc0-cb64-431b-ba66-584f28621350",
+      "text": "James Rodríguez (1st Colombia) surpasses Pedro Gallese as 20th CONMEBOL, 156th global player with 132 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "James Rodríguez",
+        "pais": "Colombia",
+        "confederacio": "CONMEBOL",
+        "valor": 132,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Pedro Gallese",
+                "pais": "Peru"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 20,
+        "rank_global": 156,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115677.020228,
+      "collage": "collages\\45466cc0-cb64-431b-ba66-584f28621350.webp"
     }
   ],
   "baseline": {
@@ -14545,7 +14800,7 @@
         "alias": "Ricardo Rodriguez",
         "pais": "Switzerland",
         "confederacio": "UEFA",
-        "valor": 151,
+        "valor": 152,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -14883,7 +15138,7 @@
         "alias": "Remo Freuler",
         "pais": "Switzerland",
         "confederacio": "UEFA",
-        "valor": 101,
+        "valor": 102,
         "inici": "2017",
         "final": "2026",
         "actiu": true,
@@ -14913,7 +15168,7 @@
         "alias": "Granit Xhaka",
         "pais": "Switzerland",
         "confederacio": "UEFA",
-        "valor": 153,
+        "valor": 154,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
@@ -14938,6 +15193,16 @@
         "final": "2026",
         "actiu": false,
         "ultim_partit": "2026-07-10"
+      },
+      "James Rodríguez": {
+        "alias": "James Rodríguez",
+        "pais": "Colombia",
+        "confederacio": "CONMEBOL",
+        "valor": 132,
+        "inici": "2011",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-07-07"
       }
     },
     "Gols": {

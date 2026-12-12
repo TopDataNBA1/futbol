@@ -18892,6 +18892,63 @@
       },
       "ts": 1797117346.885762,
       "collage": "collages\\68abdacd-3c63-4da1-9b4a-c0a1a043f278.webp"
+    },
+    {
+      "id": "4216be8d-fe0d-4dbf-a9d3-5c8194061475",
+      "text": "Kevin De Bruyne (4th Belgium) surpasses Kim Källström, Andrés Iniesta, Thomas Müller and Harry Kane and reaches Sargis Hovsepyan, Peter Jehle and Simon Kjær as 50th UEFA, 156th global player with 132 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Kevin De Bruyne",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 132,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Kim Källström",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Andrés Iniesta",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Thomas Müller",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Harry Kane",
+                "pais": "England"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Sargis Hovsepyan",
+                "pais": "Armenia"
+              },
+              {
+                "nom": "Peter Jehle",
+                "pais": "Liechtenstein"
+              },
+              {
+                "nom": "Simon Kjær",
+                "pais": "Denmark"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 50,
+        "rank_global": 156,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117414.368733,
+      "collage": "collages\\4216be8d-fe0d-4dbf-a9d3-5c8194061475.webp"
     }
   ],
   "baseline": {
@@ -19179,7 +19236,7 @@
         "alias": "Kevin De Bruyne",
         "pais": "Belgium",
         "confederacio": "UEFA",
-        "valor": 131,
+        "valor": 132,
         "inici": "2010",
         "final": "2026",
         "actiu": true

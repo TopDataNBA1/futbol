@@ -18378,6 +18378,168 @@
       },
       "ts": 1797117166.769951,
       "collage": "collages\\39faa192-32c5-4dd3-a943-190744666f4a.webp"
+    },
+    {
+      "id": "3cf281f3-e67f-4e8f-9673-655fdde392bf",
+      "text": "Aleksandar Mitrović (2nd Serbia) surpasses Bobby Moore, Jürgen Klinsmann, Zinedine Zidane, Thomas Helveg, Rashad Sadygov, Stephan Lichtsteiner, Rui Patrício and Daley Blind and reaches Niclas Alexandersson, Rafael van der Vaart, Balázs Dzsudzsák, Chris Gunter, Dries Mertens, Jakub Błaszczykowski, Wayne Hennessey, Lukas Hradecky and Karol Mets as 154th UEFA, 429th global player with 109 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Aleksandar Mitrović",
+        "pais": "Serbia",
+        "confederacio": "UEFA",
+        "valor": 109,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Bobby Moore",
+                "pais": "England"
+              },
+              {
+                "nom": "Jürgen Klinsmann",
+                "pais": "West Germany"
+              },
+              {
+                "nom": "Zinedine Zidane",
+                "pais": "France"
+              },
+              {
+                "nom": "Thomas Helveg",
+                "pais": "Denmark"
+              },
+              {
+                "nom": "Rashad Sadygov",
+                "pais": "Azerbaijan"
+              },
+              {
+                "nom": "Stephan Lichtsteiner",
+                "pais": "Switzerland"
+              },
+              {
+                "nom": "Rui Patrício",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Daley Blind",
+                "pais": "Netherlands"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Niclas Alexandersson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Rafael van der Vaart",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Balázs Dzsudzsák",
+                "pais": "Hungary"
+              },
+              {
+                "nom": "Chris Gunter",
+                "pais": "Wales"
+              },
+              {
+                "nom": "Dries Mertens",
+                "pais": "Belgium"
+              },
+              {
+                "nom": "Jakub Błaszczykowski",
+                "pais": "Poland"
+              },
+              {
+                "nom": "Wayne Hennessey",
+                "pais": "Wales"
+              },
+              {
+                "nom": "Lukas Hradecky",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Karol Mets",
+                "pais": "Estonia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 154,
+        "rank_global": 429,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117196.306607,
+      "collage": "collages\\3cf281f3-e67f-4e8f-9673-655fdde392bf.webp"
+    },
+    {
+      "id": "28b30ae6-a636-420c-929c-390ff060180e",
+      "text": "Dušan Tadić (1st Serbia) surpasses Olof Mellberg, Daniele De Rossi, Giorgio Chiellini and Bernardo Silva and reaches Heinz Hermann, Karel Poborský, John O'Shea, David Alaba and Thibaut Courtois as 97th UEFA, 278th global player with 118 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Dušan Tadić",
+        "pais": "Serbia",
+        "confederacio": "UEFA",
+        "valor": 118,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Olof Mellberg",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Daniele De Rossi",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Giorgio Chiellini",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Bernardo Silva",
+                "pais": "Portugal"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Heinz Hermann",
+                "pais": "Switzerland"
+              },
+              {
+                "nom": "Karel Poborský",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "John O'Shea",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "David Alaba",
+                "pais": "Austria"
+              },
+              {
+                "nom": "Thibaut Courtois",
+                "pais": "Belgium"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 97,
+        "rank_global": 278,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117196.83843,
+      "collage": "collages\\28b30ae6-a636-420c-929c-390ff060180e.webp"
     }
   ],
   "baseline": {
@@ -18566,7 +18728,7 @@
         "alias": "Dušan Tadić",
         "pais": "Serbia",
         "confederacio": "UEFA",
-        "valor": 117,
+        "valor": 118,
         "inici": "2008",
         "final": "2026",
         "actiu": true
@@ -19051,7 +19213,7 @@
         "alias": "Aleksandar Mitrović",
         "pais": "Serbia",
         "confederacio": "UEFA",
-        "valor": 108,
+        "valor": 109,
         "inici": "2013",
         "final": "2026",
         "actiu": true,

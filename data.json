@@ -20150,6 +20150,188 @@
       },
       "ts": 1797118020.751,
       "collage": "collages\\4e7ee1de-e75c-4454-86ab-38e913f04b78.webp"
+    },
+    {
+      "id": "2eb1e21e-438a-44c8-a898-8d0f0a34c1ec",
+      "text": "Dušan Tadić (1st Serbia) surpasses Heinz Hermann, Karel Poborský, John O'Shea, David Alaba, Thibaut Courtois and Bernardo Silva and reaches Pat Jennings, David Carabott, Theodoros Zagorakis and Andrej Kramarić as 93rd UEFA, 270th global player with 119 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Dušan Tadić",
+        "pais": "Serbia",
+        "confederacio": "UEFA",
+        "valor": 119,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Heinz Hermann",
+                "pais": "Switzerland"
+              },
+              {
+                "nom": "Karel Poborský",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "John O'Shea",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "David Alaba",
+                "pais": "Austria"
+              },
+              {
+                "nom": "Thibaut Courtois",
+                "pais": "Belgium"
+              },
+              {
+                "nom": "Bernardo Silva",
+                "pais": "Portugal"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Pat Jennings",
+                "pais": "Northern Ireland"
+              },
+              {
+                "nom": "David Carabott",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Theodoros Zagorakis",
+                "pais": "Greece"
+              },
+              {
+                "nom": "Andrej Kramarić",
+                "pais": "Croatia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 93,
+        "rank_global": 270,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118103.357227,
+      "collage": "collages\\2eb1e21e-438a-44c8-a898-8d0f0a34c1ec.webp"
+    },
+    {
+      "id": "6d554a02-79c7-4e94-ab17-428e8d28d6e1",
+      "text": "Joshua Kimmich reaches Bastian Schweinsteiger as 5th Germany, 85th UEFA, 249th global player with 121 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Joshua Kimmich",
+        "pais": "Germany",
+        "confederacio": "UEFA",
+        "valor": 121,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Bastian Schweinsteiger",
+                "pais": "Germany"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 85,
+        "rank_global": 249,
+        "ambit": "compatriota"
+      },
+      "ts": 1797118103.700113,
+      "collage": "collages\\6d554a02-79c7-4e94-ab17-428e8d28d6e1.webp"
+    },
+    {
+      "id": "ffb7651d-70a4-4b9d-b35a-62beb469b4ea",
+      "text": "Aleksandar Mitrović (2nd Serbia) surpasses Niclas Alexandersson, Rafael van der Vaart, Balázs Dzsudzsák, Chris Gunter, Dries Mertens, Jakub Błaszczykowski and Wayne Hennessey and reaches Carmel Busuttil, Fernando Couto, Kevin Kilbane, John Arne Riise, Fernando Torres, Cesc Fàbregas and Lukas Hradecky as 147th UEFA, 407th global player with 110 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Aleksandar Mitrović",
+        "pais": "Serbia",
+        "confederacio": "UEFA",
+        "valor": 110,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Niclas Alexandersson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Rafael van der Vaart",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Balázs Dzsudzsák",
+                "pais": "Hungary"
+              },
+              {
+                "nom": "Chris Gunter",
+                "pais": "Wales"
+              },
+              {
+                "nom": "Dries Mertens",
+                "pais": "Belgium"
+              },
+              {
+                "nom": "Jakub Błaszczykowski",
+                "pais": "Poland"
+              },
+              {
+                "nom": "Wayne Hennessey",
+                "pais": "Wales"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Carmel Busuttil",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Fernando Couto",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Kevin Kilbane",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "John Arne Riise",
+                "pais": "Norway"
+              },
+              {
+                "nom": "Fernando Torres",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Cesc Fàbregas",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Lukas Hradecky",
+                "pais": "Finland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 147,
+        "rank_global": 407,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118104.343898,
+      "collage": "collages\\ffb7651d-70a4-4b9d-b35a-62beb469b4ea.webp"
     }
   ],
   "baseline": {
@@ -20320,7 +20502,7 @@
         "alias": "Joshua Kimmich",
         "pais": "Germany",
         "confederacio": "UEFA",
-        "valor": 120,
+        "valor": 121,
         "inici": "2016",
         "final": "2026",
         "actiu": true
@@ -20338,7 +20520,7 @@
         "alias": "Dušan Tadić",
         "pais": "Serbia",
         "confederacio": "UEFA",
-        "valor": 118,
+        "valor": 119,
         "inici": "2008",
         "final": "2026",
         "actiu": true
@@ -20823,7 +21005,7 @@
         "alias": "Aleksandar Mitrović",
         "pais": "Serbia",
         "confederacio": "UEFA",
-        "valor": 109,
+        "valor": 110,
         "inici": "2013",
         "final": "2026",
         "actiu": true,

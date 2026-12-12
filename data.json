@@ -16825,6 +16825,103 @@
       },
       "ts": 1797116368.580749,
       "collage": "collages\\e36355e3-c836-46d0-8efa-fdb4afcb5645.webp"
+    },
+    {
+      "id": "8c248077-d8e0-4327-b167-f226662455bb",
+      "text": "Fernando Muslera (3rd Uruguay, 18th CONMEBOL) surpasses Walter Centeno, Jari Litmanen, Rigobert Song, Hatem Aqel, Miroslav Klose, Jaime Penedo, Ildefons Lima, Olivier Giroud and Antoine Griezmann and reaches Mokhtar Dahari, Amado Guevara, Hussein Abdulghani, Osama Hawsawi, Marek Hamšík, Peter Pekarík, Marko Arnautović and Romelu Lukaku as 104th global player with 138 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Fernando Muslera",
+        "pais": "Uruguay",
+        "confederacio": "CONMEBOL",
+        "valor": 138,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Walter Centeno",
+                "pais": "Costa Rica"
+              },
+              {
+                "nom": "Jari Litmanen",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Rigobert Song",
+                "pais": "Cameroon"
+              },
+              {
+                "nom": "Hatem Aqel",
+                "pais": "Jordan"
+              },
+              {
+                "nom": "Miroslav Klose",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Jaime Penedo",
+                "pais": "Panama"
+              },
+              {
+                "nom": "Ildefons Lima",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Olivier Giroud",
+                "pais": "France"
+              },
+              {
+                "nom": "Antoine Griezmann",
+                "pais": "France"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Mokhtar Dahari",
+                "pais": "Malaysia"
+              },
+              {
+                "nom": "Amado Guevara",
+                "pais": "Honduras"
+              },
+              {
+                "nom": "Hussein Abdulghani",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Osama Hawsawi",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Marek Hamšík",
+                "pais": "Slovakia"
+              },
+              {
+                "nom": "Peter Pekarík",
+                "pais": "Slovakia"
+              },
+              {
+                "nom": "Marko Arnautović",
+                "pais": "Austria"
+              },
+              {
+                "nom": "Romelu Lukaku",
+                "pais": "Belgium"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 18,
+        "rank_global": 104,
+        "ambit": "global"
+      },
+      "ts": 1797116398.301036,
+      "collage": "collages\\8c248077-d8e0-4327-b167-f226662455bb.webp"
     }
   ],
   "baseline": {
@@ -17752,6 +17849,16 @@
         "inici": "2013",
         "final": "2026",
         "actiu": true,
+        "ultim_partit": "2026-06-26"
+      },
+      "Fernando Muslera": {
+        "alias": "Fernando Muslera",
+        "pais": "Uruguay",
+        "confederacio": "CONMEBOL",
+        "valor": 138,
+        "inici": "2009",
+        "final": "2026",
+        "actiu": false,
         "ultim_partit": "2026-06-26"
       }
     },

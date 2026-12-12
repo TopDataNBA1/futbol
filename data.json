@@ -16155,6 +16155,270 @@
       },
       "ts": 1797116217.472055,
       "collage": "collages\\90bb9c3c-474b-4750-9016-964ac8e79f80.webp"
+    },
+    {
+      "id": "b30b2677-0370-4558-8069-a3cb0bbc7ca1",
+      "text": "Michael Amir Murillo reaches Fidel Escobar as 13th Panama, 76th CONCACAF, 589th global player with 102 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Michael Amir Murillo",
+        "pais": "Panama",
+        "confederacio": "CONCACAF",
+        "valor": 102,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Fidel Escobar",
+                "pais": "Panama"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 13,
+        "rank_confederacio": 76,
+        "rank_global": 589,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116255.021618,
+      "collage": "collages\\b30b2677-0370-4558-8069-a3cb0bbc7ca1.webp"
+    },
+    {
+      "id": "87373c76-2f75-4cda-8c65-eaafabcfe3df",
+      "text": "Fidel Escobar surpasses Michael Amir Murillo and reaches Felipe Baloy as 12th Panama, 73rd CONCACAF, 563rd global player with 103 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Fidel Escobar",
+        "pais": "Panama",
+        "confederacio": "CONCACAF",
+        "valor": 103,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Michael Amir Murillo",
+                "pais": "Panama"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Felipe Baloy",
+                "pais": "Panama"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 12,
+        "rank_confederacio": 73,
+        "rank_global": 563,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116255.234565,
+      "collage": "collages\\87373c76-2f75-4cda-8c65-eaafabcfe3df.webp"
+    },
+    {
+      "id": "6d754bc5-0216-47d3-b2b1-9b3c2b48a08d",
+      "text": "Yoel Bárcenas surpasses Luis Tejada and reaches Eric Davis as 8th Panama, 57th CONCACAF, 429th global player with 109 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Yoel Bárcenas",
+        "pais": "Panama",
+        "confederacio": "CONCACAF",
+        "valor": 109,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Luis Tejada",
+                "pais": "Panama"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Eric Davis",
+                "pais": "Panama"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 8,
+        "rank_confederacio": 57,
+        "rank_global": 429,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116255.447481,
+      "collage": "collages\\6d754bc5-0216-47d3-b2b1-9b3c2b48a08d.webp"
+    },
+    {
+      "id": "7f312699-7465-4235-97ec-f98d1c4f7111",
+      "text": "Harry Kane (1st England) surpasses Edwin van der Sar, Lukas Podolski and Kevin De Bruyne and reaches Kim Källström, Andrés Iniesta and Thomas Müller as 53rd UEFA, 160th global player with 131 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Harry Kane",
+        "pais": "England",
+        "confederacio": "UEFA",
+        "valor": 131,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Edwin van der Sar",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Lukas Podolski",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Kevin De Bruyne",
+                "pais": "Belgium"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Kim Källström",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Andrés Iniesta",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Thomas Müller",
+                "pais": "Germany"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 53,
+        "rank_global": 160,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116255.694401,
+      "collage": "collages\\7f312699-7465-4235-97ec-f98d1c4f7111.webp"
+    },
+    {
+      "id": "43047726-baab-4bbc-9e33-e565554d5879",
+      "text": "Alberto Quintero (3rd Panama, 16th CONCACAF) surpasses Abdullah Zubromawi, Marko Kristal, Cafu, Lilian Thuram, Amer Deeb, Michael Mifsud, Axel Witsel and Idrissa Gueye and reaches Thomas Ravelli, Sergio Busquets, Luis Suárez, Tomás Rincón and Akram Afif as 82nd global player with 143 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Alberto Quintero",
+        "pais": "Panama",
+        "confederacio": "CONCACAF",
+        "valor": 143,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Abdullah Zubromawi",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Marko Kristal",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Cafu",
+                "pais": "Brazil"
+              },
+              {
+                "nom": "Lilian Thuram",
+                "pais": "France"
+              },
+              {
+                "nom": "Amer Deeb",
+                "pais": "Jordan"
+              },
+              {
+                "nom": "Michael Mifsud",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Axel Witsel",
+                "pais": "Belgium"
+              },
+              {
+                "nom": "Idrissa Gueye",
+                "pais": "Senegal"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Thomas Ravelli",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Sergio Busquets",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Luis Suárez",
+                "pais": "Uruguay"
+              },
+              {
+                "nom": "Tomás Rincón",
+                "pais": "Venezuela"
+              },
+              {
+                "nom": "Akram Afif",
+                "pais": "Qatar"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 16,
+        "rank_global": 82,
+        "ambit": "global"
+      },
+      "ts": 1797116256.124257,
+      "collage": "collages\\43047726-baab-4bbc-9e33-e565554d5879.webp"
+    },
+    {
+      "id": "b51c2650-3002-4f3f-9c4e-b18e3efccf0a",
+      "text": "Eric Davis surpasses Yoel Bárcenas as 8th Panama, 53rd CONCACAF, 407th global player with 110 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Eric Davis",
+        "pais": "Panama",
+        "confederacio": "CONCACAF",
+        "valor": 110,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Yoel Bárcenas",
+                "pais": "Panama"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 8,
+        "rank_confederacio": 53,
+        "rank_global": 407,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116256.410161,
+      "collage": "collages\\b51c2650-3002-4f3f-9c4e-b18e3efccf0a.webp"
     }
   ],
   "baseline": {
@@ -16586,7 +16850,7 @@
         "alias": "Harry Kane",
         "pais": "England",
         "confederacio": "UEFA",
-        "valor": 130,
+        "valor": 131,
         "inici": "2015",
         "final": "2026",
         "actiu": true
@@ -16778,7 +17042,7 @@
         "alias": "Michael Amir Murillo",
         "pais": "Panama",
         "confederacio": "CONCACAF",
-        "valor": 101,
+        "valor": 102,
         "inici": "2016",
         "final": "2026",
         "actiu": true,
@@ -16788,7 +17052,7 @@
         "alias": "Yoel Bárcenas",
         "pais": "Panama",
         "confederacio": "CONCACAF",
-        "valor": 108,
+        "valor": 109,
         "inici": "2014",
         "final": "2026",
         "actiu": true,
@@ -17043,6 +17307,36 @@
         "final": "2026",
         "actiu": false,
         "ultim_partit": "2026-07-02"
+      },
+      "Fidel Escobar": {
+        "alias": "Fidel Escobar",
+        "pais": "Panama",
+        "confederacio": "CONCACAF",
+        "valor": 103,
+        "inici": "2015",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-06-27"
+      },
+      "Alberto Quintero": {
+        "alias": "Alberto Quintero",
+        "pais": "Panama",
+        "confederacio": "CONCACAF",
+        "valor": 143,
+        "inici": "2007",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-06-27"
+      },
+      "Eric Davis": {
+        "alias": "Eric Davis",
+        "pais": "Panama",
+        "confederacio": "CONCACAF",
+        "valor": 110,
+        "inici": "2010",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-06-27"
       }
     },
     "Gols": {

@@ -19604,6 +19604,139 @@
       },
       "ts": 1797117809.447593,
       "collage": "collages\\2eff3cde-7085-4262-b202-72c35d065469.webp"
+    },
+    {
+      "id": "a33cd166-8d35-4537-9a3c-2708906b34d1",
+      "text": "Remo Freuler (7th Switzerland) surpasses Thorbjørn Svenssen, Ioannis Okkas, Dirk Kuyt, Per Mertesacker, Ivica Olić, Martin Škrtel and Henri Anier and reaches Billy Wright, Jürgen Kohler, Mihails Zemļinskis, Sami Hyypiä, Jonatan Johansson, Stiliyan Petrov, Josip Šimunić, Tomáš Rosický, Branislav Ivanović, Yuri Zhirkov, Domagoj Vida and Andy Robertson as 190th UEFA, 512th global player with 105 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Remo Freuler",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 105,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Thorbjørn Svenssen",
+                "pais": "Norway"
+              },
+              {
+                "nom": "Ioannis Okkas",
+                "pais": "Cyprus"
+              },
+              {
+                "nom": "Dirk Kuyt",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Per Mertesacker",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Ivica Olić",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Martin Škrtel",
+                "pais": "Slovakia"
+              },
+              {
+                "nom": "Henri Anier",
+                "pais": "Estonia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Billy Wright",
+                "pais": "England"
+              },
+              {
+                "nom": "Jürgen Kohler",
+                "pais": "West Germany"
+              },
+              {
+                "nom": "Mihails Zemļinskis",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Sami Hyypiä",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Jonatan Johansson",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Stiliyan Petrov",
+                "pais": "Bulgaria"
+              },
+              {
+                "nom": "Josip Šimunić",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Tomáš Rosický",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "Branislav Ivanović",
+                "pais": "Serbia and Montenegro"
+              },
+              {
+                "nom": "Yuri Zhirkov",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Domagoj Vida",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Andy Robertson",
+                "pais": "Scotland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 7,
+        "rank_confederacio": 190,
+        "rank_global": 512,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117840.96063,
+      "collage": "collages\\a33cd166-8d35-4537-9a3c-2708906b34d1.webp"
+    },
+    {
+      "id": "02ff6868-df89-4eb5-baf1-429036cf7c28",
+      "text": "Ricardo Rodriguez reaches Granit Xhaka as 1st Switzerland, 12th UEFA, 42nd global player with 155 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ricardo Rodriguez",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 155,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Granit Xhaka",
+                "pais": "Switzerland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 12,
+        "rank_global": 42,
+        "ambit": "compatriota"
+      },
+      "ts": 1797117841.635403,
+      "collage": "collages\\02ff6868-df89-4eb5-baf1-429036cf7c28.webp"
     }
   ],
   "baseline": {
@@ -19999,7 +20132,7 @@
         "alias": "Ricardo Rodriguez",
         "pais": "Switzerland",
         "confederacio": "UEFA",
-        "valor": 154,
+        "valor": 155,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -20337,7 +20470,7 @@
         "alias": "Remo Freuler",
         "pais": "Switzerland",
         "confederacio": "UEFA",
-        "valor": 104,
+        "valor": 105,
         "inici": "2017",
         "final": "2026",
         "actiu": true,

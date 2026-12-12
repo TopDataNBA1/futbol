@@ -17241,6 +17241,62 @@
       },
       "ts": 1797116532.290708,
       "collage": "collages\\5ed8bb6e-d97d-4c52-b902-63eda3e7f080.webp"
+    },
+    {
+      "id": "7c17845a-01b1-4c53-ae62-c4c5dfc5ecbf",
+      "text": "Virgil van Dijk reaches Phillip Cocu as 10th Netherlands, 239th UEFA, 626th global player with 101 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Virgil van Dijk",
+        "pais": "Netherlands",
+        "confederacio": "UEFA",
+        "valor": 101,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Phillip Cocu",
+                "pais": "Netherlands"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 10,
+        "rank_confederacio": 239,
+        "rank_global": 626,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116560.23211,
+      "collage": "collages\\7c17845a-01b1-4c53-ae62-c4c5dfc5ecbf.webp"
+    },
+    {
+      "id": "d9cfb10b-a111-4ec9-8ca2-78e8b5190ab3",
+      "text": "Memphis Depay surpasses Frank de Boer as 3rd Netherlands, 127th UEFA, 354th global player with 113 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Memphis Depay",
+        "pais": "Netherlands",
+        "confederacio": "UEFA",
+        "valor": 113,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Frank de Boer",
+                "pais": "Netherlands"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 127,
+        "rank_global": 354,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116560.626979,
+      "collage": "collages\\d9cfb10b-a111-4ec9-8ca2-78e8b5190ab3.webp"
     }
   ],
   "baseline": {
@@ -18208,6 +18264,26 @@
         "inici": "2008",
         "final": "2026",
         "actiu": false,
+        "ultim_partit": "2026-06-25"
+      },
+      "Virgil van Dijk": {
+        "alias": "Virgil van Dijk",
+        "pais": "Netherlands",
+        "confederacio": "UEFA",
+        "valor": 101,
+        "inici": "2015",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-10-04"
+      },
+      "Memphis Depay": {
+        "alias": "Memphis Depay",
+        "pais": "Netherlands",
+        "confederacio": "UEFA",
+        "valor": 113,
+        "inici": "2013",
+        "final": "2026",
+        "actiu": true,
         "ultim_partit": "2026-06-25"
       }
     },

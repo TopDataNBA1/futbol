@@ -18200,6 +18200,119 @@
       },
       "ts": 1797117005.423532,
       "collage": "collages\\f71182d7-9605-4ead-b0c0-dea770d805eb.webp"
+    },
+    {
+      "id": "6c10bbb6-d160-4576-9bd9-9444ba7b87e9",
+      "text": "Ben Davies (4th Wales) surpasses Billy Wright, Jürgen Kohler, Mihails Zemļinskis, Sami Hyypiä, Jonatan Johansson, Stiliyan Petrov, Josip Šimunić, Tomáš Rosický, Branislav Ivanović, Yuri Zhirkov and Domagoj Vida and reaches Bobby Charlton, Imants Bleidelis, Henrik Larsson, Giovanni van Bronckhorst, Frank Lampard, Óscar Sonejee, Joel Lindpere, Aleksandr Dmitrijev, Ivan Rakitić and Elseid Hysaj as 180th UEFA, 493rd global player with 106 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ben Davies",
+        "pais": "Wales",
+        "confederacio": "UEFA",
+        "valor": 106,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Billy Wright",
+                "pais": "England"
+              },
+              {
+                "nom": "Jürgen Kohler",
+                "pais": "West Germany"
+              },
+              {
+                "nom": "Mihails Zemļinskis",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Sami Hyypiä",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Jonatan Johansson",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Stiliyan Petrov",
+                "pais": "Bulgaria"
+              },
+              {
+                "nom": "Josip Šimunić",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Tomáš Rosický",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "Branislav Ivanović",
+                "pais": "Serbia and Montenegro"
+              },
+              {
+                "nom": "Yuri Zhirkov",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Domagoj Vida",
+                "pais": "Croatia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Bobby Charlton",
+                "pais": "England"
+              },
+              {
+                "nom": "Imants Bleidelis",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Henrik Larsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Giovanni van Bronckhorst",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Frank Lampard",
+                "pais": "England"
+              },
+              {
+                "nom": "Óscar Sonejee",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Joel Lindpere",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Aleksandr Dmitrijev",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Ivan Rakitić",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Elseid Hysaj",
+                "pais": "Albania"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 180,
+        "rank_global": 493,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117136.365541,
+      "collage": "collages\\6c10bbb6-d160-4576-9bd9-9444ba7b87e9.webp"
     }
   ],
   "baseline": {
@@ -18406,7 +18519,7 @@
         "alias": "Ben Davies",
         "pais": "Wales",
         "confederacio": "UEFA",
-        "valor": 105,
+        "valor": 106,
         "inici": "2012",
         "final": "2026",
         "actiu": true

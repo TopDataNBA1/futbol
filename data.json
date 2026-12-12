@@ -18730,6 +18730,95 @@
       },
       "ts": 1797117280.007454,
       "collage": "collages\\8c52b072-eb09-476b-9a8a-9bf1f8616ea4.webp"
+    },
+    {
+      "id": "76266c4b-6790-4476-aa53-d523a44a5fd3",
+      "text": "Karol Mets (12th Estonia) surpasses Niclas Alexandersson, Rafael van der Vaart, Balázs Dzsudzsák, Chris Gunter, Dries Mertens, Jakub Błaszczykowski, Wayne Hennessey, Lukas Hradecky and Aleksandar Mitrović and reaches Carmel Busuttil, Fernando Couto, Kevin Kilbane, John Arne Riise, Fernando Torres and Cesc Fàbregas as 147th UEFA, 407th global player with 110 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Karol Mets",
+        "pais": "Estonia",
+        "confederacio": "UEFA",
+        "valor": 110,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Niclas Alexandersson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Rafael van der Vaart",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Balázs Dzsudzsák",
+                "pais": "Hungary"
+              },
+              {
+                "nom": "Chris Gunter",
+                "pais": "Wales"
+              },
+              {
+                "nom": "Dries Mertens",
+                "pais": "Belgium"
+              },
+              {
+                "nom": "Jakub Błaszczykowski",
+                "pais": "Poland"
+              },
+              {
+                "nom": "Wayne Hennessey",
+                "pais": "Wales"
+              },
+              {
+                "nom": "Lukas Hradecky",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Aleksandar Mitrović",
+                "pais": "Serbia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Carmel Busuttil",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Fernando Couto",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Kevin Kilbane",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "John Arne Riise",
+                "pais": "Norway"
+              },
+              {
+                "nom": "Fernando Torres",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Cesc Fàbregas",
+                "pais": "Spain"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 12,
+        "rank_confederacio": 147,
+        "rank_global": 407,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117316.349855,
+      "collage": "collages\\76266c4b-6790-4476-aa53-d523a44a5fd3.webp"
     }
   ],
   "baseline": {
@@ -19098,7 +19187,7 @@
         "alias": "Karol Mets",
         "pais": "Estonia",
         "confederacio": "UEFA",
-        "valor": 109,
+        "valor": 110,
         "inici": "2013",
         "final": "2026",
         "actiu": true

@@ -19737,6 +19737,34 @@
       },
       "ts": 1797117841.635403,
       "collage": "collages\\02ff6868-df89-4eb5-baf1-429036cf7c28.webp"
+    },
+    {
+      "id": "203de22c-2218-44ae-bb47-2054658d3014",
+      "text": "Moisés San Nicolás surpasses Marc Vales as 4th Andorra, 163rd UEFA, 449th global player with 108 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Moisés San Nicolás",
+        "pais": "Andorra",
+        "confederacio": "UEFA",
+        "valor": 108,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Marc Vales",
+                "pais": "Andorra"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 163,
+        "rank_global": 449,
+        "ambit": "compatriota"
+      },
+      "ts": 1797117874.902499,
+      "collage": "collages\\203de22c-2218-44ae-bb47-2054658d3014.webp"
     }
   ],
   "baseline": {
@@ -19808,7 +19836,7 @@
         "alias": "Moisés San Nicolás",
         "pais": "Andorra",
         "confederacio": "UEFA",
-        "valor": 107,
+        "valor": 108,
         "inici": "2012",
         "final": "2026",
         "actiu": true

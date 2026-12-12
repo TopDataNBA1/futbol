@@ -19858,6 +19858,120 @@
       },
       "ts": 1797117922.774358,
       "collage": "collages\\d9474cdb-0069-48c3-b143-6870795b29d6.webp"
+    },
+    {
+      "id": "0c372430-9c25-400c-91f5-13395c34084e",
+      "text": "Laurent Jans (1st Luxembourg) surpasses Ragnar Klavan, Manuel Neuer and Guram Kashia and reaches Edwin van der Sar and Lukas Podolski as 56th UEFA, 171st global player with 130 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Laurent Jans",
+        "pais": "Luxembourg",
+        "confederacio": "UEFA",
+        "valor": 130,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Ragnar Klavan",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Manuel Neuer",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Guram Kashia",
+                "pais": "Georgia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Edwin van der Sar",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Lukas Podolski",
+                "pais": "Germany"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 56,
+        "rank_global": 171,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117970.392357,
+      "collage": "collages\\0c372430-9c25-400c-91f5-13395c34084e.webp"
+    },
+    {
+      "id": "e93a1d99-6862-4497-a361-627f24e21cda",
+      "text": "Karol Mets (12th Estonia) surpasses Carmel Busuttil, Fernando Couto, Kevin Kilbane, John Arne Riise, Fernando Torres and Cesc Fàbregas and reaches Andriy Shevchenko, Igor Akinfeev and Gareth Bale as 144th UEFA, 394th global player with 111 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Karol Mets",
+        "pais": "Estonia",
+        "confederacio": "UEFA",
+        "valor": 111,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Carmel Busuttil",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Fernando Couto",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Kevin Kilbane",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "John Arne Riise",
+                "pais": "Norway"
+              },
+              {
+                "nom": "Fernando Torres",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Cesc Fàbregas",
+                "pais": "Spain"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Andriy Shevchenko",
+                "pais": "Ukraine"
+              },
+              {
+                "nom": "Igor Akinfeev",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Gareth Bale",
+                "pais": "Wales"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 12,
+        "rank_confederacio": 144,
+        "rank_global": 394,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117970.746238,
+      "collage": "collages\\e93a1d99-6862-4497-a361-627f24e21cda.webp"
     }
   ],
   "baseline": {
@@ -20217,7 +20331,7 @@
         "alias": "Laurent Jans",
         "pais": "Luxembourg",
         "confederacio": "UEFA",
-        "valor": 129,
+        "valor": 130,
         "inici": "2012",
         "final": "2026",
         "actiu": true
@@ -20226,7 +20340,7 @@
         "alias": "Karol Mets",
         "pais": "Estonia",
         "confederacio": "UEFA",
-        "valor": 110,
+        "valor": 111,
         "inici": "2013",
         "final": "2026",
         "actiu": true

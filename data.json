@@ -15104,6 +15104,55 @@
       },
       "ts": 1797115896.540113,
       "collage": "collages\\af181740-550f-437c-82b5-92f5b4b8e591.webp"
+    },
+    {
+      "id": "087afc70-ecb8-4860-8d97-998144bbbbe6",
+      "text": "Achraf Hakimi (2nd Morocco) surpasses Ahmed Shobair, Radhi Jaïdi, Didier Drogba and Islam Slimani and reaches Mohamed Elneny as 39th CAF, 493rd global player with 106 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Achraf Hakimi",
+        "pais": "Morocco",
+        "confederacio": "CAF",
+        "valor": 106,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Ahmed Shobair",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Radhi Jaïdi",
+                "pais": "Tunisia"
+              },
+              {
+                "nom": "Didier Drogba",
+                "pais": "Ivory Coast"
+              },
+              {
+                "nom": "Islam Slimani",
+                "pais": "Algeria"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Mohamed Elneny",
+                "pais": "Egypt"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 39,
+        "rank_global": 493,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115925.983431,
+      "collage": "collages\\087afc70-ecb8-4860-8d97-998144bbbbe6.webp"
     }
   ],
   "baseline": {
@@ -15571,7 +15620,7 @@
         "alias": "Achraf Hakimi",
         "pais": "Morocco",
         "confederacio": "CAF",
-        "valor": 105,
+        "valor": 106,
         "inici": "2016",
         "final": "2026",
         "actiu": true

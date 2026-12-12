@@ -17924,6 +17924,38 @@
       },
       "ts": 1797116844.403341,
       "collage": "collages\\666f2211-24d6-465e-a7ed-066e8deee6f0.webp"
+    },
+    {
+      "id": "c66bb427-66fa-472a-8d91-1512a83b6b3d",
+      "text": "Edin Džeko (1st Bosnia and Herzegovina) surpasses Christian Eriksen and Ricardo Rodriguez as 12th UEFA, 43rd global player with 154 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Edin Džeko",
+        "pais": "Bosnia and Herzegovina",
+        "confederacio": "UEFA",
+        "valor": 154,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Christian Eriksen",
+                "pais": "Denmark"
+              },
+              {
+                "nom": "Ricardo Rodriguez",
+                "pais": "Switzerland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 12,
+        "rank_global": 43,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116889.687116,
+      "collage": "collages\\c66bb427-66fa-472a-8d91-1512a83b6b3d.webp"
     }
   ],
   "baseline": {
@@ -18454,7 +18486,7 @@
         "alias": "Edin Džeko",
         "pais": "Bosnia and Herzegovina",
         "confederacio": "UEFA",
-        "valor": 153,
+        "valor": 154,
         "inici": "2007",
         "final": "2026",
         "actiu": true

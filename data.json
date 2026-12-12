@@ -18819,6 +18819,79 @@
       },
       "ts": 1797117316.349855,
       "collage": "collages\\76266c4b-6790-4476-aa53-d523a44a5fd3.webp"
+    },
+    {
+      "id": "e27bc640-fbe9-495b-925b-0d6a54a05b4f",
+      "text": "Laurent Jans (1st Luxembourg) surpasses Márcio Vieira and reaches Ragnar Klavan, Manuel Neuer and Guram Kashia as 58th UEFA, 180th global player with 129 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Laurent Jans",
+        "pais": "Luxembourg",
+        "confederacio": "UEFA",
+        "valor": 129,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Márcio Vieira",
+                "pais": "Andorra"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Ragnar Klavan",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Manuel Neuer",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Guram Kashia",
+                "pais": "Georgia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 58,
+        "rank_global": 180,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117346.266968,
+      "collage": "collages\\e27bc640-fbe9-495b-925b-0d6a54a05b4f.webp"
+    },
+    {
+      "id": "68abdacd-3c63-4da1-9b4a-c0a1a043f278",
+      "text": "Aron Gunnarsson surpasses Birkir Bjarnason as 1st Iceland, 116th UEFA, 333rd global player with 114 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Aron Gunnarsson",
+        "pais": "Iceland",
+        "confederacio": "UEFA",
+        "valor": 114,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Birkir Bjarnason",
+                "pais": "Iceland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 116,
+        "rank_global": 333,
+        "ambit": "compatriota"
+      },
+      "ts": 1797117346.885762,
+      "collage": "collages\\68abdacd-3c63-4da1-9b4a-c0a1a043f278.webp"
     }
   ],
   "baseline": {
@@ -19178,7 +19251,7 @@
         "alias": "Laurent Jans",
         "pais": "Luxembourg",
         "confederacio": "UEFA",
-        "valor": 128,
+        "valor": 129,
         "inici": "2012",
         "final": "2026",
         "actiu": true
@@ -19367,7 +19440,7 @@
         "alias": "Aron Gunnarsson",
         "pais": "Iceland",
         "confederacio": "UEFA",
-        "valor": 113,
+        "valor": 114,
         "inici": "2008",
         "final": "2026",
         "actiu": true

@@ -17325,6 +17325,161 @@
       },
       "ts": 1797116591.791325,
       "collage": "collages\\17f2d318-d5a0-4097-9716-5b39b0892349.webp"
+    },
+    {
+      "id": "5a13739e-64ab-4d2e-9283-ccf95ca86a42",
+      "text": "Enner Valencia (4th Ecuador) surpasses Jean Beausejour and André Carrillo and reaches Carlos Gamarra and Cristian Rodríguez as 46th CONMEBOL, 407th global player with 110 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Enner Valencia",
+        "pais": "Ecuador",
+        "confederacio": "CONMEBOL",
+        "valor": 110,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Jean Beausejour",
+                "pais": "Chile"
+              },
+              {
+                "nom": "André Carrillo",
+                "pais": "Peru"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Carlos Gamarra",
+                "pais": "Paraguay"
+              },
+              {
+                "nom": "Cristian Rodríguez",
+                "pais": "Uruguay"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 46,
+        "rank_global": 407,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116620.592355,
+      "collage": "collages\\5a13739e-64ab-4d2e-9283-ccf95ca86a42.webp"
+    },
+    {
+      "id": "251424e9-f09c-4709-ac4c-e6698672ff71",
+      "text": "Manuel Neuer (4th Germany) surpasses Márcio Vieira and Laurent Jans and reaches Ragnar Klavan and Guram Kashia as 58th UEFA, 180th global player with 129 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Manuel Neuer",
+        "pais": "Germany",
+        "confederacio": "UEFA",
+        "valor": 129,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Márcio Vieira",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Laurent Jans",
+                "pais": "Luxembourg"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Ragnar Klavan",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Guram Kashia",
+                "pais": "Georgia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 58,
+        "rank_global": 180,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116620.804285,
+      "collage": "collages\\251424e9-f09c-4709-ac4c-e6698672ff71.webp"
+    },
+    {
+      "id": "32b735b1-e957-434c-9ff8-5aee9407401b",
+      "text": "Joshua Kimmich (6th Germany) surpasses Heinz Hermann, Karel Poborský, John O'Shea, David Alaba and Thibaut Courtois and reaches Pat Jennings, David Carabott, Theodoros Zagorakis and Andrej Kramarić as 93rd UEFA, 270th global player with 119 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Joshua Kimmich",
+        "pais": "Germany",
+        "confederacio": "UEFA",
+        "valor": 119,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Heinz Hermann",
+                "pais": "Switzerland"
+              },
+              {
+                "nom": "Karel Poborský",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "John O'Shea",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "David Alaba",
+                "pais": "Austria"
+              },
+              {
+                "nom": "Thibaut Courtois",
+                "pais": "Belgium"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Pat Jennings",
+                "pais": "Northern Ireland"
+              },
+              {
+                "nom": "David Carabott",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Theodoros Zagorakis",
+                "pais": "Greece"
+              },
+              {
+                "nom": "Andrej Kramarić",
+                "pais": "Croatia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 6,
+        "rank_confederacio": 93,
+        "rank_global": 270,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116621.014214,
+      "collage": "collages\\32b735b1-e957-434c-9ff8-5aee9407401b.webp"
     }
   ],
   "baseline": {
@@ -17495,7 +17650,7 @@
         "alias": "Joshua Kimmich",
         "pais": "Germany",
         "confederacio": "UEFA",
-        "valor": 118,
+        "valor": 119,
         "inici": "2016",
         "final": "2026",
         "actiu": true
@@ -18313,6 +18468,26 @@
         "final": "2026",
         "actiu": true,
         "ultim_partit": "2026-06-25"
+      },
+      "Enner Valencia": {
+        "alias": "Enner Valencia",
+        "pais": "Ecuador",
+        "confederacio": "CONMEBOL",
+        "valor": 110,
+        "inici": "2012",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-06-30"
+      },
+      "Manuel Neuer": {
+        "alias": "Manuel Neuer",
+        "pais": "Germany",
+        "confederacio": "UEFA",
+        "valor": 129,
+        "inici": "2009",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-06-29"
       }
     },
     "Gols": {

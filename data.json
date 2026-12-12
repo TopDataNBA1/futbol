@@ -20792,6 +20792,119 @@
       },
       "ts": 1797118292.462148,
       "collage": "collages\\2c1428fa-6509-47db-a507-c81d6666bb11.webp"
+    },
+    {
+      "id": "a2c120cb-f312-4e93-bad2-9b597451c22c",
+      "text": "Andy Robertson (1st Scotland) surpasses Billy Wright, Jürgen Kohler, Mihails Zemļinskis, Sami Hyypiä, Jonatan Johansson, Stiliyan Petrov, Josip Šimunić, Tomáš Rosický, Branislav Ivanović, Yuri Zhirkov, Domagoj Vida and Remo Freuler and reaches Bobby Charlton, Imants Bleidelis, Henrik Larsson, Giovanni van Bronckhorst, Frank Lampard, Óscar Sonejee, Joel Lindpere, Aleksandr Dmitrijev and Ivan Rakitić as 180th UEFA, 493rd global player with 106 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Andy Robertson",
+        "pais": "Scotland",
+        "confederacio": "UEFA",
+        "valor": 106,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Billy Wright",
+                "pais": "England"
+              },
+              {
+                "nom": "Jürgen Kohler",
+                "pais": "West Germany"
+              },
+              {
+                "nom": "Mihails Zemļinskis",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Sami Hyypiä",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Jonatan Johansson",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Stiliyan Petrov",
+                "pais": "Bulgaria"
+              },
+              {
+                "nom": "Josip Šimunić",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Tomáš Rosický",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "Branislav Ivanović",
+                "pais": "Serbia and Montenegro"
+              },
+              {
+                "nom": "Yuri Zhirkov",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Domagoj Vida",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Remo Freuler",
+                "pais": "Switzerland"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Bobby Charlton",
+                "pais": "England"
+              },
+              {
+                "nom": "Imants Bleidelis",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Henrik Larsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Giovanni van Bronckhorst",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Frank Lampard",
+                "pais": "England"
+              },
+              {
+                "nom": "Óscar Sonejee",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Joel Lindpere",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Aleksandr Dmitrijev",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Ivan Rakitić",
+                "pais": "Croatia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 180,
+        "rank_global": 493,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118354.904642,
+      "collage": "collages\\a2c120cb-f312-4e93-bad2-9b597451c22c.webp"
     }
   ],
   "baseline": {
@@ -21455,7 +21568,7 @@
         "alias": "Andy Robertson",
         "pais": "Scotland",
         "confederacio": "UEFA",
-        "valor": 105,
+        "valor": 106,
         "inici": "2014",
         "final": "2026",
         "actiu": true,

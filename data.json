@@ -18313,6 +18313,71 @@
       },
       "ts": 1797117136.365541,
       "collage": "collages\\6c10bbb6-d160-4576-9bd9-9444ba7b87e9.webp"
+    },
+    {
+      "id": "39faa192-32c5-4dd3-a943-190744666f4a",
+      "text": "Joshua Kimmich (6th Germany) surpasses Pat Jennings, David Carabott, Theodoros Zagorakis and Andrej Kramarić and reaches Mart Poom, Gilbert Agius, Rüştü Reçber, Wayne Rooney and Kasper Schmeichel as 88th UEFA, 258th global player with 120 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Joshua Kimmich",
+        "pais": "Germany",
+        "confederacio": "UEFA",
+        "valor": 120,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Pat Jennings",
+                "pais": "Northern Ireland"
+              },
+              {
+                "nom": "David Carabott",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Theodoros Zagorakis",
+                "pais": "Greece"
+              },
+              {
+                "nom": "Andrej Kramarić",
+                "pais": "Croatia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Mart Poom",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Gilbert Agius",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Rüştü Reçber",
+                "pais": "Turkey"
+              },
+              {
+                "nom": "Wayne Rooney",
+                "pais": "England"
+              },
+              {
+                "nom": "Kasper Schmeichel",
+                "pais": "Denmark"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 6,
+        "rank_confederacio": 88,
+        "rank_global": 258,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117166.769951,
+      "collage": "collages\\39faa192-32c5-4dd3-a943-190744666f4a.webp"
     }
   ],
   "baseline": {
@@ -18483,7 +18548,7 @@
         "alias": "Joshua Kimmich",
         "pais": "Germany",
         "confederacio": "UEFA",
-        "valor": 119,
+        "valor": 120,
         "inici": "2016",
         "final": "2026",
         "actiu": true

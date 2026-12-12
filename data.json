@@ -14704,6 +14704,93 @@
       },
       "ts": 1797115756.273737,
       "collage": "collages\\a931d8a5-0b98-4458-9c82-48cea76cfaa6.webp"
+    },
+    {
+      "id": "9d52661c-688f-466c-b2f1-42cf20630034",
+      "text": "235th international cap for Cristiano Ronaldo. 1st Portugal, 1st UEFA, 1st global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Cristiano Ronaldo",
+        "pais": "Portugal",
+        "confederacio": "UEFA",
+        "valor": 235,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 1,
+        "rank_global": 1,
+        "ambit": "cap"
+      },
+      "ts": 1797115790.99544,
+      "collage": "collages\\9d52661c-688f-466c-b2f1-42cf20630034.webp"
+    },
+    {
+      "id": "5f27d66d-c6ba-452f-b47d-26bd239f1feb",
+      "text": "Bernardo Silva (5th Portugal) surpasses Roland Nilsson, Marcel Desailly, Andrea Pirlo and Kostas Katsouranis and reaches Olof Mellberg, Daniele De Rossi, Giorgio Chiellini, Dušan Tadić, David Alaba and Thibaut Courtois as 101st UEFA, 290th global player with 117 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Bernardo Silva",
+        "pais": "Portugal",
+        "confederacio": "UEFA",
+        "valor": 117,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Roland Nilsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Marcel Desailly",
+                "pais": "France"
+              },
+              {
+                "nom": "Andrea Pirlo",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Kostas Katsouranis",
+                "pais": "Greece"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Olof Mellberg",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Daniele De Rossi",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Giorgio Chiellini",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Dušan Tadić",
+                "pais": "Serbia"
+              },
+              {
+                "nom": "David Alaba",
+                "pais": "Austria"
+              },
+              {
+                "nom": "Thibaut Courtois",
+                "pais": "Belgium"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 101,
+        "rank_global": 290,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115791.441292,
+      "collage": "collages\\5f27d66d-c6ba-452f-b47d-26bd239f1feb.webp"
     }
   ],
   "baseline": {
@@ -14919,7 +15006,7 @@
         "alias": "Cristiano Ronaldo",
         "pais": "Portugal",
         "confederacio": "UEFA",
-        "valor": 234,
+        "valor": 235,
         "inici": "2003",
         "final": "2026",
         "actiu": true
@@ -15162,7 +15249,7 @@
         "alias": "Bernardo Silva",
         "pais": "Portugal",
         "confederacio": "UEFA",
-        "valor": 116,
+        "valor": 117,
         "inici": "2015",
         "final": "2026",
         "actiu": true

@@ -17694,6 +17694,47 @@
       },
       "ts": 1797116749.574406,
       "collage": "collages\\a2a04a37-b112-4ec4-b0d0-6850ad95ca71.webp"
+    },
+    {
+      "id": "29d5cc2c-1210-4530-a538-b95b92b61c85",
+      "text": "Christian Eriksen (1st Denmark, 12th UEFA) surpasses Michael Bradley and reaches Fawzi Bashir and Yasuhito Endō as 44th global player with 152 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Christian Eriksen",
+        "pais": "Denmark",
+        "confederacio": "UEFA",
+        "valor": 152,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Michael Bradley",
+                "pais": "United States"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Fawzi Bashir",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Yasuhito Endō",
+                "pais": "Japan"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 12,
+        "rank_global": 44,
+        "ambit": "global"
+      },
+      "ts": 1797116778.960855,
+      "collage": "collages\\29d5cc2c-1210-4530-a538-b95b92b61c85.webp"
     }
   ],
   "baseline": {
@@ -18712,6 +18753,16 @@
         "final": "2026",
         "actiu": false,
         "ultim_partit": "2026-06-24"
+      },
+      "Christian Eriksen": {
+        "alias": "Christian Eriksen",
+        "pais": "Denmark",
+        "confederacio": "UEFA",
+        "valor": 152,
+        "inici": "2010",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-06-06"
       }
     },
     "Gols": {

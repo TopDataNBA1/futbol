@@ -21153,6 +21153,75 @@
       },
       "ts": 1797118451.31847,
       "collage": "collages\\0ae2fa72-963d-4f0d-b0d0-bb4ca5ce96ef.webp"
+    },
+    {
+      "id": "3d88dd7d-442d-475e-bffc-623031123fe6",
+      "text": "Harry Kane (1st England) surpasses Xavi, Andreas Isaksson, Sebastian Larsson, Teemu Pukki and Kevin De Bruyne and reaches Dorinel Munteanu, Andres Oper, Shay Given, Darijo Srna and Wesley Sneijder as 41st UEFA, 135th global player with 134 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Harry Kane",
+        "pais": "England",
+        "confederacio": "UEFA",
+        "valor": 134,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Xavi",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Andreas Isaksson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Sebastian Larsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Teemu Pukki",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Kevin De Bruyne",
+                "pais": "Belgium"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Dorinel Munteanu",
+                "pais": "Romania"
+              },
+              {
+                "nom": "Andres Oper",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Shay Given",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "Darijo Srna",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Wesley Sneijder",
+                "pais": "Netherlands"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 41,
+        "rank_global": 135,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118487.773485,
+      "collage": "collages\\3d88dd7d-442d-475e-bffc-623031123fe6.webp"
     }
   ],
   "baseline": {
@@ -21584,7 +21653,7 @@
         "alias": "Harry Kane",
         "pais": "England",
         "confederacio": "UEFA",
-        "valor": 133,
+        "valor": 134,
         "inici": "2015",
         "final": "2026",
         "actiu": true

@@ -17629,6 +17629,71 @@
       },
       "ts": 1797116719.479961,
       "collage": "collages\\4d6ee36e-d982-403e-addd-1220da15ba10.webp"
+    },
+    {
+      "id": "a2a04a37-b112-4ec4-b0d0-6850ad95ca71",
+      "text": "Hakan Çalhanoğlu (3rd Turkey) surpasses Carmel Busuttil, Fernando Couto, Kevin Kilbane, John Arne Riise, Fernando Torres and Cesc Fàbregas and reaches Andriy Shevchenko, Igor Akinfeev and Gareth Bale as 144th UEFA, 394th global player with 111 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Hakan Çalhanoğlu",
+        "pais": "Turkey",
+        "confederacio": "UEFA",
+        "valor": 111,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Carmel Busuttil",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Fernando Couto",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Kevin Kilbane",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "John Arne Riise",
+                "pais": "Norway"
+              },
+              {
+                "nom": "Fernando Torres",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Cesc Fàbregas",
+                "pais": "Spain"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Andriy Shevchenko",
+                "pais": "Ukraine"
+              },
+              {
+                "nom": "Igor Akinfeev",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Gareth Bale",
+                "pais": "Wales"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 144,
+        "rank_global": 394,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116749.574406,
+      "collage": "collages\\a2a04a37-b112-4ec4-b0d0-6850ad95ca71.webp"
     }
   ],
   "baseline": {
@@ -18232,7 +18297,7 @@
         "alias": "Hakan Çalhanoğlu",
         "pais": "Turkey",
         "confederacio": "UEFA",
-        "valor": 110,
+        "valor": 111,
         "inici": "2013",
         "final": "2026",
         "actiu": true,

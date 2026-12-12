@@ -15345,6 +15345,127 @@
       },
       "ts": 1797115988.624344,
       "collage": "collages\\b500449c-82ee-4307-b0ee-2c33f547b66a.webp"
+    },
+    {
+      "id": "5c89c0ff-b3d0-44f9-8b12-55f054948284",
+      "text": "Mohamed Salah (6th Egypt) surpasses Domingues as 11th CAF, 215th global player with 125 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Mohamed Salah",
+        "pais": "Egypt",
+        "confederacio": "CAF",
+        "valor": 125,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Domingues",
+                "pais": "Mozambique"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 6,
+        "rank_confederacio": 11,
+        "rank_global": 215,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116021.50095,
+      "collage": "collages\\5c89c0ff-b3d0-44f9-8b12-55f054948284.webp"
+    },
+    {
+      "id": "260ff521-1c65-4a26-ba43-90fcc3ad9a15",
+      "text": "Trézéguet reaches Hosny Abd Rabo as 14th Egypt, 53rd CAF, 589th global player with 102 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Trézéguet",
+        "pais": "Egypt",
+        "confederacio": "CAF",
+        "valor": 102,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Hosny Abd Rabo",
+                "pais": "Egypt"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 14,
+        "rank_confederacio": 53,
+        "rank_global": 589,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116021.952709,
+      "collage": "collages\\260ff521-1c65-4a26-ba43-90fcc3ad9a15.webp"
+    },
+    {
+      "id": "aaef1bc3-4a57-4de2-8dab-e5aa40f3772d",
+      "text": "Mathew Ryan (3rd Australia) surpasses Abdul Kadir, Khamis Al-Dosari, Ignatiy Nesterov, Karim Ansarifard and Tarek Salman and reaches Hao Haidong, Mubarak Mustafa, Walid Abbas and Jalal Hassan as 156th AFC, 493rd global player with 106 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Mathew Ryan",
+        "pais": "Australia",
+        "confederacio": "AFC",
+        "valor": 106,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Abdul Kadir",
+                "pais": "Indonesia"
+              },
+              {
+                "nom": "Khamis Al-Dosari",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Ignatiy Nesterov",
+                "pais": "Uzbekistan"
+              },
+              {
+                "nom": "Karim Ansarifard",
+                "pais": "Iran"
+              },
+              {
+                "nom": "Tarek Salman",
+                "pais": "Qatar"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Hao Haidong",
+                "pais": "China"
+              },
+              {
+                "nom": "Mubarak Mustafa",
+                "pais": "Qatar"
+              },
+              {
+                "nom": "Walid Abbas",
+                "pais": "United Arab Emirates"
+              },
+              {
+                "nom": "Jalal Hassan",
+                "pais": "Iraq"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 156,
+        "rank_global": 493,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116022.209756,
+      "collage": "collages\\aaef1bc3-4a57-4de2-8dab-e5aa40f3772d.webp"
     }
   ],
   "baseline": {
@@ -15641,7 +15762,7 @@
         "alias": "Mohamed Salah",
         "pais": "Egypt",
         "confederacio": "CAF",
-        "valor": 124,
+        "valor": 125,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -15998,7 +16119,7 @@
         "alias": "Trézéguet",
         "pais": "Egypt",
         "confederacio": "CAF",
-        "valor": 101,
+        "valor": 102,
         "inici": "2014",
         "final": "2026",
         "actiu": true,
@@ -16173,6 +16294,16 @@
         "final": "2026",
         "actiu": false,
         "ultim_partit": "2026-07-05"
+      },
+      "Mathew Ryan": {
+        "alias": "Mathew Ryan",
+        "pais": "Australia",
+        "confederacio": "AFC",
+        "valor": 106,
+        "inici": "2012",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-07-03"
       }
     },
     "Gols": {

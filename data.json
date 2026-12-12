@@ -14950,6 +14950,75 @@
       },
       "ts": 1797115825.276367,
       "collage": "collages\\dc136088-6f68-469c-ad71-ee9c556865ea.webp"
+    },
+    {
+      "id": "1d33542d-a1ab-4676-b739-3bcec886be91",
+      "text": "Marquinhos reaches Thiago Silva as 5th Brazil, 39th CONMEBOL, 354th global player with 113 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Marquinhos",
+        "pais": "Brazil",
+        "confederacio": "CONMEBOL",
+        "valor": 113,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Thiago Silva",
+                "pais": "Brazil"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 39,
+        "rank_global": 354,
+        "ambit": "compatriota"
+      },
+      "ts": 1797115863.308817,
+      "collage": "collages\\1d33542d-a1ab-4676-b739-3bcec886be91.webp"
+    },
+    {
+      "id": "60d41e69-e8ee-46a7-bb30-69e7a5f72220",
+      "text": "Neymar (2nd Brazil) surpasses David Ospina and Luis Advíncula and reaches Pedro Gallese as 20th CONMEBOL, 160th global player with 131 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Neymar",
+        "pais": "Brazil",
+        "confederacio": "CONMEBOL",
+        "valor": 131,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "David Ospina",
+                "pais": "Colombia"
+              },
+              {
+                "nom": "Luis Advíncula",
+                "pais": "Peru"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Pedro Gallese",
+                "pais": "Peru"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 20,
+        "rank_global": 160,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115863.858635,
+      "collage": "collages\\60d41e69-e8ee-46a7-bb30-69e7a5f72220.webp"
     }
   ],
   "baseline": {
@@ -15255,7 +15324,7 @@
         "alias": "Marquinhos",
         "pais": "Brazil",
         "confederacio": "CONMEBOL",
-        "valor": 112,
+        "valor": 113,
         "inici": "2013",
         "final": "2026",
         "actiu": true
@@ -15767,6 +15836,16 @@
         "inici": "2017",
         "final": "2026",
         "actiu": true,
+        "ultim_partit": "2026-07-05"
+      },
+      "Neymar": {
+        "alias": "Neymar",
+        "pais": "Brazil",
+        "confederacio": "CONMEBOL",
+        "valor": 131,
+        "inici": "2010",
+        "final": "2026",
+        "actiu": false,
         "ultim_partit": "2026-07-05"
       }
     },

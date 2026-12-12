@@ -16019,6 +16019,142 @@
       },
       "ts": 1797116168.375128,
       "collage": "collages\\4aead28f-ffc0-47d5-a191-295981f0f4de.webp"
+    },
+    {
+      "id": "6d3cfdec-ecf7-4557-bc18-068325414a6e",
+      "text": "Ivan Perišić (2nd Croatia, 8th UEFA) surpasses Shukor Salleh, Mohammed Al-Khilaiwi, Sayed Mohammed Jaffer and Celso Borges and reaches Cobi Jones as 23rd global player with 164 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ivan Perišić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 164,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Shukor Salleh",
+                "pais": "Malaysia"
+              },
+              {
+                "nom": "Mohammed Al-Khilaiwi",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Sayed Mohammed Jaffer",
+                "pais": "Bahrain"
+              },
+              {
+                "nom": "Celso Borges",
+                "pais": "Costa Rica"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Cobi Jones",
+                "pais": "United States"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 8,
+        "rank_global": 23,
+        "ambit": "global"
+      },
+      "ts": 1797116216.735986,
+      "collage": "collages\\6d3cfdec-ecf7-4557-bc18-068325414a6e.webp"
+    },
+    {
+      "id": "2fbc64b1-bb60-44c7-bd66-912776cf2d66",
+      "text": "209th international cap for Luka Modrić. 1st Croatia, 2nd UEFA, 2nd global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Luka Modrić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 209,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 2,
+        "rank_global": 2,
+        "ambit": "cap"
+      },
+      "ts": 1797116217.029323,
+      "collage": "collages\\2fbc64b1-bb60-44c7-bd66-912776cf2d66.webp"
+    },
+    {
+      "id": "bac54a29-9e78-46ca-be3b-6b2344794edf",
+      "text": "Mateo Kovačić (4th Croatia) surpasses Goran Pandev and Zlatan Ibrahimović and reaches Thierry Henry as 81st UEFA, 233rd global player with 123 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Mateo Kovačić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 123,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Goran Pandev",
+                "pais": "North Macedonia"
+              },
+              {
+                "nom": "Zlatan Ibrahimović",
+                "pais": "Sweden"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Thierry Henry",
+                "pais": "France"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 81,
+        "rank_global": 233,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116217.21826,
+      "collage": "collages\\bac54a29-9e78-46ca-be3b-6b2344794edf.webp"
+    },
+    {
+      "id": "90bb9c3c-474b-4750-9016-964ac8e79f80",
+      "text": "Jordan Ayew (1st Ghana) surpasses Kennedy Mweene as 9th CAF, 191st global player with 127 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Jordan Ayew",
+        "pais": "Ghana",
+        "confederacio": "CAF",
+        "valor": 127,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Kennedy Mweene",
+                "pais": "Zambia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 9,
+        "rank_global": 191,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116217.472055,
+      "collage": "collages\\90bb9c3c-474b-4750-9016-964ac8e79f80.webp"
     }
   ],
   "baseline": {
@@ -16396,7 +16532,7 @@
         "alias": "Luka Modrić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 208,
+        "valor": 209,
         "inici": "2006",
         "final": "2026",
         "actiu": true
@@ -16405,7 +16541,7 @@
         "alias": "Ivan Perišić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 163,
+        "valor": 164,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -16459,7 +16595,7 @@
         "alias": "Mateo Kovačić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 122,
+        "valor": 123,
         "inici": "2013",
         "final": "2026",
         "actiu": true
@@ -16612,7 +16748,7 @@
         "alias": "Jordan Ayew",
         "pais": "Ghana",
         "confederacio": "CAF",
-        "valor": 126,
+        "valor": 127,
         "inici": "2010",
         "final": "2026",
         "actiu": true,

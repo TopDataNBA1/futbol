@@ -20719,6 +20719,79 @@
       },
       "ts": 1797118262.933871,
       "collage": "collages\\ae901c47-1185-4d1e-86c0-825ceeacd664.webp"
+    },
+    {
+      "id": "2c1428fa-6509-47db-a507-c81d6666bb11",
+      "text": "Lukas Hradecky (3rd Finland) surpasses Carmel Busuttil, Fernando Couto, Kevin Kilbane, John Arne Riise, Fernando Torres, Cesc Fàbregas and Aleksandar Mitrović and reaches Andriy Shevchenko, Igor Akinfeev, Gareth Bale and Karol Mets as 144th UEFA, 394th global player with 111 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Lukas Hradecky",
+        "pais": "Finland",
+        "confederacio": "UEFA",
+        "valor": 111,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Carmel Busuttil",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Fernando Couto",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Kevin Kilbane",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "John Arne Riise",
+                "pais": "Norway"
+              },
+              {
+                "nom": "Fernando Torres",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Cesc Fàbregas",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Aleksandar Mitrović",
+                "pais": "Serbia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Andriy Shevchenko",
+                "pais": "Ukraine"
+              },
+              {
+                "nom": "Igor Akinfeev",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Gareth Bale",
+                "pais": "Wales"
+              },
+              {
+                "nom": "Karol Mets",
+                "pais": "Estonia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 144,
+        "rank_global": 394,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118292.462148,
+      "collage": "collages\\2c1428fa-6509-47db-a507-c81d6666bb11.webp"
     }
   ],
   "baseline": {
@@ -21204,7 +21277,7 @@
         "alias": "Lukas Hradecky",
         "pais": "Finland",
         "confederacio": "UEFA",
-        "valor": 110,
+        "valor": 111,
         "inici": "2010",
         "final": "2026",
         "actiu": true

@@ -19972,6 +19972,184 @@
       },
       "ts": 1797117970.746238,
       "collage": "collages\\e93a1d99-6862-4497-a361-627f24e21cda.webp"
+    },
+    {
+      "id": "110c5c77-1dd8-4612-83b9-68d5e6595e0d",
+      "text": "Elseid Hysaj (1st Albania) surpasses Patrick Vieira, Miroslav Karhan, Ashley Cole, Gábor Király, Jonny Evans, Marc Vales and Ben Davies and reaches Bobby Moore, Jürgen Klinsmann, Zinedine Zidane, Thomas Helveg, Rashad Sadygov, Stephan Lichtsteiner, Rui Patrício, Daley Blind and Moisés San Nicolás as 163rd UEFA, 449th global player with 108 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Elseid Hysaj",
+        "pais": "Albania",
+        "confederacio": "UEFA",
+        "valor": 108,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Patrick Vieira",
+                "pais": "France"
+              },
+              {
+                "nom": "Miroslav Karhan",
+                "pais": "Slovakia"
+              },
+              {
+                "nom": "Ashley Cole",
+                "pais": "England"
+              },
+              {
+                "nom": "Gábor Király",
+                "pais": "Hungary"
+              },
+              {
+                "nom": "Jonny Evans",
+                "pais": "Northern Ireland"
+              },
+              {
+                "nom": "Marc Vales",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Ben Davies",
+                "pais": "Wales"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Bobby Moore",
+                "pais": "England"
+              },
+              {
+                "nom": "Jürgen Klinsmann",
+                "pais": "West Germany"
+              },
+              {
+                "nom": "Zinedine Zidane",
+                "pais": "France"
+              },
+              {
+                "nom": "Thomas Helveg",
+                "pais": "Denmark"
+              },
+              {
+                "nom": "Rashad Sadygov",
+                "pais": "Azerbaijan"
+              },
+              {
+                "nom": "Stephan Lichtsteiner",
+                "pais": "Switzerland"
+              },
+              {
+                "nom": "Rui Patrício",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Daley Blind",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Moisés San Nicolás",
+                "pais": "Andorra"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 163,
+        "rank_global": 449,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118020.407115,
+      "collage": "collages\\110c5c77-1dd8-4612-83b9-68d5e6595e0d.webp"
+    },
+    {
+      "id": "4e7ee1de-e75c-4454-86ab-38e913f04b78",
+      "text": "Lukas Hradecky (3rd Finland) surpasses Niclas Alexandersson, Rafael van der Vaart, Balázs Dzsudzsák, Chris Gunter, Dries Mertens, Jakub Błaszczykowski, Wayne Hennessey and Aleksandar Mitrović and reaches Carmel Busuttil, Fernando Couto, Kevin Kilbane, John Arne Riise, Fernando Torres and Cesc Fàbregas as 147th UEFA, 407th global player with 110 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Lukas Hradecky",
+        "pais": "Finland",
+        "confederacio": "UEFA",
+        "valor": 110,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Niclas Alexandersson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Rafael van der Vaart",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Balázs Dzsudzsák",
+                "pais": "Hungary"
+              },
+              {
+                "nom": "Chris Gunter",
+                "pais": "Wales"
+              },
+              {
+                "nom": "Dries Mertens",
+                "pais": "Belgium"
+              },
+              {
+                "nom": "Jakub Błaszczykowski",
+                "pais": "Poland"
+              },
+              {
+                "nom": "Wayne Hennessey",
+                "pais": "Wales"
+              },
+              {
+                "nom": "Aleksandar Mitrović",
+                "pais": "Serbia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Carmel Busuttil",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Fernando Couto",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Kevin Kilbane",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "John Arne Riise",
+                "pais": "Norway"
+              },
+              {
+                "nom": "Fernando Torres",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Cesc Fàbregas",
+                "pais": "Spain"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 147,
+        "rank_global": 407,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118020.751,
+      "collage": "collages\\4e7ee1de-e75c-4454-86ab-38e913f04b78.webp"
     }
   ],
   "baseline": {
@@ -20421,7 +20599,7 @@
         "alias": "Elseid Hysaj",
         "pais": "Albania",
         "confederacio": "UEFA",
-        "valor": 107,
+        "valor": 108,
         "inici": "2013",
         "final": "2026",
         "actiu": true
@@ -20457,7 +20635,7 @@
         "alias": "Lukas Hradecky",
         "pais": "Finland",
         "confederacio": "UEFA",
-        "valor": 109,
+        "valor": 110,
         "inici": "2010",
         "final": "2026",
         "actiu": true

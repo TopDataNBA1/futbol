@@ -15153,6 +15153,119 @@
       },
       "ts": 1797115925.983431,
       "collage": "collages\\087afc70-ecb8-4860-8d97-998144bbbbe6.webp"
+    },
+    {
+      "id": "95205547-037e-488f-bbca-94f6e5acc990",
+      "text": "James Rodríguez (1st Colombia, 20th CONMEBOL) surpasses Sargis Hovsepyan, Peter Jehle, Héctor Moreno, Simon Kjær and Almoez Ali and reaches Lee Woon-jae, Xavi, Saud Kariri, Amad Al-Hosni, Carlos Ruiz, Andreas Isaksson, Sebastian Larsson, Teemu Pukki and Waleed Al-Hayam as 148th global player with 133 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "James Rodríguez",
+        "pais": "Colombia",
+        "confederacio": "CONMEBOL",
+        "valor": 133,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Sargis Hovsepyan",
+                "pais": "Armenia"
+              },
+              {
+                "nom": "Peter Jehle",
+                "pais": "Liechtenstein"
+              },
+              {
+                "nom": "Héctor Moreno",
+                "pais": "Mexico"
+              },
+              {
+                "nom": "Simon Kjær",
+                "pais": "Denmark"
+              },
+              {
+                "nom": "Almoez Ali",
+                "pais": "Qatar"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Lee Woon-jae",
+                "pais": "South Korea"
+              },
+              {
+                "nom": "Xavi",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Saud Kariri",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Amad Al-Hosni",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Carlos Ruiz",
+                "pais": "Guatemala"
+              },
+              {
+                "nom": "Andreas Isaksson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Sebastian Larsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Teemu Pukki",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Waleed Al-Hayam",
+                "pais": "Bahrain"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 20,
+        "rank_global": 148,
+        "ambit": "global"
+      },
+      "ts": 1797115955.798078,
+      "collage": "collages\\95205547-037e-488f-bbca-94f6e5acc990.webp"
+    },
+    {
+      "id": "d57ab4ec-4463-48e9-ae19-2399e294825e",
+      "text": "Jordan Ayew (1st Ghana) reaches Kennedy Mweene as 9th CAF, 204th global player with 126 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Jordan Ayew",
+        "pais": "Ghana",
+        "confederacio": "CAF",
+        "valor": 126,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Kennedy Mweene",
+                "pais": "Zambia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 9,
+        "rank_global": 204,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115956.145964,
+      "collage": "collages\\d57ab4ec-4463-48e9-ae19-2399e294825e.webp"
     }
   ],
   "baseline": {
@@ -15746,7 +15859,7 @@
         "alias": "Jordan Ayew",
         "pais": "Ghana",
         "confederacio": "CAF",
-        "valor": 125,
+        "valor": 126,
         "inici": "2010",
         "final": "2026",
         "actiu": true,
@@ -15946,7 +16059,7 @@
         "alias": "James Rodríguez",
         "pais": "Colombia",
         "confederacio": "CONMEBOL",
-        "valor": 132,
+        "valor": 133,
         "inici": "2011",
         "final": "2026",
         "actiu": false,

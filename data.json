@@ -17601,6 +17601,34 @@
       },
       "ts": 1797116690.674959,
       "collage": "collages\\da5764d9-2ee8-47b1-a392-83fe3c678a2d.webp"
+    },
+    {
+      "id": "4d6ee36e-d982-403e-addd-1220da15ba10",
+      "text": "Edin Džeko (1st Bosnia and Herzegovina) reaches Ricardo Rodriguez as 12th UEFA, 44th global player with 153 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Edin Džeko",
+        "pais": "Bosnia and Herzegovina",
+        "confederacio": "UEFA",
+        "valor": 153,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Ricardo Rodriguez",
+                "pais": "Switzerland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 12,
+        "rank_global": 44,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116719.479961,
+      "collage": "collages\\4d6ee36e-d982-403e-addd-1220da15ba10.webp"
     }
   ],
   "baseline": {
@@ -18131,7 +18159,7 @@
         "alias": "Edin Džeko",
         "pais": "Bosnia and Herzegovina",
         "confederacio": "UEFA",
-        "valor": 152,
+        "valor": 153,
         "inici": "2007",
         "final": "2026",
         "actiu": true

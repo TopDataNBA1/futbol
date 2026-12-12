@@ -17735,6 +17735,163 @@
       },
       "ts": 1797116778.960855,
       "collage": "collages\\29d5cc2c-1210-4530-a538-b95b92b61c85.webp"
+    },
+    {
+      "id": "cb6869d1-9cfe-433d-b215-885e442a8f5b",
+      "text": "Piotr Zieliński (2nd Poland) surpasses Viktor Onopko, Martin Stocklasa, Philipp Lahm, Răzvan Raț, Birkir Bjarnason, Aron Gunnarsson, Memphis Depay and Kylian Mbappé and reaches Björn Nordqvist, Kristen Viikmäe, Stipe Pletikosa, Steven Gerrard, Xabi Alonso, Raio Piiroja, Dmitri Kruglov, Sergei Zenjov, Toni Kroos and Nicolas Hasler as 116th UEFA, 333rd global player with 114 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Piotr Zieliński",
+        "pais": "Poland",
+        "confederacio": "UEFA",
+        "valor": 114,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Viktor Onopko",
+                "pais": "CIS"
+              },
+              {
+                "nom": "Martin Stocklasa",
+                "pais": "Liechtenstein"
+              },
+              {
+                "nom": "Philipp Lahm",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Răzvan Raț",
+                "pais": "Romania"
+              },
+              {
+                "nom": "Birkir Bjarnason",
+                "pais": "Iceland"
+              },
+              {
+                "nom": "Aron Gunnarsson",
+                "pais": "Iceland"
+              },
+              {
+                "nom": "Memphis Depay",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Kylian Mbappé",
+                "pais": "France"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Björn Nordqvist",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Kristen Viikmäe",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Stipe Pletikosa",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Steven Gerrard",
+                "pais": "England"
+              },
+              {
+                "nom": "Xabi Alonso",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Raio Piiroja",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Dmitri Kruglov",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Sergei Zenjov",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Toni Kroos",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Nicolas Hasler",
+                "pais": "Liechtenstein"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 116,
+        "rank_global": 333,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116807.854575,
+      "collage": "collages\\cb6869d1-9cfe-433d-b215-885e442a8f5b.webp"
+    },
+    {
+      "id": "eccb5f68-b11c-45a2-89b3-a401a5d91453",
+      "text": "Robert Lewandowski (1st Poland, 5th UEFA) surpasses Amer Shafi as 16th global player with 172 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Robert Lewandowski",
+        "pais": "Poland",
+        "confederacio": "UEFA",
+        "valor": 172,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Amer Shafi",
+                "pais": "Jordan"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 5,
+        "rank_global": 16,
+        "ambit": "global"
+      },
+      "ts": 1797116808.21735,
+      "collage": "collages\\eccb5f68-b11c-45a2-89b3-a401a5d91453.webp"
+    },
+    {
+      "id": "43787fc5-ea61-47a7-9f05-f1039aad1bd6",
+      "text": "Kamil Grosicki reaches Michał Żewłakow as 5th Poland, 225th UEFA, 589th global player with 102 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Kamil Grosicki",
+        "pais": "Poland",
+        "confederacio": "UEFA",
+        "valor": 102,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Michał Żewłakow",
+                "pais": "Poland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 225,
+        "rank_global": 589,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116808.693977,
+      "collage": "collages\\43787fc5-ea61-47a7-9f05-f1039aad1bd6.webp"
     }
   ],
   "baseline": {
@@ -17995,7 +18152,7 @@
         "alias": "Robert Lewandowski",
         "pais": "Poland",
         "confederacio": "UEFA",
-        "valor": 171,
+        "valor": 172,
         "inici": "2008",
         "final": "2026",
         "actiu": true
@@ -18049,7 +18206,7 @@
         "alias": "Piotr Zieliński",
         "pais": "Poland",
         "confederacio": "UEFA",
-        "valor": 113,
+        "valor": 114,
         "inici": "2013",
         "final": "2026",
         "actiu": true
@@ -18763,6 +18920,16 @@
         "final": "2026",
         "actiu": false,
         "ultim_partit": "2026-06-06"
+      },
+      "Kamil Grosicki": {
+        "alias": "Kamil Grosicki",
+        "pais": "Poland",
+        "confederacio": "UEFA",
+        "valor": 102,
+        "inici": "2008",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-03-31"
       }
     },
     "Gols": {

@@ -17023,6 +17023,192 @@
       },
       "ts": 1797116428.177784,
       "collage": "collages\\b2479da0-7ff7-4137-9b5c-cbd6db78c65c.webp"
+    },
+    {
+      "id": "bd758a34-2c99-4ad3-adfa-fd20da48eb2c",
+      "text": "Idrissa Gueye (1st Senegal, 4th CAF) surpasses Abdullah Zubromawi, Marko Kristal, Cafu, Lilian Thuram, Amer Deeb, Michael Mifsud and Axel Witsel and reaches Thomas Ravelli, Sergio Busquets, Luis Suárez, Tomás Rincón, Alberto Quintero and Akram Afif as 82nd global player with 143 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Idrissa Gueye",
+        "pais": "Senegal",
+        "confederacio": "CAF",
+        "valor": 143,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Abdullah Zubromawi",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Marko Kristal",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Cafu",
+                "pais": "Brazil"
+              },
+              {
+                "nom": "Lilian Thuram",
+                "pais": "France"
+              },
+              {
+                "nom": "Amer Deeb",
+                "pais": "Jordan"
+              },
+              {
+                "nom": "Michael Mifsud",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Axel Witsel",
+                "pais": "Belgium"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Thomas Ravelli",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Sergio Busquets",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Luis Suárez",
+                "pais": "Uruguay"
+              },
+              {
+                "nom": "Tomás Rincón",
+                "pais": "Venezuela"
+              },
+              {
+                "nom": "Alberto Quintero",
+                "pais": "Panama"
+              },
+              {
+                "nom": "Akram Afif",
+                "pais": "Qatar"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 4,
+        "rank_global": 82,
+        "ambit": "global"
+      },
+      "ts": 1797116456.960864,
+      "collage": "collages\\bd758a34-2c99-4ad3-adfa-fd20da48eb2c.webp"
+    },
+    {
+      "id": "19989992-e73b-4b7f-9cf6-caa96414666b",
+      "text": "Sadio Mané (2nd Senegal) reaches Ahmed Fathy as 6th CAF, 131st global player with 135 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Sadio Mané",
+        "pais": "Senegal",
+        "confederacio": "CAF",
+        "valor": 135,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Ahmed Fathy",
+                "pais": "Egypt"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 6,
+        "rank_global": 131,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116457.248768,
+      "collage": "collages\\19989992-e73b-4b7f-9cf6-caa96414666b.webp"
+    },
+    {
+      "id": "56823c4a-b15b-415e-b092-9ba17aaffdbf",
+      "text": "Jalal Hassan (8th Iraq) surpasses Hao Haidong, Mubarak Mustafa, Walid Abbas and Mathew Ryan and reaches Muhsin Musabah, Kim Tae-young, Jamal Mubarak, Ahmed Hadid, Lee Dong-gook, Phil Younghusband, Theerathon Bunmathan and Fahad Al-Hajeri as 149th AFC, 473rd global player with 107 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Jalal Hassan",
+        "pais": "Iraq",
+        "confederacio": "AFC",
+        "valor": 107,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Hao Haidong",
+                "pais": "China"
+              },
+              {
+                "nom": "Mubarak Mustafa",
+                "pais": "Qatar"
+              },
+              {
+                "nom": "Walid Abbas",
+                "pais": "United Arab Emirates"
+              },
+              {
+                "nom": "Mathew Ryan",
+                "pais": "Australia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Muhsin Musabah",
+                "pais": "United Arab Emirates"
+              },
+              {
+                "nom": "Kim Tae-young",
+                "pais": "South Korea"
+              },
+              {
+                "nom": "Jamal Mubarak",
+                "pais": "Kuwait"
+              },
+              {
+                "nom": "Ahmed Hadid",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Lee Dong-gook",
+                "pais": "South Korea"
+              },
+              {
+                "nom": "Phil Younghusband",
+                "pais": "Philippines"
+              },
+              {
+                "nom": "Theerathon Bunmathan",
+                "pais": "Thailand"
+              },
+              {
+                "nom": "Fahad Al-Hajeri",
+                "pais": "Kuwait"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 8,
+        "rank_confederacio": 149,
+        "rank_global": 473,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116457.726608,
+      "collage": "collages\\56823c4a-b15b-415e-b092-9ba17aaffdbf.webp"
     }
   ],
   "baseline": {
@@ -17292,7 +17478,7 @@
         "alias": "Idrissa Gueye",
         "pais": "Senegal",
         "confederacio": "CAF",
-        "valor": 142,
+        "valor": 143,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -17960,6 +18146,26 @@
         "inici": "2009",
         "final": "2026",
         "actiu": false,
+        "ultim_partit": "2026-06-26"
+      },
+      "Sadio Mané": {
+        "alias": "Sadio Mané",
+        "pais": "Senegal",
+        "confederacio": "CAF",
+        "valor": 135,
+        "inici": "2012",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-07-01"
+      },
+      "Jalal Hassan": {
+        "alias": "Jalal Hassan",
+        "pais": "Iraq",
+        "confederacio": "AFC",
+        "valor": 107,
+        "inici": "2011",
+        "final": "2026",
+        "actiu": true,
         "ultim_partit": "2026-06-26"
       }
     },

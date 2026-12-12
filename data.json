@@ -15466,6 +15466,155 @@
       },
       "ts": 1797116022.209756,
       "collage": "collages\\aaef1bc3-4a57-4de2-8dab-e5aa40f3772d.webp"
+    },
+    {
+      "id": "da79e9fc-b4c9-4659-bb3c-b662e0ac0a27",
+      "text": "Ricardo Rodriguez (1st Switzerland) surpasses Edin Džeko as 12th UEFA, 44th global player with 153 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ricardo Rodriguez",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 153,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Edin Džeko",
+                "pais": "Bosnia and Herzegovina"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 12,
+        "rank_global": 44,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116055.772846,
+      "collage": "collages\\da79e9fc-b4c9-4659-bb3c-b662e0ac0a27.webp"
+    },
+    {
+      "id": "53e4fbff-5fa1-4618-b817-34e823365d12",
+      "text": "Remo Freuler reaches Stéphane Chapuisat as 7th Switzerland, 209th UEFA, 563rd global player with 103 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Remo Freuler",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 103,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Stéphane Chapuisat",
+                "pais": "Switzerland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 7,
+        "rank_confederacio": 209,
+        "rank_global": 563,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116056.011766,
+      "collage": "collages\\53e4fbff-5fa1-4618-b817-34e823365d12.webp"
+    },
+    {
+      "id": "a5dfd8c3-7351-4a8d-8c0d-e21303b9a93f",
+      "text": "Granit Xhaka (1st Switzerland, 12th UEFA) surpasses Guillermo Ochoa as 42nd global player with 155 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Granit Xhaka",
+        "pais": "Switzerland",
+        "confederacio": "UEFA",
+        "valor": 155,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Guillermo Ochoa",
+                "pais": "Mexico"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 12,
+        "rank_global": 42,
+        "ambit": "global"
+      },
+      "ts": 1797116056.283675,
+      "collage": "collages\\a5dfd8c3-7351-4a8d-8c0d-e21303b9a93f.webp"
+    },
+    {
+      "id": "e4e5df00-3bca-40ab-9f16-1f7028a863e0",
+      "text": "Aïssa Mandi (1st Algeria) surpasses Didier Zokora and reaches Domingues as 11th CAF, 224th global player with 124 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Aïssa Mandi",
+        "pais": "Algeria",
+        "confederacio": "CAF",
+        "valor": 124,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Didier Zokora",
+                "pais": "Ivory Coast"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Domingues",
+                "pais": "Mozambique"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 11,
+        "rank_global": 224,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116056.547588,
+      "collage": "collages\\e4e5df00-3bca-40ab-9f16-1f7028a863e0.webp"
+    },
+    {
+      "id": "07847520-622d-4481-931a-e22053fe1b61",
+      "text": "Riyad Mahrez (2nd Algeria) surpasses André Ayew as 17th CAF, 249th global player with 121 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Riyad Mahrez",
+        "pais": "Algeria",
+        "confederacio": "CAF",
+        "valor": 121,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "André Ayew",
+                "pais": "Ghana"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 17,
+        "rank_global": 249,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116056.804503,
+      "collage": "collages\\07847520-622d-4481-931a-e22053fe1b61.webp"
     }
   ],
   "baseline": {
@@ -15861,7 +16010,7 @@
         "alias": "Ricardo Rodriguez",
         "pais": "Switzerland",
         "confederacio": "UEFA",
-        "valor": 152,
+        "valor": 153,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -16199,7 +16348,7 @@
         "alias": "Remo Freuler",
         "pais": "Switzerland",
         "confederacio": "UEFA",
-        "valor": 102,
+        "valor": 103,
         "inici": "2017",
         "final": "2026",
         "actiu": true,
@@ -16229,7 +16378,7 @@
         "alias": "Granit Xhaka",
         "pais": "Switzerland",
         "confederacio": "UEFA",
-        "valor": 154,
+        "valor": 155,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
@@ -16304,6 +16453,26 @@
         "final": "2026",
         "actiu": true,
         "ultim_partit": "2026-07-03"
+      },
+      "Aïssa Mandi": {
+        "alias": "Aïssa Mandi",
+        "pais": "Algeria",
+        "confederacio": "CAF",
+        "valor": 124,
+        "inici": "2014",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-07-02"
+      },
+      "Riyad Mahrez": {
+        "alias": "Riyad Mahrez",
+        "pais": "Algeria",
+        "confederacio": "CAF",
+        "valor": 121,
+        "inici": "2014",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-07-02"
       }
     },
     "Gols": {

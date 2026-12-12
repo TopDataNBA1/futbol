@@ -13187,6 +13187,79 @@
       },
       "ts": 1250071200.0,
       "collage": "collages\\82d095d3-b200-45d4-8c07-c5849db8ae03.webp"
+    },
+    {
+      "id": "8ca1c028-c55a-4999-b5c9-356b82bf7e72",
+      "text": "Lionel Messi (1st Argentina, 1st CONMEBOL) surpasses Luka Modrić as 2nd global player with 209 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Lionel Messi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 209,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Luka Modrić",
+                "pais": "Croatia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 1,
+        "rank_global": 2,
+        "ambit": "global"
+      },
+      "ts": 1797115406.692492,
+      "collage": "collages\\8ca1c028-c55a-4999-b5c9-356b82bf7e72.webp"
+    },
+    {
+      "id": "7b9502b6-4d39-4c13-ae42-020d4c060a6b",
+      "text": "Nicolás Otamendi (5th Argentina, 16th CONMEBOL) surpasses Axel Witsel and Sayed Dhiya Saeed and reaches Clint Dempsey and Pepe as 94th global player with 141 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Nicolás Otamendi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 141,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Axel Witsel",
+                "pais": "Belgium"
+              },
+              {
+                "nom": "Sayed Dhiya Saeed",
+                "pais": "Bahrain"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Clint Dempsey",
+                "pais": "United States"
+              },
+              {
+                "nom": "Pepe",
+                "pais": "Portugal"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 16,
+        "rank_global": 94,
+        "ambit": "global"
+      },
+      "ts": 1797115407.2246,
+      "collage": "collages\\7b9502b6-4d39-4c13-ae42-020d4c060a6b.webp"
     }
   ],
   "baseline": {
@@ -13762,7 +13835,7 @@
         "alias": "Nicolás Otamendi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 140,
+        "valor": 141,
         "inici": "2009",
         "final": "2026",
         "actiu": false
@@ -13771,7 +13844,7 @@
         "alias": "Lionel Messi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 208,
+        "valor": 209,
         "inici": "2005",
         "final": "2026",
         "actiu": true

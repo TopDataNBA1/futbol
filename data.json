@@ -14405,6 +14405,134 @@
       },
       "ts": 1797115677.020228,
       "collage": "collages\\45466cc0-cb64-431b-ba66-584f28621350.webp"
+    },
+    {
+      "id": "9d4531b3-6e63-4840-88cd-c1d14e3e824d",
+      "text": "212th international cap for Lionel Messi. 1st Argentina, 1st CONMEBOL, 2nd global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Lionel Messi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 212,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 1,
+        "rank_global": 2,
+        "ambit": "cap"
+      },
+      "ts": 1797115716.17536,
+      "collage": "collages\\9d4531b3-6e63-4840-88cd-c1d14e3e824d.webp"
+    },
+    {
+      "id": "e9236acf-fa4e-40d0-968e-e51647833fbf",
+      "text": "Mohamed Salah (6th Egypt) surpasses Didier Zokora and Aïssa Mandi and reaches Domingues as 11th CAF, 224th global player with 124 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Mohamed Salah",
+        "pais": "Egypt",
+        "confederacio": "CAF",
+        "valor": 124,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Didier Zokora",
+                "pais": "Ivory Coast"
+              },
+              {
+                "nom": "Aïssa Mandi",
+                "pais": "Algeria"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Domingues",
+                "pais": "Mozambique"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 6,
+        "rank_confederacio": 11,
+        "rank_global": 224,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115716.416281,
+      "collage": "collages\\e9236acf-fa4e-40d0-968e-e51647833fbf.webp"
+    },
+    {
+      "id": "365072a3-3ae3-4318-901c-c158bd28cff4",
+      "text": "Trézéguet surpasses Mohamed Aboutrika as 16th Egypt, 60th CAF, 626th global player with 101 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Trézéguet",
+        "pais": "Egypt",
+        "confederacio": "CAF",
+        "valor": 101,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Mohamed Aboutrika",
+                "pais": "Egypt"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 16,
+        "rank_confederacio": 60,
+        "rank_global": 626,
+        "ambit": "compatriota"
+      },
+      "ts": 1797115716.951103,
+      "collage": "collages\\365072a3-3ae3-4318-901c-c158bd28cff4.webp"
+    },
+    {
+      "id": "2571e0c2-f8e3-4a9f-bd86-36e778c0a0e6",
+      "text": "Nicolás Otamendi (5th Argentina) surpasses Luis Suárez and Tomás Rincón and reaches Mauricio Isla as 12th CONMEBOL, 77th global player with 144 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Nicolás Otamendi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 144,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Luis Suárez",
+                "pais": "Uruguay"
+              },
+              {
+                "nom": "Tomás Rincón",
+                "pais": "Venezuela"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Mauricio Isla",
+                "pais": "Chile"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 12,
+        "rank_global": 77,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115717.220012,
+      "collage": "collages\\2571e0c2-f8e3-4a9f-bd86-36e778c0a0e6.webp"
     }
   ],
   "baseline": {
@@ -14701,7 +14829,7 @@
         "alias": "Mohamed Salah",
         "pais": "Egypt",
         "confederacio": "CAF",
-        "valor": 123,
+        "valor": 124,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -14980,7 +15108,7 @@
         "alias": "Nicolás Otamendi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 143,
+        "valor": 144,
         "inici": "2009",
         "final": "2026",
         "actiu": false
@@ -14989,7 +15117,7 @@
         "alias": "Lionel Messi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 211,
+        "valor": 212,
         "inici": "2005",
         "final": "2026",
         "actiu": true
@@ -15058,7 +15186,7 @@
         "alias": "Trézéguet",
         "pais": "Egypt",
         "confederacio": "CAF",
-        "valor": 100,
+        "valor": 101,
         "inici": "2014",
         "final": "2026",
         "actiu": true,

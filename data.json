@@ -14016,6 +14016,140 @@
       },
       "ts": 1797115607.243546,
       "collage": "collages\\994a9203-a5ae-4f85-8d40-2226b3455da4.webp"
+    },
+    {
+      "id": "c72d8817-f66e-46c4-8dec-2caaf82b482d",
+      "text": "Kylian Mbappé (7th France) surpasses Carmel Busuttil, Fernando Couto, Kevin Kilbane, John Arne Riise, Fernando Torres, Cesc Fàbregas and Hakan Çalhanoğlu and reaches Andriy Shevchenko, Igor Akinfeev and Gareth Bale as 144th UEFA, 394th global player with 111 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Kylian Mbappé",
+        "pais": "France",
+        "confederacio": "UEFA",
+        "valor": 111,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Carmel Busuttil",
+                "pais": "Malta"
+              },
+              {
+                "nom": "Fernando Couto",
+                "pais": "Portugal"
+              },
+              {
+                "nom": "Kevin Kilbane",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "John Arne Riise",
+                "pais": "Norway"
+              },
+              {
+                "nom": "Fernando Torres",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Cesc Fàbregas",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Hakan Çalhanoğlu",
+                "pais": "Turkey"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Andriy Shevchenko",
+                "pais": "Ukraine"
+              },
+              {
+                "nom": "Igor Akinfeev",
+                "pais": "Russia"
+              },
+              {
+                "nom": "Gareth Bale",
+                "pais": "Wales"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 7,
+        "rank_confederacio": 144,
+        "rank_global": 394,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115644.19583,
+      "collage": "collages\\c72d8817-f66e-46c4-8dec-2caaf82b482d.webp"
+    },
+    {
+      "id": "83f3aacb-62f5-41ce-a9de-e1a39d08cd0b",
+      "text": "Achraf Hakimi (2nd Morocco) surpasses Nader El-Sayed, Erasto Nyoni, Youssef Msakni, Ryan Mendes and Simon Msuva and reaches Ahmed Shobair, Radhi Jaïdi, Didier Drogba and Islam Slimani as 40th CAF, 512th global player with 105 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Achraf Hakimi",
+        "pais": "Morocco",
+        "confederacio": "CAF",
+        "valor": 105,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Nader El-Sayed",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Erasto Nyoni",
+                "pais": "Tanzania"
+              },
+              {
+                "nom": "Youssef Msakni",
+                "pais": "Tunisia"
+              },
+              {
+                "nom": "Ryan Mendes",
+                "pais": "Cape Verde"
+              },
+              {
+                "nom": "Simon Msuva",
+                "pais": "Tanzania"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Ahmed Shobair",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Radhi Jaïdi",
+                "pais": "Tunisia"
+              },
+              {
+                "nom": "Didier Drogba",
+                "pais": "Ivory Coast"
+              },
+              {
+                "nom": "Islam Slimani",
+                "pais": "Algeria"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 40,
+        "rank_global": 512,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115644.487734,
+      "collage": "collages\\83f3aacb-62f5-41ce-a9de-e1a39d08cd0b.webp"
     }
   ],
   "baseline": {
@@ -14339,7 +14473,7 @@
         "alias": "Kylian Mbappé",
         "pais": "France",
         "confederacio": "UEFA",
-        "valor": 110,
+        "valor": 111,
         "inici": "2017",
         "final": "2026",
         "actiu": true
@@ -14483,7 +14617,7 @@
         "alias": "Achraf Hakimi",
         "pais": "Morocco",
         "confederacio": "CAF",
-        "valor": 104,
+        "valor": 105,
         "inici": "2016",
         "final": "2026",
         "actiu": true

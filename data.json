@@ -13260,6 +13260,34 @@
       },
       "ts": 1797115407.2246,
       "collage": "collages\\7b9502b6-4d39-4c13-ae42-020d4c060a6b.webp"
+    },
+    {
+      "id": "430054d8-2fc1-4a1c-b86b-ba18e254ce89",
+      "text": "Kylian Mbappé surpasses Zinedine Zidane as 7th France, 154th UEFA, 429th global player with 109 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Kylian Mbappé",
+        "pais": "France",
+        "confederacio": "UEFA",
+        "valor": 109,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Zinedine Zidane",
+                "pais": "France"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 7,
+        "rank_confederacio": 154,
+        "rank_global": 429,
+        "ambit": "compatriota"
+      },
+      "ts": 1797115440.631579,
+      "collage": "collages\\430054d8-2fc1-4a1c-b86b-ba18e254ce89.webp"
     }
   ],
   "baseline": {
@@ -13583,7 +13611,7 @@
         "alias": "Kylian Mbappé",
         "pais": "France",
         "confederacio": "UEFA",
-        "valor": 108,
+        "valor": 109,
         "inici": "2017",
         "final": "2026",
         "actiu": true

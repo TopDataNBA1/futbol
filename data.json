@@ -18172,6 +18172,34 @@
       },
       "ts": 1797116936.839173,
       "collage": "collages\\71d7c1a9-fb29-4603-83ff-6156781a09c8.webp"
+    },
+    {
+      "id": "f71182d7-9605-4ead-b0c0-dea770d805eb",
+      "text": "Hakan Çalhanoğlu reaches Hakan Şükür as 2nd Turkey, 133rd UEFA, 368th global player with 112 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Hakan Çalhanoğlu",
+        "pais": "Turkey",
+        "confederacio": "UEFA",
+        "valor": 112,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Hakan Şükür",
+                "pais": "Turkey"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 133,
+        "rank_global": 368,
+        "ambit": "compatriota"
+      },
+      "ts": 1797117005.423532,
+      "collage": "collages\\f71182d7-9605-4ead-b0c0-dea770d805eb.webp"
     }
   ],
   "baseline": {
@@ -18775,7 +18803,7 @@
         "alias": "Hakan Çalhanoğlu",
         "pais": "Turkey",
         "confederacio": "UEFA",
-        "valor": 111,
+        "valor": 112,
         "inici": "2013",
         "final": "2026",
         "actiu": true,

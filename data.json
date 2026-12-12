@@ -21046,6 +21046,113 @@
       },
       "ts": 1797118385.170138,
       "collage": "collages\\8899cc68-d44d-4d33-968b-74208c554a64.webp"
+    },
+    {
+      "id": "89fd3375-dcc1-4c62-9ccc-435eabf5785c",
+      "text": "212th international cap for Luka Modrić. 1st Croatia, 2nd UEFA, 2nd global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Luka Modrić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 212,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 2,
+        "rank_global": 2,
+        "ambit": "cap"
+      },
+      "ts": 1797118450.81009,
+      "collage": "collages\\89fd3375-dcc1-4c62-9ccc-435eabf5785c.webp"
+    },
+    {
+      "id": "609df7a5-41b1-405f-bb90-f0b7a10efc68",
+      "text": "Mateo Kovačić (4th Croatia) surpasses Peter Shilton, Mario Frick, David Silva and Xherdan Shaqiri and reaches Andoni Zubizarreta, Paolo Maldini, Enar Jääger and Eden Hazard as 70th UEFA, 204th global player with 126 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Mateo Kovačić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 126,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Peter Shilton",
+                "pais": "England"
+              },
+              {
+                "nom": "Mario Frick",
+                "pais": "Liechtenstein"
+              },
+              {
+                "nom": "David Silva",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Xherdan Shaqiri",
+                "pais": "Switzerland"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Andoni Zubizarreta",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Paolo Maldini",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Enar Jääger",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Eden Hazard",
+                "pais": "Belgium"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 70,
+        "rank_global": 204,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118451.021021,
+      "collage": "collages\\609df7a5-41b1-405f-bb90-f0b7a10efc68.webp"
+    },
+    {
+      "id": "0ae2fa72-963d-4f0d-b0d0-bb4ca5ce96ef",
+      "text": "Ivan Perišić (2nd Croatia) reaches Vitālijs Astafjevs as 7th UEFA, 22nd global player with 166 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ivan Perišić",
+        "pais": "Croatia",
+        "confederacio": "UEFA",
+        "valor": 166,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Vitālijs Astafjevs",
+                "pais": "Latvia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 7,
+        "rank_global": 22,
+        "ambit": "confederacio"
+      },
+      "ts": 1797118451.31847,
+      "collage": "collages\\0ae2fa72-963d-4f0d-b0d0-bb4ca5ce96ef.webp"
     }
   ],
   "baseline": {
@@ -21423,7 +21530,7 @@
         "alias": "Luka Modrić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 211,
+        "valor": 212,
         "inici": "2006",
         "final": "2026",
         "actiu": true
@@ -21432,7 +21539,7 @@
         "alias": "Ivan Perišić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 165,
+        "valor": 166,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -21486,7 +21593,7 @@
         "alias": "Mateo Kovačić",
         "pais": "Croatia",
         "confederacio": "UEFA",
-        "valor": 125,
+        "valor": 126,
         "inici": "2013",
         "final": "2026",
         "actiu": true

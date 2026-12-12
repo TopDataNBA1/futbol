@@ -19402,6 +19402,103 @@
       },
       "ts": 1797117730.003538,
       "collage": "collages\\c7217675-5ca1-4d00-88ef-d70d6759529c.webp"
+    },
+    {
+      "id": "c24b5d32-c405-49bf-8357-ced4dcc1d2ee",
+      "text": "Ben Davies (4th Wales) surpasses Bobby Charlton, Imants Bleidelis, Henrik Larsson, Giovanni van Bronckhorst, Frank Lampard, Óscar Sonejee, Joel Lindpere, Aleksandr Dmitrijev and Ivan Rakitić and reaches Patrick Vieira, Miroslav Karhan, Ashley Cole, Gábor Király, Jonny Evans, Marc Vales, Moisés San Nicolás and Elseid Hysaj as 173rd UEFA, 473rd global player with 107 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ben Davies",
+        "pais": "Wales",
+        "confederacio": "UEFA",
+        "valor": 107,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Bobby Charlton",
+                "pais": "England"
+              },
+              {
+                "nom": "Imants Bleidelis",
+                "pais": "Latvia"
+              },
+              {
+                "nom": "Henrik Larsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Giovanni van Bronckhorst",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Frank Lampard",
+                "pais": "England"
+              },
+              {
+                "nom": "Óscar Sonejee",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Joel Lindpere",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Aleksandr Dmitrijev",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Ivan Rakitić",
+                "pais": "Croatia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Patrick Vieira",
+                "pais": "France"
+              },
+              {
+                "nom": "Miroslav Karhan",
+                "pais": "Slovakia"
+              },
+              {
+                "nom": "Ashley Cole",
+                "pais": "England"
+              },
+              {
+                "nom": "Gábor Király",
+                "pais": "Hungary"
+              },
+              {
+                "nom": "Jonny Evans",
+                "pais": "Northern Ireland"
+              },
+              {
+                "nom": "Marc Vales",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Moisés San Nicolás",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Elseid Hysaj",
+                "pais": "Albania"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 173,
+        "rank_global": 473,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117761.363375,
+      "collage": "collages\\c24b5d32-c405-49bf-8357-ced4dcc1d2ee.webp"
     }
   ],
   "baseline": {
@@ -19608,7 +19705,7 @@
         "alias": "Ben Davies",
         "pais": "Wales",
         "confederacio": "UEFA",
-        "valor": 106,
+        "valor": 107,
         "inici": "2012",
         "final": "2026",
         "actiu": true

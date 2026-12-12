@@ -16772,6 +16772,59 @@
       },
       "ts": 1797116334.081972,
       "collage": "collages\\1259398d-c241-4325-bd69-ef3780f9ff48.webp"
+    },
+    {
+      "id": "e36355e3-c836-46d0-8efa-fdb4afcb5645",
+      "text": "Ryan Mendes (1st Cape Verde) surpasses Ahmed Shobair, Radhi Jaïdi, Didier Drogba and Islam Slimani and reaches Mohamed Elneny and Achraf Hakimi as 39th CAF, 493rd global player with 106 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ryan Mendes",
+        "pais": "Cape Verde",
+        "confederacio": "CAF",
+        "valor": 106,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Ahmed Shobair",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Radhi Jaïdi",
+                "pais": "Tunisia"
+              },
+              {
+                "nom": "Didier Drogba",
+                "pais": "Ivory Coast"
+              },
+              {
+                "nom": "Islam Slimani",
+                "pais": "Algeria"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Mohamed Elneny",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Achraf Hakimi",
+                "pais": "Morocco"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 39,
+        "rank_global": 493,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116368.580749,
+      "collage": "collages\\e36355e3-c836-46d0-8efa-fdb4afcb5645.webp"
     }
   ],
   "baseline": {
@@ -17104,7 +17157,7 @@
         "alias": "Ryan Mendes",
         "pais": "Cape Verde",
         "confederacio": "CAF",
-        "valor": 105,
+        "valor": 106,
         "inici": "2010",
         "final": "2026",
         "actiu": true

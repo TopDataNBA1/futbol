@@ -15266,6 +15266,85 @@
       },
       "ts": 1797115956.145964,
       "collage": "collages\\d57ab4ec-4463-48e9-ae19-2399e294825e.webp"
+    },
+    {
+      "id": "fdb188d6-9eb6-4b9c-a46b-39a34663b279",
+      "text": "213th international cap for Lionel Messi. 1st Argentina, 1st CONMEBOL, 2nd global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Lionel Messi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 213,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 1,
+        "rank_global": 2,
+        "ambit": "cap"
+      },
+      "ts": 1797115988.398385,
+      "collage": "collages\\fdb188d6-9eb6-4b9c-a46b-39a34663b279.webp"
+    },
+    {
+      "id": "b500449c-82ee-4307-b0ee-2c33f547b66a",
+      "text": "Ryan Mendes (1st Cape Verde) surpasses Nader El-Sayed, Erasto Nyoni, Youssef Msakni and Simon Msuva and reaches Ahmed Shobair, Radhi Jaïdi, Didier Drogba and Islam Slimani as 40th CAF, 512th global player with 105 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ryan Mendes",
+        "pais": "Cape Verde",
+        "confederacio": "CAF",
+        "valor": 105,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Nader El-Sayed",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Erasto Nyoni",
+                "pais": "Tanzania"
+              },
+              {
+                "nom": "Youssef Msakni",
+                "pais": "Tunisia"
+              },
+              {
+                "nom": "Simon Msuva",
+                "pais": "Tanzania"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Ahmed Shobair",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Radhi Jaïdi",
+                "pais": "Tunisia"
+              },
+              {
+                "nom": "Didier Drogba",
+                "pais": "Ivory Coast"
+              },
+              {
+                "nom": "Islam Slimani",
+                "pais": "Algeria"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 40,
+        "rank_global": 512,
+        "ambit": "confederacio"
+      },
+      "ts": 1797115988.624344,
+      "collage": "collages\\b500449c-82ee-4307-b0ee-2c33f547b66a.webp"
     }
   ],
   "baseline": {
@@ -15598,7 +15677,7 @@
         "alias": "Ryan Mendes",
         "pais": "Cape Verde",
         "confederacio": "CAF",
-        "valor": 104,
+        "valor": 105,
         "inici": "2010",
         "final": "2026",
         "actiu": true
@@ -15850,7 +15929,7 @@
         "alias": "Lionel Messi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 212,
+        "valor": 213,
         "inici": "2005",
         "final": "2026",
         "actiu": true

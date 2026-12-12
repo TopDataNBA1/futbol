@@ -19319,6 +19319,24 @@
       },
       "ts": 1797117548.445988,
       "collage": "collages\\a2317a6e-81c3-4624-b566-947b6aa79b9d.webp"
+    },
+    {
+      "id": "d911fb77-3d86-4646-bbe6-beff40034322",
+      "text": "174th international cap for Robert Lewandowski. 1st Poland, 5th UEFA, 16th global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Robert Lewandowski",
+        "pais": "Poland",
+        "confederacio": "UEFA",
+        "valor": 174,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 5,
+        "rank_global": 16,
+        "ambit": "cap"
+      },
+      "ts": 1797117662.893322,
+      "collage": "collages\\d911fb77-3d86-4646-bbe6-beff40034322.webp"
     }
   ],
   "baseline": {
@@ -19579,7 +19597,7 @@
         "alias": "Robert Lewandowski",
         "pais": "Poland",
         "confederacio": "UEFA",
-        "valor": 173,
+        "valor": 174,
         "inici": "2008",
         "final": "2026",
         "actiu": true

@@ -15892,6 +15892,133 @@
       },
       "ts": 1797116137.652135,
       "collage": "collages\\79f418c1-96f8-4aee-8db3-b7cb97d6ed79.webp"
+    },
+    {
+      "id": "9c7380dc-3db9-4867-9886-7c66ccd7d150",
+      "text": "James Rodríguez (1st Colombia, 20th CONMEBOL) surpasses Lee Woon-jae, Xavi, Saud Kariri, Amad Al-Hosni, Carlos Ruiz, Andreas Isaksson, Sebastian Larsson, Teemu Pukki and Waleed Al-Hayam and reaches Jeff Agoos, Dorinel Munteanu, Andres Oper, Hassan Mudhafar, Shay Given, Darijo Srna, Bashar Abdullah, Wesley Sneijder, Taisir Al-Jassim, Boniek García and Sadio Mané as 135th global player with 134 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "James Rodríguez",
+        "pais": "Colombia",
+        "confederacio": "CONMEBOL",
+        "valor": 134,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Lee Woon-jae",
+                "pais": "South Korea"
+              },
+              {
+                "nom": "Xavi",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Saud Kariri",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Amad Al-Hosni",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Carlos Ruiz",
+                "pais": "Guatemala"
+              },
+              {
+                "nom": "Andreas Isaksson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Sebastian Larsson",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Teemu Pukki",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Waleed Al-Hayam",
+                "pais": "Bahrain"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Jeff Agoos",
+                "pais": "United States"
+              },
+              {
+                "nom": "Dorinel Munteanu",
+                "pais": "Romania"
+              },
+              {
+                "nom": "Andres Oper",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Hassan Mudhafar",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Shay Given",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "Darijo Srna",
+                "pais": "Croatia"
+              },
+              {
+                "nom": "Bashar Abdullah",
+                "pais": "Kuwait"
+              },
+              {
+                "nom": "Wesley Sneijder",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Taisir Al-Jassim",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Boniek García",
+                "pais": "Honduras"
+              },
+              {
+                "nom": "Sadio Mané",
+                "pais": "Senegal"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 20,
+        "rank_global": 135,
+        "ambit": "global"
+      },
+      "ts": 1797116168.062215,
+      "collage": "collages\\9c7380dc-3db9-4867-9886-7c66ccd7d150.webp"
+    },
+    {
+      "id": "4aead28f-ffc0-47d5-a191-295981f0f4de",
+      "text": "236th international cap for Cristiano Ronaldo. 1st Portugal, 1st UEFA, 1st global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Cristiano Ronaldo",
+        "pais": "Portugal",
+        "confederacio": "UEFA",
+        "valor": 236,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 1,
+        "rank_global": 1,
+        "ambit": "cap"
+      },
+      "ts": 1797116168.375128,
+      "collage": "collages\\4aead28f-ffc0-47d5-a191-295981f0f4de.webp"
     }
   ],
   "baseline": {
@@ -16107,7 +16234,7 @@
         "alias": "Cristiano Ronaldo",
         "pais": "Portugal",
         "confederacio": "UEFA",
-        "valor": 235,
+        "valor": 236,
         "inici": "2003",
         "final": "2026",
         "actiu": true
@@ -16685,7 +16812,7 @@
         "alias": "James Rodríguez",
         "pais": "Colombia",
         "confederacio": "CONMEBOL",
-        "valor": 133,
+        "valor": 134,
         "inici": "2011",
         "final": "2026",
         "actiu": false,

@@ -16419,6 +16419,176 @@
       },
       "ts": 1797116256.410161,
       "collage": "collages\\b51c2650-3002-4f3f-9c4e-b18e3efccf0a.webp"
+    },
+    {
+      "id": "452378a6-84cf-4341-98f2-678de5982787",
+      "text": "Mohamed Salah (6th Egypt) surpasses Aïssa Mandi and reaches Kennedy Mweene as 9th CAF, 204th global player with 126 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Mohamed Salah",
+        "pais": "Egypt",
+        "confederacio": "CAF",
+        "valor": 126,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Aïssa Mandi",
+                "pais": "Algeria"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Kennedy Mweene",
+                "pais": "Zambia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 6,
+        "rank_confederacio": 9,
+        "rank_global": 204,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116297.376416,
+      "collage": "collages\\452378a6-84cf-4341-98f2-678de5982787.webp"
+    },
+    {
+      "id": "a53b943f-88dd-45f8-9e03-00f38f721285",
+      "text": "Trézéguet surpasses Hosny Abd Rabo as 14th Egypt, 51st CAF, 563rd global player with 103 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Trézéguet",
+        "pais": "Egypt",
+        "confederacio": "CAF",
+        "valor": 103,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Hosny Abd Rabo",
+                "pais": "Egypt"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 14,
+        "rank_confederacio": 51,
+        "rank_global": 563,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116297.575352,
+      "collage": "collages\\a53b943f-88dd-45f8-9e03-00f38f721285.webp"
+    },
+    {
+      "id": "2825ded0-a4a9-4510-916d-b30f8fa3edcd",
+      "text": "Mehdi Taremi (6th Iran) surpasses Abdulsalam Jumaa, Mahdi Karim, Zheng Zhi, Zhang Linpeng and Mahmoud Al-Mawas and reaches Zuhair Bakheet, Li Weifeng, Jarah Al Ateeqi, Abdulla Al-Marzooqi, Yasser Al-Qahtani, Ki Sung-yueng and Yapp Hung Fai as 121st AFC, 368th global player with 112 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Mehdi Taremi",
+        "pais": "Iran",
+        "confederacio": "AFC",
+        "valor": 112,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Abdulsalam Jumaa",
+                "pais": "United Arab Emirates"
+              },
+              {
+                "nom": "Mahdi Karim",
+                "pais": "Iraq"
+              },
+              {
+                "nom": "Zheng Zhi",
+                "pais": "China"
+              },
+              {
+                "nom": "Zhang Linpeng",
+                "pais": "China"
+              },
+              {
+                "nom": "Mahmoud Al-Mawas",
+                "pais": "Syria"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Zuhair Bakheet",
+                "pais": "United Arab Emirates"
+              },
+              {
+                "nom": "Li Weifeng",
+                "pais": "China"
+              },
+              {
+                "nom": "Jarah Al Ateeqi",
+                "pais": "Kuwait"
+              },
+              {
+                "nom": "Abdulla Al-Marzooqi",
+                "pais": "Bahrain"
+              },
+              {
+                "nom": "Yasser Al-Qahtani",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Ki Sung-yueng",
+                "pais": "South Korea"
+              },
+              {
+                "nom": "Yapp Hung Fai",
+                "pais": "Hong Kong"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 6,
+        "rank_confederacio": 121,
+        "rank_global": 368,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116297.842275,
+      "collage": "collages\\2825ded0-a4a9-4510-916d-b30f8fa3edcd.webp"
+    },
+    {
+      "id": "716e544e-e6d4-486a-8685-a0cacd2c886d",
+      "text": "Alireza Jahanbakhsh surpasses Andranik Teymourian as 9th Iran, 179th AFC, 589th global player with 102 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Alireza Jahanbakhsh",
+        "pais": "Iran",
+        "confederacio": "AFC",
+        "valor": 102,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Andranik Teymourian",
+                "pais": "Iran"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 9,
+        "rank_confederacio": 179,
+        "rank_global": 589,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116298.301054,
+      "collage": "collages\\716e544e-e6d4-486a-8685-a0cacd2c886d.webp"
     }
   ],
   "baseline": {
@@ -16481,7 +16651,7 @@
         "alias": "Mehdi Taremi",
         "pais": "Iran",
         "confederacio": "AFC",
-        "valor": 111,
+        "valor": 112,
         "inici": "2015",
         "final": "2026",
         "actiu": true
@@ -16715,7 +16885,7 @@
         "alias": "Mohamed Salah",
         "pais": "Egypt",
         "confederacio": "CAF",
-        "valor": 125,
+        "valor": 126,
         "inici": "2011",
         "final": "2026",
         "actiu": true
@@ -17072,7 +17242,7 @@
         "alias": "Trézéguet",
         "pais": "Egypt",
         "confederacio": "CAF",
-        "valor": 102,
+        "valor": 103,
         "inici": "2014",
         "final": "2026",
         "actiu": true,
@@ -17337,6 +17507,16 @@
         "final": "2026",
         "actiu": false,
         "ultim_partit": "2026-06-27"
+      },
+      "Alireza Jahanbakhsh": {
+        "alias": "Alireza Jahanbakhsh",
+        "pais": "Iran",
+        "confederacio": "AFC",
+        "valor": 102,
+        "inici": "2013",
+        "final": "2026",
+        "actiu": true,
+        "ultim_partit": "2026-06-26"
       }
     },
     "Gols": {

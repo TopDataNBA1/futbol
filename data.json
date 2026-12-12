@@ -19337,6 +19337,71 @@
       },
       "ts": 1797117662.893322,
       "collage": "collages\\d911fb77-3d86-4646-bbe6-beff40034322.webp"
+    },
+    {
+      "id": "c7217675-5ca1-4d00-88ef-d70d6759529c",
+      "text": "Bernardo Silva (5th Portugal) surpasses Olof Mellberg, Daniele De Rossi and Giorgio Chiellini and reaches Heinz Hermann, Karel Poborský, John O'Shea, Dušan Tadić, David Alaba and Thibaut Courtois as 97th UEFA, 278th global player with 118 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Bernardo Silva",
+        "pais": "Portugal",
+        "confederacio": "UEFA",
+        "valor": 118,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Olof Mellberg",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Daniele De Rossi",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Giorgio Chiellini",
+                "pais": "Italy"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Heinz Hermann",
+                "pais": "Switzerland"
+              },
+              {
+                "nom": "Karel Poborský",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "John O'Shea",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "Dušan Tadić",
+                "pais": "Serbia"
+              },
+              {
+                "nom": "David Alaba",
+                "pais": "Austria"
+              },
+              {
+                "nom": "Thibaut Courtois",
+                "pais": "Belgium"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 97,
+        "rank_global": 278,
+        "ambit": "confederacio"
+      },
+      "ts": 1797117730.003538,
+      "collage": "collages\\c7217675-5ca1-4d00-88ef-d70d6759529c.webp"
     }
   ],
   "baseline": {
@@ -19795,7 +19860,7 @@
         "alias": "Bernardo Silva",
         "pais": "Portugal",
         "confederacio": "UEFA",
-        "valor": 117,
+        "valor": 118,
         "inici": "2015",
         "final": "2026",
         "actiu": true

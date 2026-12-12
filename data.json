@@ -15842,6 +15842,56 @@
       },
       "ts": 1797116097.572165,
       "collage": "collages\\ab1841ef-25e3-409a-aae0-ffd587bd1f25.webp"
+    },
+    {
+      "id": "3b7f4d1a-0609-4649-ae76-f4efe1549581",
+      "text": "Nicolás Otamendi reaches Javier Zanetti and Ángel Di María as 3rd Argentina, 10th CONMEBOL, 73rd global player with 145 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Nicolás Otamendi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 145,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Javier Zanetti",
+                "pais": "Argentina"
+              },
+              {
+                "nom": "Ángel Di María",
+                "pais": "Argentina"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 10,
+        "rank_global": 73,
+        "ambit": "compatriota"
+      },
+      "ts": 1797116137.232193,
+      "collage": "collages\\3b7f4d1a-0609-4649-ae76-f4efe1549581.webp"
+    },
+    {
+      "id": "79f418c1-96f8-4aee-8db3-b7cb97d6ed79",
+      "text": "214th international cap for Lionel Messi. 1st Argentina, 1st CONMEBOL, 2nd global player.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Lionel Messi",
+        "pais": "Argentina",
+        "confederacio": "CONMEBOL",
+        "valor": 214,
+        "accions": [],
+        "rank_nacional": 1,
+        "rank_confederacio": 1,
+        "rank_global": 2,
+        "ambit": "cap"
+      },
+      "ts": 1797116137.652135,
+      "collage": "collages\\79f418c1-96f8-4aee-8db3-b7cb97d6ed79.webp"
     }
   ],
   "baseline": {
@@ -16417,7 +16467,7 @@
         "alias": "Nicolás Otamendi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 144,
+        "valor": 145,
         "inici": "2009",
         "final": "2026",
         "actiu": false
@@ -16426,7 +16476,7 @@
         "alias": "Lionel Messi",
         "pais": "Argentina",
         "confederacio": "CONMEBOL",
-        "valor": 213,
+        "valor": 214,
         "inici": "2005",
         "final": "2026",
         "actiu": true

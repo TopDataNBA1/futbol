@@ -17209,6 +17209,38 @@
       },
       "ts": 1797116457.726608,
       "collage": "collages\\56823c4a-b15b-415e-b092-9ba17aaffdbf.webp"
+    },
+    {
+      "id": "5ed8bb6e-d97d-4c52-b902-63eda3e7f080",
+      "text": "Yūto Nagatomo (2nd Japan) reaches Daniel Bennett and Ali Al-Habsi as 24th AFC, 63rd global player with 147 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Yūto Nagatomo",
+        "pais": "Japan",
+        "confederacio": "AFC",
+        "valor": 147,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Daniel Bennett",
+                "pais": "Singapore"
+              },
+              {
+                "nom": "Ali Al-Habsi",
+                "pais": "Oman"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 24,
+        "rank_global": 63,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116532.290708,
+      "collage": "collages\\5ed8bb6e-d97d-4c52-b902-63eda3e7f080.webp"
     }
   ],
   "baseline": {
@@ -18167,6 +18199,16 @@
         "final": "2026",
         "actiu": true,
         "ultim_partit": "2026-06-26"
+      },
+      "Yūto Nagatomo": {
+        "alias": "Yūto Nagatomo",
+        "pais": "Japan",
+        "confederacio": "AFC",
+        "valor": 147,
+        "inici": "2008",
+        "final": "2026",
+        "actiu": false,
+        "ultim_partit": "2026-06-25"
       }
     },
     "Gols": {

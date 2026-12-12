@@ -16589,6 +16589,189 @@
       },
       "ts": 1797116298.301054,
       "collage": "collages\\716e544e-e6d4-486a-8685-a0cacd2c886d.webp"
+    },
+    {
+      "id": "dfd0e251-01a0-4ec5-a50d-be8b351ac627",
+      "text": "Thibaut Courtois (7th Belgium) surpasses Olof Mellberg, Daniele De Rossi, Giorgio Chiellini, Dušan Tadić and Bernardo Silva and reaches Heinz Hermann, Karel Poborský, John O'Shea, David Alaba and Joshua Kimmich as 97th UEFA, 278th global player with 118 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Thibaut Courtois",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 118,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Olof Mellberg",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Daniele De Rossi",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Giorgio Chiellini",
+                "pais": "Italy"
+              },
+              {
+                "nom": "Dušan Tadić",
+                "pais": "Serbia"
+              },
+              {
+                "nom": "Bernardo Silva",
+                "pais": "Portugal"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Heinz Hermann",
+                "pais": "Switzerland"
+              },
+              {
+                "nom": "Karel Poborský",
+                "pais": "Czech Republic"
+              },
+              {
+                "nom": "John O'Shea",
+                "pais": "Republic of Ireland"
+              },
+              {
+                "nom": "David Alaba",
+                "pais": "Austria"
+              },
+              {
+                "nom": "Joshua Kimmich",
+                "pais": "Germany"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 7,
+        "rank_confederacio": 97,
+        "rank_global": 278,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116333.348218,
+      "collage": "collages\\dfd0e251-01a0-4ec5-a50d-be8b351ac627.webp"
+    },
+    {
+      "id": "1d96de44-8239-429d-a179-e8df93c20598",
+      "text": "Kevin De Bruyne (4th Belgium) surpasses Edwin van der Sar and Lukas Podolski and reaches Kim Källström, Andrés Iniesta, Thomas Müller and Harry Kane as 53rd UEFA, 160th global player with 131 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Kevin De Bruyne",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 131,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Edwin van der Sar",
+                "pais": "Netherlands"
+              },
+              {
+                "nom": "Lukas Podolski",
+                "pais": "Germany"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Kim Källström",
+                "pais": "Sweden"
+              },
+              {
+                "nom": "Andrés Iniesta",
+                "pais": "Spain"
+              },
+              {
+                "nom": "Thomas Müller",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Harry Kane",
+                "pais": "England"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 53,
+        "rank_global": 160,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116333.635123,
+      "collage": "collages\\1d96de44-8239-429d-a179-e8df93c20598.webp"
+    },
+    {
+      "id": "1259398d-c241-4325-bd69-ef3780f9ff48",
+      "text": "Romelu Lukaku (3rd Belgium) surpasses Jari Litmanen, Miroslav Klose, Ildefons Lima, Olivier Giroud and Antoine Griezmann and reaches Marek Hamšík, Peter Pekarík and Marko Arnautović as 31st UEFA, 104th global player with 138 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Romelu Lukaku",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 138,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Jari Litmanen",
+                "pais": "Finland"
+              },
+              {
+                "nom": "Miroslav Klose",
+                "pais": "Germany"
+              },
+              {
+                "nom": "Ildefons Lima",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Olivier Giroud",
+                "pais": "France"
+              },
+              {
+                "nom": "Antoine Griezmann",
+                "pais": "France"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Marek Hamšík",
+                "pais": "Slovakia"
+              },
+              {
+                "nom": "Peter Pekarík",
+                "pais": "Slovakia"
+              },
+              {
+                "nom": "Marko Arnautović",
+                "pais": "Austria"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 31,
+        "rank_global": 104,
+        "ambit": "confederacio"
+      },
+      "ts": 1797116334.081972,
+      "collage": "collages\\1259398d-c241-4325-bd69-ef3780f9ff48.webp"
     }
   ],
   "baseline": {
@@ -16867,7 +17050,7 @@
         "alias": "Romelu Lukaku",
         "pais": "Belgium",
         "confederacio": "UEFA",
-        "valor": 137,
+        "valor": 138,
         "inici": "2010",
         "final": "2026",
         "actiu": true
@@ -16876,7 +17059,7 @@
         "alias": "Kevin De Bruyne",
         "pais": "Belgium",
         "confederacio": "UEFA",
-        "valor": 130,
+        "valor": 131,
         "inici": "2010",
         "final": "2026",
         "actiu": true
@@ -17362,7 +17545,7 @@
         "alias": "Thibaut Courtois",
         "pais": "Belgium",
         "confederacio": "UEFA",
-        "valor": 117,
+        "valor": 118,
         "inici": "2011",
         "final": "2026",
         "actiu": true,

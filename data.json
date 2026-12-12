@@ -17573,6 +17573,34 @@
       },
       "ts": 1797116655.749595,
       "collage": "collages\\f8121442-6d88-4ba7-9c81-eb28eddc3101.webp"
+    },
+    {
+      "id": "da5764d9-2ee8-47b1-a392-83fe3c678a2d",
+      "text": "Son Heung-min (2nd South Korea, 17th AFC) surpasses Ricardo Rodriguez as 43rd global player with 154 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Son Heung-min",
+        "pais": "South Korea",
+        "confederacio": "AFC",
+        "valor": 154,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Ricardo Rodriguez",
+                "pais": "Switzerland"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 17,
+        "rank_global": 43,
+        "ambit": "global"
+      },
+      "ts": 1797116690.674959,
+      "collage": "collages\\da5764d9-2ee8-47b1-a392-83fe3c678a2d.webp"
     }
   ],
   "baseline": {
@@ -17608,7 +17636,7 @@
         "alias": "Son Heung-min",
         "pais": "South Korea",
         "confederacio": "AFC",
-        "valor": 153,
+        "valor": 154,
         "inici": "2010",
         "final": "2026",
         "actiu": true

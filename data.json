@@ -15320,6 +15320,63 @@
       },
       "ts": 1797194287.418119,
       "collage": "collages\\c5549208-81bd-49e4-8932-6a2418ac2337.webp"
+    },
+    {
+      "id": "51931c7b-b316-436d-884b-08f174faabc4",
+      "text": "Theerathon Bunmathan (4th Thailand) surpasses Fan Zhiyi, Maher Al-Sayed, Odil Ahmedov and Anas Bani Yaseen and reaches Wael Sulaiman, Nohair Al-Shammari and Hassan Abdel-Fattah as 141st AFC, 429th global player with 109 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Theerathon Bunmathan",
+        "pais": "Thailand",
+        "confederacio": "AFC",
+        "valor": 109,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Fan Zhiyi",
+                "pais": "China"
+              },
+              {
+                "nom": "Maher Al-Sayed",
+                "pais": "Syria"
+              },
+              {
+                "nom": "Odil Ahmedov",
+                "pais": "Uzbekistan"
+              },
+              {
+                "nom": "Anas Bani Yaseen",
+                "pais": "Jordan"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Wael Sulaiman",
+                "pais": "Kuwait"
+              },
+              {
+                "nom": "Nohair Al-Shammari",
+                "pais": "Kuwait"
+              },
+              {
+                "nom": "Hassan Abdel-Fattah",
+                "pais": "Jordan"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 141,
+        "rank_global": 429,
+        "ambit": "confederacio"
+      },
+      "ts": 1797194417.691454,
+      "collage": "collages\\51931c7b-b316-436d-884b-08f174faabc4.webp"
     }
   ],
   "baseline": {
@@ -19886,11 +19943,12 @@
         "alias": "Theerathon Bunmathan",
         "pais": "Thailand",
         "confederacio": "AFC",
-        "valor": 108,
+        "valor": 109,
         "inici": "2010",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Tim Cahill": {
         "alias": "Tim Cahill",

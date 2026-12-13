@@ -14661,6 +14661,47 @@
       },
       "ts": 1797191709.676575,
       "collage": "collages\\c60abb79-bd66-440a-ade6-fb38ee1f8006.webp"
+    },
+    {
+      "id": "32347b80-49cf-45c6-9351-c148f8a803e5",
+      "text": "Kalidou Koulibaly (3rd Senegal) surpasses Joseph Musonda and Simon Msuva and reaches Asamoah Gyan as 33rd CAF, 429th global player with 109 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Kalidou Koulibaly",
+        "pais": "Senegal",
+        "confederacio": "CAF",
+        "valor": 109,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Joseph Musonda",
+                "pais": "Zambia"
+              },
+              {
+                "nom": "Simon Msuva",
+                "pais": "Tanzania"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Asamoah Gyan",
+                "pais": "Ghana"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 33,
+        "rank_global": 429,
+        "ambit": "confederacio"
+      },
+      "ts": 1797191771.591289,
+      "collage": "collages\\32347b80-49cf-45c6-9351-c148f8a803e5.webp"
     }
   ],
   "baseline": {
@@ -19278,11 +19319,12 @@
         "alias": "Kalidou Koulibaly",
         "pais": "Senegal",
         "confederacio": "CAF",
-        "valor": 108,
+        "valor": 109,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-12"
+        "ultim_partit": "2026-11-12",
+        "ultim_cap": "2026-12-13"
       },
       "Stephan Lichtsteiner": {
         "alias": "Stephan Lichtsteiner",

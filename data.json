@@ -15725,6 +15725,79 @@
       },
       "ts": 1797194664.263939,
       "collage": "collages\\5da458dc-272f-4412-9588-c5861a042169.webp"
+    },
+    {
+      "id": "c7b1cc43-8c4c-4033-afb8-a2dd749b9af7",
+      "text": "Khalid Eisa (13th United Arab Emirates) surpasses Santokh Singh, Nazri Nasir, Hani Al-Dhabit, Noor Sabri, Abdulaziz Al-Muqbali and Rohit Chand and reaches Park Sung-hwa, Mahboub Juma'a, Mohammed Rabia, Andranik Teymourian and Alireza Jahanbakhsh as 188th AFC, 626th global player with 101 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Khalid Eisa",
+        "pais": "United Arab Emirates",
+        "confederacio": "AFC",
+        "valor": 101,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Santokh Singh",
+                "pais": "Malaysia"
+              },
+              {
+                "nom": "Nazri Nasir",
+                "pais": "Singapore"
+              },
+              {
+                "nom": "Hani Al-Dhabit",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Noor Sabri",
+                "pais": "Iraq"
+              },
+              {
+                "nom": "Abdulaziz Al-Muqbali",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Rohit Chand",
+                "pais": "Nepal"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Park Sung-hwa",
+                "pais": "South Korea"
+              },
+              {
+                "nom": "Mahboub Juma'a",
+                "pais": "Kuwait"
+              },
+              {
+                "nom": "Mohammed Rabia",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Andranik Teymourian",
+                "pais": "Iran"
+              },
+              {
+                "nom": "Alireza Jahanbakhsh",
+                "pais": "Iran"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 13,
+        "rank_confederacio": 188,
+        "rank_global": 626,
+        "ambit": "confederacio"
+      },
+      "ts": 1797194751.77548,
+      "collage": "collages\\c7b1cc43-8c4c-4033-afb8-a2dd749b9af7.webp"
     }
   ],
   "baseline": {
@@ -22547,11 +22620,12 @@
         "alias": "Khalid Eisa",
         "pais": "United Arab Emirates",
         "confederacio": "AFC",
-        "valor": 100,
+        "valor": 101,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Alexandru Epureanu": {
         "alias": "Alexandru Epureanu",

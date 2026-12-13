@@ -15665,6 +15665,66 @@
       },
       "ts": 1797194589.498999,
       "collage": "collages\\a5d9ac9f-59f5-484a-a354-4813ceb15c46.webp"
+    },
+    {
+      "id": "f196faab-129b-4402-ac9c-f3484b0064ef",
+      "text": "Ali Madan surpasses Husain Ali as 12th Bahrain, 86th AFC, 278th global player with 118 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ali Madan",
+        "pais": "Bahrain",
+        "confederacio": "AFC",
+        "valor": 118,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Husain Ali",
+                "pais": "Bahrain"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 12,
+        "rank_confederacio": 86,
+        "rank_global": 278,
+        "ambit": "compatriota"
+      },
+      "ts": 1797194663.903022,
+      "collage": "collages\\f196faab-129b-4402-ac9c-f3484b0064ef.webp"
+    },
+    {
+      "id": "5da458dc-272f-4412-9588-c5861a042169",
+      "text": "Sayed Dhiya Saeed (5th Bahrain) reaches Abdullah Zubromawi and Amer Deeb as 31st AFC, 87th global player with 142 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Sayed Dhiya Saeed",
+        "pais": "Bahrain",
+        "confederacio": "AFC",
+        "valor": 142,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Abdullah Zubromawi",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Amer Deeb",
+                "pais": "Jordan"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 31,
+        "rank_global": 87,
+        "ambit": "confederacio"
+      },
+      "ts": 1797194664.263939,
+      "collage": "collages\\5da458dc-272f-4412-9588-c5861a042169.webp"
     }
   ],
   "baseline": {
@@ -16618,11 +16678,12 @@
         "alias": "Sayed Dhiya Saeed",
         "pais": "Bahrain",
         "confederacio": "AFC",
-        "valor": 141,
+        "valor": 142,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Pepe": {
         "alias": "Pepe",
@@ -18664,11 +18725,12 @@
         "alias": "Ali Madan",
         "pais": "Bahrain",
         "confederacio": "AFC",
-        "valor": 117,
+        "valor": 118,
         "inici": "2016",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Olof Mellberg": {
         "alias": "Olof Mellberg",

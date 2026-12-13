@@ -15017,6 +15017,34 @@
       },
       "ts": 1797192717.27292,
       "collage": "collages\\aa509176-11d2-4185-9445-4108a4fdbe14.webp"
+    },
+    {
+      "id": "542ff7a5-1d17-4af5-9a5d-d811f850187a",
+      "text": "Aymen Hussein reaches Emad Mohammed as 9th Iraq, 175th AFC, 563rd global player with 103 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Aymen Hussein",
+        "pais": "Iraq",
+        "confederacio": "AFC",
+        "valor": 103,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Emad Mohammed",
+                "pais": "Iraq"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 9,
+        "rank_confederacio": 175,
+        "rank_global": 563,
+        "ambit": "compatriota"
+      },
+      "ts": 1797193661.028732,
+      "collage": "collages\\542ff7a5-1d17-4af5-9a5d-d811f850187a.webp"
     }
   ],
   "baseline": {
@@ -21038,11 +21066,12 @@
         "alias": "Aymen Hussein",
         "pais": "Iraq",
         "confederacio": "AFC",
-        "valor": 102,
+        "valor": 103,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Park Ji-sung": {
         "alias": "Park Ji-sung",

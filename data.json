@@ -15045,6 +15045,75 @@
       },
       "ts": 1797193661.028732,
       "collage": "collages\\542ff7a5-1d17-4af5-9a5d-d811f850187a.webp"
+    },
+    {
+      "id": "98777e5a-b229-437d-a8b3-0a1a915c412b",
+      "text": "Mathew Ryan (3rd Australia) surpasses Abdul Kadir, Khamis Al-Dosari, Ignatiy Nesterov, Karim Ansarifard and Jameel Al-Yahmadi and reaches Hao Haidong, Mubarak Mustafa, Walid Abbas, Jalal Hassan and Tarek Salman as 156th AFC, 493rd global player with 106 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Mathew Ryan",
+        "pais": "Australia",
+        "confederacio": "AFC",
+        "valor": 106,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Abdul Kadir",
+                "pais": "Indonesia"
+              },
+              {
+                "nom": "Khamis Al-Dosari",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Ignatiy Nesterov",
+                "pais": "Uzbekistan"
+              },
+              {
+                "nom": "Karim Ansarifard",
+                "pais": "Iran"
+              },
+              {
+                "nom": "Jameel Al-Yahmadi",
+                "pais": "Oman"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Hao Haidong",
+                "pais": "China"
+              },
+              {
+                "nom": "Mubarak Mustafa",
+                "pais": "Qatar"
+              },
+              {
+                "nom": "Walid Abbas",
+                "pais": "United Arab Emirates"
+              },
+              {
+                "nom": "Jalal Hassan",
+                "pais": "Iraq"
+              },
+              {
+                "nom": "Tarek Salman",
+                "pais": "Qatar"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 156,
+        "rank_global": 493,
+        "ambit": "confederacio"
+      },
+      "ts": 1797193731.845974,
+      "collage": "collages\\98777e5a-b229-437d-a8b3-0a1a915c412b.webp"
     }
   ],
   "baseline": {
@@ -20373,11 +20442,12 @@
         "alias": "Mathew Ryan",
         "pais": "Australia",
         "confederacio": "AFC",
-        "valor": 105,
+        "valor": 106,
         "inici": "2012",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-07-03"
+        "ultim_partit": "2026-07-03",
+        "ultim_cap": "2026-12-13"
       },
       "Ahmed Shobair": {
         "alias": "Ahmed Shobair",

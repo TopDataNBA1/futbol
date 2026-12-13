@@ -14795,6 +14795,43 @@
       },
       "ts": 1797191825.293286,
       "collage": "collages\\403baa5a-e2e4-4b0a-912b-af3297edfc44.webp"
+    },
+    {
+      "id": "27a115ff-d999-4d45-8d19-56346a44ec24",
+      "text": "Domingues (1st Mozambique) surpasses Aïssa Mandi and reaches Mohamed Salah as 11th CAF, 215th global player with 125 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Domingues",
+        "pais": "Mozambique",
+        "confederacio": "CAF",
+        "valor": 125,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Aïssa Mandi",
+                "pais": "Algeria"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Mohamed Salah",
+                "pais": "Egypt"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 11,
+        "rank_global": 215,
+        "ambit": "confederacio"
+      },
+      "ts": 1797191913.289246,
+      "collage": "collages\\27a115ff-d999-4d45-8d19-56346a44ec24.webp"
     }
   ],
   "baseline": {
@@ -17069,11 +17106,12 @@
         "alias": "Domingues",
         "pais": "Mozambique",
         "confederacio": "CAF",
-        "valor": 124,
+        "valor": 125,
         "inici": "2004",
         "final": "2026",
         "actiu": false,
-        "ultim_partit": "2026-01-05"
+        "ultim_partit": "2026-01-05",
+        "ultim_cap": "2026-12-13"
       },
       "Gheorghe Hagi": {
         "alias": "Gheorghe Hagi",

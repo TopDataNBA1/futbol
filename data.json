@@ -14344,6 +14344,169 @@
       },
       "ts": 1797191545.380546,
       "collage": "collages\\44ca7591-00f5-48b9-877f-5caf76b7d874.webp"
+    },
+    {
+      "id": "9d4fe118-208a-43e6-8804-51a44ea0aef5",
+      "text": "Moses Simon (2nd Nigeria) surpasses Nader El-Sayed, Erasto Nyoni and Youssef Msakni and reaches Ahmed Shobair, Radhi Jaïdi, Didier Drogba, Islam Slimani, Ryan Mendes, Ferjani Sassi and Achraf Hakimi as 40th CAF, 512th global player with 105 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Moses Simon",
+        "pais": "Nigeria",
+        "confederacio": "CAF",
+        "valor": 105,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Nader El-Sayed",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Erasto Nyoni",
+                "pais": "Tanzania"
+              },
+              {
+                "nom": "Youssef Msakni",
+                "pais": "Tunisia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Ahmed Shobair",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Radhi Jaïdi",
+                "pais": "Tunisia"
+              },
+              {
+                "nom": "Didier Drogba",
+                "pais": "Ivory Coast"
+              },
+              {
+                "nom": "Islam Slimani",
+                "pais": "Algeria"
+              },
+              {
+                "nom": "Ryan Mendes",
+                "pais": "Cape Verde"
+              },
+              {
+                "nom": "Ferjani Sassi",
+                "pais": "Tunisia"
+              },
+              {
+                "nom": "Achraf Hakimi",
+                "pais": "Morocco"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 40,
+        "rank_global": 512,
+        "ambit": "confederacio"
+      },
+      "ts": 1797191590.164708,
+      "collage": "collages\\9d4fe118-208a-43e6-8804-51a44ea0aef5.webp"
+    },
+    {
+      "id": "befbd2c0-b3c3-4ca2-a244-e874a869aa5d",
+      "text": "Simon Msuva (1st Tanzania) surpasses Aaron Mokoena and Haruna Niyonzima and reaches Joseph Musonda and Kalidou Koulibaly as 34th CAF, 449th global player with 108 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Simon Msuva",
+        "pais": "Tanzania",
+        "confederacio": "CAF",
+        "valor": 108,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Aaron Mokoena",
+                "pais": "South Africa"
+              },
+              {
+                "nom": "Haruna Niyonzima",
+                "pais": "Rwanda"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Joseph Musonda",
+                "pais": "Zambia"
+              },
+              {
+                "nom": "Kalidou Koulibaly",
+                "pais": "Senegal"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 34,
+        "rank_global": 449,
+        "ambit": "confederacio"
+      },
+      "ts": 1797191590.531665,
+      "collage": "collages\\befbd2c0-b3c3-4ca2-a244-e874a869aa5d.webp"
+    },
+    {
+      "id": "048b9380-fa79-490e-999e-993905db345b",
+      "text": "Alex Iwobi (2nd Nigeria) surpasses Elijah Tana and Trézéguet and reaches Nader El-Sayed, Erasto Nyoni and Youssef Msakni as 46th CAF, 540th global player with 104 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Alex Iwobi",
+        "pais": "Nigeria",
+        "confederacio": "CAF",
+        "valor": 104,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Elijah Tana",
+                "pais": "Zambia"
+              },
+              {
+                "nom": "Trézéguet",
+                "pais": "Egypt"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Nader El-Sayed",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Erasto Nyoni",
+                "pais": "Tanzania"
+              },
+              {
+                "nom": "Youssef Msakni",
+                "pais": "Tunisia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 46,
+        "rank_global": 540,
+        "ambit": "confederacio"
+      },
+      "ts": 1797191590.711373,
+      "collage": "collages\\048b9380-fa79-490e-999e-993905db345b.webp"
     }
   ],
   "baseline": {
@@ -19190,11 +19353,12 @@
         "alias": "Simon Msuva",
         "pais": "Tanzania",
         "confederacio": "CAF",
-        "valor": 107,
+        "valor": 108,
         "inici": "2012",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Jamal Mubarak": {
         "alias": "Jamal Mubarak",
@@ -19932,11 +20096,12 @@
         "alias": "Moses Simon",
         "pais": "Nigeria",
         "confederacio": "CAF",
-        "valor": 104,
+        "valor": 105,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Martin Škrtel": {
         "alias": "Martin Škrtel",
@@ -20122,11 +20287,12 @@
         "alias": "Alex Iwobi",
         "pais": "Nigeria",
         "confederacio": "CAF",
-        "valor": 103,
+        "valor": 104,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Michael Laudrup": {
         "alias": "Michael Laudrup",

@@ -13946,6 +13946,34 @@
       },
       "ts": 1797190341.882028,
       "collage": "collages\\23f44130-4c0e-414f-8c22-7b25e6e83097.webp"
+    },
+    {
+      "id": "bda7c1f9-6414-4187-abab-88a73472f874",
+      "text": "Moisés San Nicolás surpasses Marc Vales as 4th Andorra, 163rd UEFA, 449th global player with 108 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Moisés San Nicolás",
+        "pais": "Andorra",
+        "confederacio": "UEFA",
+        "valor": 108,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Marc Vales",
+                "pais": "Andorra"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 4,
+        "rank_confederacio": 163,
+        "rank_global": 449,
+        "ambit": "compatriota"
+      },
+      "ts": 1797190384.59209,
+      "collage": "collages\\bda7c1f9-6414-4187-abab-88a73472f874.webp"
     }
   ],
   "baseline": {
@@ -18825,11 +18853,12 @@
         "alias": "Moisés San Nicolás",
         "pais": "Andorra",
         "confederacio": "UEFA",
-        "valor": 107,
+        "valor": 108,
         "inici": "2012",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-16"
+        "ultim_partit": "2026-11-16",
+        "ultim_cap": "2026-12-13"
       },
       "Kim Tae-young": {
         "alias": "Kim Tae-young",

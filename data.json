@@ -15203,6 +15203,34 @@
       },
       "ts": 1797193888.732891,
       "collage": "collages\\71d7cb10-a226-468b-8854-e4314b00ef23.webp"
+    },
+    {
+      "id": "ddf7dd82-52ab-4dbe-a652-fb6bc0f1603b",
+      "text": "Salomón Rondón (3rd Venezuela) surpasses Walter Ayoví as 31st CONMEBOL, 233rd global player with 123 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Salomón Rondón",
+        "pais": "Venezuela",
+        "confederacio": "CONMEBOL",
+        "valor": 123,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Walter Ayoví",
+                "pais": "Ecuador"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 31,
+        "rank_global": 233,
+        "ambit": "confederacio"
+      },
+      "ts": 1797194016.860638,
+      "collage": "collages\\ddf7dd82-52ab-4dbe-a652-fb6bc0f1603b.webp"
     }
   ],
   "baseline": {
@@ -17682,11 +17710,12 @@
         "alias": "Salomón Rondón",
         "pais": "Venezuela",
         "confederacio": "CONMEBOL",
-        "valor": 122,
+        "valor": 123,
         "inici": "2008",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-03-30"
+        "ultim_partit": "2026-03-30",
+        "ultim_cap": "2026-12-13"
       },
       "Kolo Touré": {
         "alias": "Kolo Touré",

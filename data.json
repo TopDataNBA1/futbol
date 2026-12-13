@@ -13918,6 +13918,34 @@
       },
       "ts": 1797117136.365541,
       "collage": "collages\\6c10bbb6-d160-4576-9bd9-9444ba7b87e9.webp"
+    },
+    {
+      "id": "23f44130-4c0e-414f-8c22-7b25e6e83097",
+      "text": "Romelu Lukaku (3rd Belgium) reaches Fabio Cannavaro as 39th UEFA, 122nd global player with 136 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Romelu Lukaku",
+        "pais": "Belgium",
+        "confederacio": "UEFA",
+        "valor": 136,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Fabio Cannavaro",
+                "pais": "Italy"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 39,
+        "rank_global": 122,
+        "ambit": "confederacio"
+      },
+      "ts": 1797190341.882028,
+      "collage": "collages\\23f44130-4c0e-414f-8c22-7b25e6e83097.webp"
     }
   ],
   "baseline": {
@@ -15236,11 +15264,12 @@
         "alias": "Romelu Lukaku",
         "pais": "Belgium",
         "confederacio": "UEFA",
-        "valor": 135,
+        "valor": 136,
         "inici": "2010",
         "final": "2026",
         "actiu": false,
-        "ultim_partit": "2026-10-05"
+        "ultim_partit": "2026-10-05",
+        "ultim_cap": "2026-12-13"
       },
       "Noel Valladares": {
         "alias": "Noel Valladares",

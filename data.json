@@ -14251,6 +14251,43 @@
       },
       "ts": 1797191064.362916,
       "collage": "collages\\342aad96-60c5-4b31-b1fb-ac14239aa430.webp"
+    },
+    {
+      "id": "ef9271db-1bc1-4e3a-9275-e968e6f139d8",
+      "text": "Ferjani Sassi surpasses Youssef Msakni and reaches Radhi Jaïdi as 1st Tunisia, 40th CAF, 512th global player with 105 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ferjani Sassi",
+        "pais": "Tunisia",
+        "confederacio": "CAF",
+        "valor": 105,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Youssef Msakni",
+                "pais": "Tunisia"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Radhi Jaïdi",
+                "pais": "Tunisia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 40,
+        "rank_global": 512,
+        "ambit": "compatriota"
+      },
+      "ts": 1797191445.056029,
+      "collage": "collages\\ef9271db-1bc1-4e3a-9275-e968e6f139d8.webp"
     }
   ],
   "baseline": {
@@ -19827,11 +19864,12 @@
         "alias": "Ferjani Sassi",
         "pais": "Tunisia",
         "confederacio": "CAF",
-        "valor": 104,
+        "valor": 105,
         "inici": "2013",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Moses Simon": {
         "alias": "Moses Simon",

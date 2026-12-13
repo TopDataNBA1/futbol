@@ -15231,6 +15231,67 @@
       },
       "ts": 1797194016.860638,
       "collage": "collages\\ddf7dd82-52ab-4dbe-a652-fb6bc0f1603b.webp"
+    },
+    {
+      "id": "6c988d6c-f3dd-4525-9e96-71eb4cd2f1ae",
+      "text": "Ryan Mendes (1st Cape Verde) surpasses Ahmed Shobair, Radhi Jaïdi, Didier Drogba, Islam Slimani, Ferjani Sassi and Moses Simon and reaches Mohamed Elneny and Achraf Hakimi as 39th CAF, 493rd global player with 106 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ryan Mendes",
+        "pais": "Cape Verde",
+        "confederacio": "CAF",
+        "valor": 106,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Ahmed Shobair",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Radhi Jaïdi",
+                "pais": "Tunisia"
+              },
+              {
+                "nom": "Didier Drogba",
+                "pais": "Ivory Coast"
+              },
+              {
+                "nom": "Islam Slimani",
+                "pais": "Algeria"
+              },
+              {
+                "nom": "Ferjani Sassi",
+                "pais": "Tunisia"
+              },
+              {
+                "nom": "Moses Simon",
+                "pais": "Nigeria"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Mohamed Elneny",
+                "pais": "Egypt"
+              },
+              {
+                "nom": "Achraf Hakimi",
+                "pais": "Morocco"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 39,
+        "rank_global": 493,
+        "ambit": "confederacio"
+      },
+      "ts": 1797194101.619796,
+      "collage": "collages\\6c988d6c-f3dd-4525-9e96-71eb4cd2f1ae.webp"
     }
   ],
   "baseline": {
@@ -20521,11 +20582,12 @@
         "alias": "Ryan Mendes",
         "pais": "Cape Verde",
         "confederacio": "CAF",
-        "valor": 105,
+        "valor": 106,
         "inici": "2010",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Ignatiy Nesterov": {
         "alias": "Ignatiy Nesterov",

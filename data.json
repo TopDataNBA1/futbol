@@ -13974,6 +13974,55 @@
       },
       "ts": 1797190384.59209,
       "collage": "collages\\bda7c1f9-6414-4187-abab-88a73472f874.webp"
+    },
+    {
+      "id": "8886d6f5-37d0-4511-9aed-352e9cdd7a2d",
+      "text": "Laurent Jans (1st Luxembourg) surpasses Márcio Vieira and Manuel Neuer and reaches Ragnar Klavan, Guram Kashia and Kevin De Bruyne as 58th UEFA, 180th global player with 129 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Laurent Jans",
+        "pais": "Luxembourg",
+        "confederacio": "UEFA",
+        "valor": 129,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Márcio Vieira",
+                "pais": "Andorra"
+              },
+              {
+                "nom": "Manuel Neuer",
+                "pais": "Germany"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Ragnar Klavan",
+                "pais": "Estonia"
+              },
+              {
+                "nom": "Guram Kashia",
+                "pais": "Georgia"
+              },
+              {
+                "nom": "Kevin De Bruyne",
+                "pais": "Belgium"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 58,
+        "rank_global": 180,
+        "ambit": "confederacio"
+      },
+      "ts": 1797190440.688589,
+      "collage": "collages\\8886d6f5-37d0-4511-9aed-352e9cdd7a2d.webp"
     }
   ],
   "baseline": {
@@ -15823,11 +15872,12 @@
         "alias": "Laurent Jans",
         "pais": "Luxembourg",
         "confederacio": "UEFA",
-        "valor": 128,
+        "valor": 129,
         "inici": "2012",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-16"
+        "ultim_partit": "2026-11-16",
+        "ultim_cap": "2026-12-13"
       },
       "Luis Marín": {
         "alias": "Luis Marín",

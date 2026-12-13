@@ -14150,6 +14150,107 @@
       },
       "ts": 1797190847.239875,
       "collage": "collages\\13c53676-defa-41d6-9fb0-2ccbd4788f73.webp"
+    },
+    {
+      "id": "18527dbf-d084-4fd1-bfad-1ff85c78cb23",
+      "text": "Keylor Navas surpasses Luis Marín as 5th Costa Rica, 29th CONCACAF, 180th global player with 129 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Keylor Navas",
+        "pais": "Costa Rica",
+        "confederacio": "CONCACAF",
+        "valor": 129,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Luis Marín",
+                "pais": "Costa Rica"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 29,
+        "rank_global": 180,
+        "ambit": "compatriota"
+      },
+      "ts": 1797191063.968294,
+      "collage": "collages\\18527dbf-d084-4fd1-bfad-1ff85c78cb23.webp"
+    },
+    {
+      "id": "c94e68e3-32c1-4ef2-b5f1-b52e9447ede7",
+      "text": "Francisco Calvo (7th Costa Rica) surpasses Cuauhtémoc Blanco and Tim Howard and reaches Odelín Molina as 39th CONCACAF, 241st global player with 122 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Francisco Calvo",
+        "pais": "Costa Rica",
+        "confederacio": "CONCACAF",
+        "valor": 122,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Cuauhtémoc Blanco",
+                "pais": "Mexico"
+              },
+              {
+                "nom": "Tim Howard",
+                "pais": "United States"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Odelín Molina",
+                "pais": "Cuba"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 7,
+        "rank_confederacio": 39,
+        "rank_global": 241,
+        "ambit": "confederacio"
+      },
+      "ts": 1797191064.181352,
+      "collage": "collages\\c94e68e3-32c1-4ef2-b5f1-b52e9447ede7.webp"
+    },
+    {
+      "id": "342aad96-60c5-4b31-b1fb-ac14239aa430",
+      "text": "Celso Borges (1st Costa Rica, 4th CONCACAF) surpasses Iván Hurtado and Alexis Sánchez as 18th global player with 169 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Celso Borges",
+        "pais": "Costa Rica",
+        "confederacio": "CONCACAF",
+        "valor": 169,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Iván Hurtado",
+                "pais": "Ecuador"
+              },
+              {
+                "nom": "Alexis Sánchez",
+                "pais": "Chile"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 4,
+        "rank_global": 18,
+        "ambit": "global"
+      },
+      "ts": 1797191064.362916,
+      "collage": "collages\\342aad96-60c5-4b31-b1fb-ac14239aa430.webp"
     }
   ],
   "baseline": {
@@ -14328,11 +14429,12 @@
         "alias": "Celso Borges",
         "pais": "Costa Rica",
         "confederacio": "CONCACAF",
-        "valor": 168,
+        "valor": 169,
         "inici": "2008",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Iván Hurtado": {
         "alias": "Iván Hurtado",
@@ -16020,11 +16122,12 @@
         "alias": "Keylor Navas",
         "pais": "Costa Rica",
         "confederacio": "CONCACAF",
-        "valor": 128,
+        "valor": 129,
         "inici": "2008",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-10-04"
+        "ultim_partit": "2026-10-04",
+        "ultim_cap": "2026-12-13"
       },
       "Manuel Neuer": {
         "alias": "Manuel Neuer",
@@ -16680,11 +16783,12 @@
         "alias": "Francisco Calvo",
         "pais": "Costa Rica",
         "confederacio": "CONCACAF",
-        "valor": 121,
+        "valor": 122,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Tim Howard": {
         "alias": "Tim Howard",

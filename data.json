@@ -14921,6 +14921,38 @@
       },
       "ts": 1797192560.121996,
       "collage": "collages\\b9b8ac0c-b029-48f0-ba63-cb99274bf09d.webp"
+    },
+    {
+      "id": "c0af8983-24eb-496f-8229-05c171b82641",
+      "text": "Sarach Yooyen reaches Dusit Chalermsan and Datsakorn Thonglao as 5th Thailand, 179th AFC, 589th global player with 102 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Sarach Yooyen",
+        "pais": "Thailand",
+        "confederacio": "AFC",
+        "valor": 102,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Dusit Chalermsan",
+                "pais": "Thailand"
+              },
+              {
+                "nom": "Datsakorn Thonglao",
+                "pais": "Thailand"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 179,
+        "rank_global": 589,
+        "ambit": "compatriota"
+      },
+      "ts": 1797192616.519397,
+      "collage": "collages\\c0af8983-24eb-496f-8229-05c171b82641.webp"
     }
   ],
   "baseline": {
@@ -21573,11 +21605,12 @@
         "alias": "Sarach Yooyen",
         "pais": "Thailand",
         "confederacio": "AFC",
-        "valor": 101,
+        "valor": 102,
         "inici": "2013",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Mohamed Aboutrika": {
         "alias": "Mohamed Aboutrika",

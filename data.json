@@ -15798,6 +15798,67 @@
       },
       "ts": 1797194751.77548,
       "collage": "collages\\c7b1cc43-8c4c-4033-afb8-a2dd749b9af7.webp"
+    },
+    {
+      "id": "42f5711a-51df-49cc-b615-438af369686d",
+      "text": "Pedro Miguel (9th Qatar) surpasses Mohammad Al-Shalhoub, Ri Myong-guk, Ahmed Ibrahim Khalaf and Ali Madan and reaches Talal Yousef, Timur Kapadze, Shinji Okazaki and Odai Al-Saify as 82nd AFC, 270th global player with 119 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Pedro Miguel",
+        "pais": "Qatar",
+        "confederacio": "AFC",
+        "valor": 119,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Mohammad Al-Shalhoub",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Ri Myong-guk",
+                "pais": "North Korea"
+              },
+              {
+                "nom": "Ahmed Ibrahim Khalaf",
+                "pais": "Iraq"
+              },
+              {
+                "nom": "Ali Madan",
+                "pais": "Bahrain"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Talal Yousef",
+                "pais": "Bahrain"
+              },
+              {
+                "nom": "Timur Kapadze",
+                "pais": "Uzbekistan"
+              },
+              {
+                "nom": "Shinji Okazaki",
+                "pais": "Japan"
+              },
+              {
+                "nom": "Odai Al-Saify",
+                "pais": "Jordan"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 9,
+        "rank_confederacio": 82,
+        "rank_global": 270,
+        "ambit": "confederacio"
+      },
+      "ts": 1797194779.45228,
+      "collage": "collages\\42f5711a-51df-49cc-b615-438af369686d.webp"
     }
   ],
   "baseline": {
@@ -18698,11 +18759,12 @@
         "alias": "Pedro Miguel",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 118,
+        "valor": 119,
         "inici": "2016",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-10-03"
+        "ultim_partit": "2026-10-03",
+        "ultim_cap": "2026-12-13"
       },
       "Karel Poborský": {
         "alias": "Karel Poborský",

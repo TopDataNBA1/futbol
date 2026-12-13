@@ -14953,6 +14953,70 @@
       },
       "ts": 1797192616.519397,
       "collage": "collages\\c0af8983-24eb-496f-8229-05c171b82641.webp"
+    },
+    {
+      "id": "187dc394-e8b3-4109-a7a4-ca102f767752",
+      "text": "Hariss Harun (1st Singapore) reaches Adnan Al-Talyani, Salman Isa and Mohamed Husain as 10th AFC, 28th global player with 161 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Hariss Harun",
+        "pais": "Singapore",
+        "confederacio": "AFC",
+        "valor": 161,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Adnan Al-Talyani",
+                "pais": "United Arab Emirates"
+              },
+              {
+                "nom": "Salman Isa",
+                "pais": "Bahrain"
+              },
+              {
+                "nom": "Mohamed Husain",
+                "pais": "Bahrain"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 10,
+        "rank_global": 28,
+        "ambit": "confederacio"
+      },
+      "ts": 1797192717.112809,
+      "collage": "collages\\187dc394-e8b3-4109-a7a4-ca102f767752.webp"
+    },
+    {
+      "id": "aa509176-11d2-4185-9445-4108a4fdbe14",
+      "text": "Safuwan Baharudin surpasses Khairul Amri as 5th Singapore, 39th AFC, 110th global player with 137 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Safuwan Baharudin",
+        "pais": "Singapore",
+        "confederacio": "AFC",
+        "valor": 137,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Khairul Amri",
+                "pais": "Singapore"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 5,
+        "rank_confederacio": 39,
+        "rank_global": 110,
+        "ambit": "compatriota"
+      },
+      "ts": 1797192717.27292,
+      "collage": "collages\\aa509176-11d2-4185-9445-4108a4fdbe14.webp"
     }
   ],
   "baseline": {
@@ -15292,11 +15356,12 @@
         "alias": "Hariss Harun",
         "pais": "Singapore",
         "confederacio": "AFC",
-        "valor": 160,
+        "valor": 161,
         "inici": "2007",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Essam El-Hadary": {
         "alias": "Essam El-Hadary",
@@ -16193,11 +16258,12 @@
         "alias": "Safuwan Baharudin",
         "pais": "Singapore",
         "confederacio": "AFC",
-        "valor": 136,
+        "valor": 137,
         "inici": "2010",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Karim Boudiaf": {
         "alias": "Karim Boudiaf",

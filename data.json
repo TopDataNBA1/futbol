@@ -14113,6 +14113,43 @@
       },
       "ts": 1797190668.865706,
       "collage": "collages\\982d1660-830a-4c80-ae71-838dc9ec9d42.webp"
+    },
+    {
+      "id": "13c53676-defa-41d6-9fb0-2ccbd4788f73",
+      "text": "Michael Amir Murillo surpasses Fidel Escobar and reaches Felipe Baloy as 12th Panama, 73rd CONCACAF, 563rd global player with 103 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Michael Amir Murillo",
+        "pais": "Panama",
+        "confederacio": "CONCACAF",
+        "valor": 103,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Fidel Escobar",
+                "pais": "Panama"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Felipe Baloy",
+                "pais": "Panama"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 12,
+        "rank_confederacio": 73,
+        "rank_global": 563,
+        "ambit": "compatriota"
+      },
+      "ts": 1797190847.239875,
+      "collage": "collages\\13c53676-defa-41d6-9fb0-2ccbd4788f73.webp"
     }
   ],
   "baseline": {
@@ -20216,11 +20253,12 @@
         "alias": "Michael Amir Murillo",
         "pais": "Panama",
         "confederacio": "CONCACAF",
-        "valor": 102,
+        "valor": 103,
         "inici": "2016",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-15"
+        "ultim_partit": "2026-11-15",
+        "ultim_cap": "2026-12-13"
       },
       "Mario Mutsch": {
         "alias": "Mario Mutsch",

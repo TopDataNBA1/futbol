@@ -14730,6 +14730,71 @@
       },
       "ts": 1797191798.276764,
       "collage": "collages\\35a13240-897d-4e43-ae64-b971748622a2.webp"
+    },
+    {
+      "id": "bd30198d-048a-40f2-90d4-1bbe7fb515e9",
+      "text": "Aïssa Mandi (1st Algeria) surpasses Didier Zokora and reaches Domingues as 11th CAF, 224th global player with 124 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Aïssa Mandi",
+        "pais": "Algeria",
+        "confederacio": "CAF",
+        "valor": 124,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Didier Zokora",
+                "pais": "Ivory Coast"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Domingues",
+                "pais": "Mozambique"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 11,
+        "rank_global": 224,
+        "ambit": "confederacio"
+      },
+      "ts": 1797191825.117342,
+      "collage": "collages\\bd30198d-048a-40f2-90d4-1bbe7fb515e9.webp"
+    },
+    {
+      "id": "403baa5a-e2e4-4b0a-912b-af3297edfc44",
+      "text": "Riyad Mahrez (2nd Algeria) surpasses André Ayew as 17th CAF, 249th global player with 121 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Riyad Mahrez",
+        "pais": "Algeria",
+        "confederacio": "CAF",
+        "valor": 121,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "André Ayew",
+                "pais": "Ghana"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 17,
+        "rank_global": 249,
+        "ambit": "confederacio"
+      },
+      "ts": 1797191825.293286,
+      "collage": "collages\\403baa5a-e2e4-4b0a-912b-af3297edfc44.webp"
     }
   ],
   "baseline": {
@@ -17115,11 +17180,12 @@
         "alias": "Aïssa Mandi",
         "pais": "Algeria",
         "confederacio": "CAF",
-        "valor": 123,
+        "valor": 124,
         "inici": "2014",
         "final": "2026",
         "actiu": false,
-        "ultim_partit": "2026-07-02"
+        "ultim_partit": "2026-07-02",
+        "ultim_cap": "2026-12-13"
       },
       "Blas Pérez": {
         "alias": "Blas Pérez",
@@ -17346,11 +17412,12 @@
         "alias": "Riyad Mahrez",
         "pais": "Algeria",
         "confederacio": "CAF",
-        "valor": 120,
+        "valor": 121,
         "inici": "2014",
         "final": "2026",
         "actiu": false,
-        "ultim_partit": "2026-07-02"
+        "ultim_partit": "2026-07-02",
+        "ultim_cap": "2026-12-13"
       },
       "Mart Poom": {
         "alias": "Mart Poom",

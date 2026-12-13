@@ -14023,6 +14023,96 @@
       },
       "ts": 1797190440.688589,
       "collage": "collages\\8886d6f5-37d0-4511-9aed-352e9cdd7a2d.webp"
+    },
+    {
+      "id": "4526645e-af58-44b9-9e7f-60f09467dd3a",
+      "text": "Josué Quijano (1st Nicaragua) surpasses Angus Eve and reaches Jozy Altidore as 46th CONCACAF, 319th global player with 115 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Josué Quijano",
+        "pais": "Nicaragua",
+        "confederacio": "CONCACAF",
+        "valor": 115,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Angus Eve",
+                "pais": "Trinidad and Tobago"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Jozy Altidore",
+                "pais": "United States"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 46,
+        "rank_global": 319,
+        "ambit": "confederacio"
+      },
+      "ts": 1797190668.667843,
+      "collage": "collages\\4526645e-af58-44b9-9e7f-60f09467dd3a.webp"
+    },
+    {
+      "id": "982d1660-830a-4c80-ae71-838dc9ec9d42",
+      "text": "Juan Barrera (2nd Nicaragua) surpasses Giovani dos Santos and reaches Stern John, Ricardo Gardner, Francisco Rodríguez, Luis Tejada and Yoel Bárcenas as 60th CONCACAF, 449th global player with 108 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Juan Barrera",
+        "pais": "Nicaragua",
+        "confederacio": "CONCACAF",
+        "valor": 108,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Giovani dos Santos",
+                "pais": "Mexico"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Stern John",
+                "pais": "Trinidad and Tobago"
+              },
+              {
+                "nom": "Ricardo Gardner",
+                "pais": "Jamaica"
+              },
+              {
+                "nom": "Francisco Rodríguez",
+                "pais": "Mexico"
+              },
+              {
+                "nom": "Luis Tejada",
+                "pais": "Panama"
+              },
+              {
+                "nom": "Yoel Bárcenas",
+                "pais": "Panama"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 60,
+        "rank_global": 449,
+        "ambit": "confederacio"
+      },
+      "ts": 1797190668.865706,
+      "collage": "collages\\982d1660-830a-4c80-ae71-838dc9ec9d42.webp"
     }
   ],
   "baseline": {
@@ -17503,11 +17593,12 @@
         "alias": "Josué Quijano",
         "pais": "Nicaragua",
         "confederacio": "CONCACAF",
-        "valor": 114,
+        "valor": 115,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Ali Rehema": {
         "alias": "Ali Rehema",
@@ -18763,11 +18854,12 @@
         "alias": "Juan Barrera",
         "pais": "Nicaragua",
         "confederacio": "CONCACAF",
-        "valor": 107,
+        "valor": 108,
         "inici": "2009",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Ashley Cole": {
         "alias": "Ashley Cole",

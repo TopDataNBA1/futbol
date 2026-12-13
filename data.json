@@ -15377,6 +15377,294 @@
       },
       "ts": 1797194417.691454,
       "collage": "collages\\51931c7b-b316-436d-884b-08f174faabc4.webp"
+    },
+    {
+      "id": "4cced4be-b85e-49fd-8f9b-e25f667a29ab",
+      "text": "Tarek Salman surpasses Mubarak Mustafa as 12th Qatar, 149th AFC, 473rd global player with 107 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Tarek Salman",
+        "pais": "Qatar",
+        "confederacio": "AFC",
+        "valor": 107,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Mubarak Mustafa",
+                "pais": "Qatar"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 12,
+        "rank_confederacio": 149,
+        "rank_global": 473,
+        "ambit": "compatriota"
+      },
+      "ts": 1797194588.012039,
+      "collage": "collages\\4cced4be-b85e-49fd-8f9b-e25f667a29ab.webp"
+    },
+    {
+      "id": "163fd8ea-0b0d-412c-b438-a3c4dcf5c3c8",
+      "text": "Karim Boudiaf surpasses Abdulaziz Hatem and Abdelkarim Hassan and reaches Boualem Khoukhi as 3rd Qatar, 39th AFC, 110th global player with 137 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Karim Boudiaf",
+        "pais": "Qatar",
+        "confederacio": "AFC",
+        "valor": 137,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Abdulaziz Hatem",
+                "pais": "Qatar"
+              },
+              {
+                "nom": "Abdelkarim Hassan",
+                "pais": "Qatar"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Boualem Khoukhi",
+                "pais": "Qatar"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 39,
+        "rank_global": 110,
+        "ambit": "compatriota"
+      },
+      "ts": 1797194588.20955,
+      "collage": "collages\\163fd8ea-0b0d-412c-b438-a3c4dcf5c3c8.webp"
+    },
+    {
+      "id": "19064f76-3522-4970-8655-dd683d6a79c6",
+      "text": "Akram Afif (2nd Qatar) surpasses Baihakki Khaizan and Baha' Abdel-Rahman and reaches Shahril Ishak as 27th AFC, 73rd global player with 145 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Akram Afif",
+        "pais": "Qatar",
+        "confederacio": "AFC",
+        "valor": 145,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Baihakki Khaizan",
+                "pais": "Singapore"
+              },
+              {
+                "nom": "Baha' Abdel-Rahman",
+                "pais": "Jordan"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Shahril Ishak",
+                "pais": "Singapore"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 27,
+        "rank_global": 73,
+        "ambit": "confederacio"
+      },
+      "ts": 1797194588.38324,
+      "collage": "collages\\19064f76-3522-4970-8655-dd683d6a79c6.webp"
+    },
+    {
+      "id": "03ccc217-4bca-45f5-aef4-fe00a394b261",
+      "text": "Son Heung-min (1st South Korea) reaches Sami Al-Jaber as 15th AFC, 40th global player with 156 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Son Heung-min",
+        "pais": "South Korea",
+        "confederacio": "AFC",
+        "valor": 156,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Sami Al-Jaber",
+                "pais": "Saudi Arabia"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 1,
+        "rank_confederacio": 15,
+        "rank_global": 40,
+        "ambit": "confederacio"
+      },
+      "ts": 1797194588.583372,
+      "collage": "collages\\03ccc217-4bca-45f5-aef4-fe00a394b261.webp"
+    },
+    {
+      "id": "2c32611f-7136-4033-a1f6-3f83a592586a",
+      "text": "Abdulaziz Hatem surpasses Abdelkarim Hassan and reaches Boualem Khoukhi and Karim Boudiaf as 3rd Qatar, 39th AFC, 110th global player with 137 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Abdulaziz Hatem",
+        "pais": "Qatar",
+        "confederacio": "AFC",
+        "valor": 137,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Abdelkarim Hassan",
+                "pais": "Qatar"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Boualem Khoukhi",
+                "pais": "Qatar"
+              },
+              {
+                "nom": "Karim Boudiaf",
+                "pais": "Qatar"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 39,
+        "rank_global": 110,
+        "ambit": "compatriota"
+      },
+      "ts": 1797194588.952737,
+      "collage": "collages\\2c32611f-7136-4033-a1f6-3f83a592586a.webp"
+    },
+    {
+      "id": "182e250f-048c-4d05-87fe-09fbf240a082",
+      "text": "Boualem Khoukhi surpasses Abdulaziz Hatem and Karim Boudiaf as 3rd Qatar, 36th AFC, 104th global player with 138 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Boualem Khoukhi",
+        "pais": "Qatar",
+        "confederacio": "AFC",
+        "valor": 138,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Abdulaziz Hatem",
+                "pais": "Qatar"
+              },
+              {
+                "nom": "Karim Boudiaf",
+                "pais": "Qatar"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 3,
+        "rank_confederacio": 36,
+        "rank_global": 104,
+        "ambit": "compatriota"
+      },
+      "ts": 1797194589.135203,
+      "collage": "collages\\182e250f-048c-4d05-87fe-09fbf240a082.webp"
+    },
+    {
+      "id": "ea192213-ff60-461a-97f8-0dd37288c8bd",
+      "text": "Almoez Ali (7th Qatar) surpasses Hassan Mudhafar, Bashar Abdullah, Taisir Al-Jassim and Waleed Al-Hayam as 48th AFC, 131st global player with 135 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Almoez Ali",
+        "pais": "Qatar",
+        "confederacio": "AFC",
+        "valor": 135,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Hassan Mudhafar",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Bashar Abdullah",
+                "pais": "Kuwait"
+              },
+              {
+                "nom": "Taisir Al-Jassim",
+                "pais": "Saudi Arabia"
+              },
+              {
+                "nom": "Waleed Al-Hayam",
+                "pais": "Bahrain"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 7,
+        "rank_confederacio": 48,
+        "rank_global": 131,
+        "ambit": "confederacio"
+      },
+      "ts": 1797194589.314425,
+      "collage": "collages\\ea192213-ff60-461a-97f8-0dd37288c8bd.webp"
+    },
+    {
+      "id": "a5d9ac9f-59f5-484a-a354-4813ceb15c46",
+      "text": "Lee Jae-sung surpasses Ki Sung-yueng and reaches Kim Young-gwon as 8th South Korea, 116th AFC, 354th global player with 113 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Lee Jae-sung",
+        "pais": "South Korea",
+        "confederacio": "AFC",
+        "valor": 113,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Ki Sung-yueng",
+                "pais": "South Korea"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Kim Young-gwon",
+                "pais": "South Korea"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 8,
+        "rank_confederacio": 116,
+        "rank_global": 354,
+        "ambit": "compatriota"
+      },
+      "ts": 1797194589.498999,
+      "collage": "collages\\a5d9ac9f-59f5-484a-a354-4813ceb15c46.webp"
     }
   ],
   "baseline": {
@@ -15797,11 +16085,12 @@
         "alias": "Son Heung-min",
         "pais": "South Korea",
         "confederacio": "AFC",
-        "valor": 155,
+        "valor": 156,
         "inici": "2010",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Guillermo Ochoa": {
         "alias": "Guillermo Ochoa",
@@ -16157,11 +16446,12 @@
         "alias": "Akram Afif",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 144,
+        "valor": 145,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Mauricio Isla": {
         "alias": "Mauricio Isla",
@@ -16528,11 +16818,12 @@
         "alias": "Boualem Khoukhi",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 137,
+        "valor": 138,
         "inici": "2013",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Miroslav Klose": {
         "alias": "Miroslav Klose",
@@ -16629,11 +16920,12 @@
         "alias": "Karim Boudiaf",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 136,
+        "valor": 137,
         "inici": "2013",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Fabio Cannavaro": {
         "alias": "Fabio Cannavaro",
@@ -16669,11 +16961,12 @@
         "alias": "Abdulaziz Hatem",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 136,
+        "valor": 137,
         "inici": "2009",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Ismail Matar": {
         "alias": "Ismail Matar",
@@ -16761,11 +17054,12 @@
         "alias": "Almoez Ali",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 134,
+        "valor": 135,
         "inici": "2013",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Taisir Al-Jassim": {
         "alias": "Taisir Al-Jassim",
@@ -19192,11 +19486,12 @@
         "alias": "Lee Jae-sung",
         "pais": "South Korea",
         "confederacio": "AFC",
-        "valor": 112,
+        "valor": 113,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Franck Kessié": {
         "alias": "Franck Kessié",
@@ -20468,11 +20763,12 @@
         "alias": "Tarek Salman",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 106,
+        "valor": 107,
         "inici": "2017",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17"
+        "ultim_partit": "2026-11-17",
+        "ultim_cap": "2026-12-13"
       },
       "Diego Simeone": {
         "alias": "Diego Simeone",

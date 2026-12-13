@@ -15292,6 +15292,34 @@
       },
       "ts": 1797194101.619796,
       "collage": "collages\\6c988d6c-f3dd-4525-9e96-71eb4cd2f1ae.webp"
+    },
+    {
+      "id": "c5549208-81bd-49e4-8932-6a2418ac2337",
+      "text": "Yousef Nasser reaches Waleed Ali as 2nd Kuwait, 41st AFC, 122nd global player with 136 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Yousef Nasser",
+        "pais": "Kuwait",
+        "confederacio": "AFC",
+        "valor": 136,
+        "accions": [
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Waleed Ali",
+                "pais": "Kuwait"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 41,
+        "rank_global": 122,
+        "ambit": "compatriota"
+      },
+      "ts": 1797194287.418119,
+      "collage": "collages\\c5549208-81bd-49e4-8932-6a2418ac2337.webp"
     }
   ],
   "baseline": {
@@ -16635,11 +16663,12 @@
         "alias": "Yousef Nasser",
         "pais": "Kuwait",
         "confederacio": "AFC",
-        "valor": 135,
+        "valor": 136,
         "inici": "2009",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-09-29"
+        "ultim_partit": "2026-09-29",
+        "ultim_cap": "2026-12-13"
       },
       "Bashar Abdullah": {
         "alias": "Bashar Abdullah",

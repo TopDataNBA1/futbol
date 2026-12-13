@@ -14832,6 +14832,95 @@
       },
       "ts": 1797191913.289246,
       "collage": "collages\\27a115ff-d999-4d45-8d19-56346a44ec24.webp"
+    },
+    {
+      "id": "b9b8ac0c-b029-48f0-ba63-cb99274bf09d",
+      "text": "Ali Ashfaq (2nd Maldives) surpasses Park Sung-hwa, Mahboub Juma'a, Mohammed Rabia, Andranik Teymourian, Alireza Jahanbakhsh and Sarach Yooyen and reaches Cho Young-jeung, Dusit Chalermsan, Mohamed Omar, Park Ji-sung, Ismail Al-Ajmi, Fahad Awadh, Datsakorn Thonglao, Abdulwahab Al-Safi and Aymen Hussein as 179th AFC, 589th global player with 102 international caps.",
+      "dades": {
+        "categoria": "Partits",
+        "jugador": "Ali Ashfaq",
+        "pais": "Maldives",
+        "confederacio": "AFC",
+        "valor": 102,
+        "accions": [
+          {
+            "verb": "surpasses",
+            "jugadors": [
+              {
+                "nom": "Park Sung-hwa",
+                "pais": "South Korea"
+              },
+              {
+                "nom": "Mahboub Juma'a",
+                "pais": "Kuwait"
+              },
+              {
+                "nom": "Mohammed Rabia",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Andranik Teymourian",
+                "pais": "Iran"
+              },
+              {
+                "nom": "Alireza Jahanbakhsh",
+                "pais": "Iran"
+              },
+              {
+                "nom": "Sarach Yooyen",
+                "pais": "Thailand"
+              }
+            ]
+          },
+          {
+            "verb": "reaches",
+            "jugadors": [
+              {
+                "nom": "Cho Young-jeung",
+                "pais": "South Korea"
+              },
+              {
+                "nom": "Dusit Chalermsan",
+                "pais": "Thailand"
+              },
+              {
+                "nom": "Mohamed Omar",
+                "pais": "United Arab Emirates"
+              },
+              {
+                "nom": "Park Ji-sung",
+                "pais": "South Korea"
+              },
+              {
+                "nom": "Ismail Al-Ajmi",
+                "pais": "Oman"
+              },
+              {
+                "nom": "Fahad Awadh",
+                "pais": "Kuwait"
+              },
+              {
+                "nom": "Datsakorn Thonglao",
+                "pais": "Thailand"
+              },
+              {
+                "nom": "Abdulwahab Al-Safi",
+                "pais": "Bahrain"
+              },
+              {
+                "nom": "Aymen Hussein",
+                "pais": "Iraq"
+              }
+            ]
+          }
+        ],
+        "rank_nacional": 2,
+        "rank_confederacio": 179,
+        "rank_global": 589,
+        "ambit": "confederacio"
+      },
+      "ts": 1797192560.121996,
+      "collage": "collages\\b9b8ac0c-b029-48f0-ba63-cb99274bf09d.webp"
     }
   ],
   "baseline": {
@@ -21133,11 +21222,12 @@
         "alias": "Ali Ashfaq",
         "pais": "Maldives",
         "confederacio": "AFC",
-        "valor": 101,
+        "valor": 102,
         "inici": "2003",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-06-04"
+        "ultim_partit": "2026-06-04",
+        "ultim_cap": "2026-12-13"
       },
       "Emre Belözoğlu": {
         "alias": "Emre Belözoğlu",

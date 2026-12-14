@@ -13918,1947 +13918,6 @@
       },
       "ts": 1797117136.365541,
       "collage": "collages\\6c10bbb6-d160-4576-9bd9-9444ba7b87e9.webp"
-    },
-    {
-      "id": "23f44130-4c0e-414f-8c22-7b25e6e83097",
-      "text": "Romelu Lukaku (3rd Belgium) reaches Fabio Cannavaro as 39th UEFA, 122nd global player with 136 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Romelu Lukaku",
-        "pais": "Belgium",
-        "confederacio": "UEFA",
-        "valor": 136,
-        "accions": [
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Fabio Cannavaro",
-                "pais": "Italy"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 3,
-        "rank_confederacio": 39,
-        "rank_global": 122,
-        "ambit": "confederacio"
-      },
-      "ts": 1797190341.882028,
-      "collage": "collages\\23f44130-4c0e-414f-8c22-7b25e6e83097.webp"
-    },
-    {
-      "id": "bda7c1f9-6414-4187-abab-88a73472f874",
-      "text": "Moisés San Nicolás surpasses Marc Vales as 4th Andorra, 163rd UEFA, 449th global player with 108 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Moisés San Nicolás",
-        "pais": "Andorra",
-        "confederacio": "UEFA",
-        "valor": 108,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Marc Vales",
-                "pais": "Andorra"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 4,
-        "rank_confederacio": 163,
-        "rank_global": 449,
-        "ambit": "compatriota"
-      },
-      "ts": 1797190384.59209,
-      "collage": "collages\\bda7c1f9-6414-4187-abab-88a73472f874.webp"
-    },
-    {
-      "id": "8886d6f5-37d0-4511-9aed-352e9cdd7a2d",
-      "text": "Laurent Jans (1st Luxembourg) surpasses Márcio Vieira and Manuel Neuer and reaches Ragnar Klavan, Guram Kashia and Kevin De Bruyne as 58th UEFA, 180th global player with 129 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Laurent Jans",
-        "pais": "Luxembourg",
-        "confederacio": "UEFA",
-        "valor": 129,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Márcio Vieira",
-                "pais": "Andorra"
-              },
-              {
-                "nom": "Manuel Neuer",
-                "pais": "Germany"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Ragnar Klavan",
-                "pais": "Estonia"
-              },
-              {
-                "nom": "Guram Kashia",
-                "pais": "Georgia"
-              },
-              {
-                "nom": "Kevin De Bruyne",
-                "pais": "Belgium"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 58,
-        "rank_global": 180,
-        "ambit": "confederacio"
-      },
-      "ts": 1797190440.688589,
-      "collage": "collages\\8886d6f5-37d0-4511-9aed-352e9cdd7a2d.webp"
-    },
-    {
-      "id": "4526645e-af58-44b9-9e7f-60f09467dd3a",
-      "text": "Josué Quijano (1st Nicaragua) surpasses Angus Eve and reaches Jozy Altidore as 46th CONCACAF, 319th global player with 115 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Josué Quijano",
-        "pais": "Nicaragua",
-        "confederacio": "CONCACAF",
-        "valor": 115,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Angus Eve",
-                "pais": "Trinidad and Tobago"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Jozy Altidore",
-                "pais": "United States"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 46,
-        "rank_global": 319,
-        "ambit": "confederacio"
-      },
-      "ts": 1797190668.667843,
-      "collage": "collages\\4526645e-af58-44b9-9e7f-60f09467dd3a.webp"
-    },
-    {
-      "id": "982d1660-830a-4c80-ae71-838dc9ec9d42",
-      "text": "Juan Barrera (2nd Nicaragua) surpasses Giovani dos Santos and reaches Stern John, Ricardo Gardner, Francisco Rodríguez, Luis Tejada and Yoel Bárcenas as 60th CONCACAF, 449th global player with 108 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Juan Barrera",
-        "pais": "Nicaragua",
-        "confederacio": "CONCACAF",
-        "valor": 108,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Giovani dos Santos",
-                "pais": "Mexico"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Stern John",
-                "pais": "Trinidad and Tobago"
-              },
-              {
-                "nom": "Ricardo Gardner",
-                "pais": "Jamaica"
-              },
-              {
-                "nom": "Francisco Rodríguez",
-                "pais": "Mexico"
-              },
-              {
-                "nom": "Luis Tejada",
-                "pais": "Panama"
-              },
-              {
-                "nom": "Yoel Bárcenas",
-                "pais": "Panama"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 2,
-        "rank_confederacio": 60,
-        "rank_global": 449,
-        "ambit": "confederacio"
-      },
-      "ts": 1797190668.865706,
-      "collage": "collages\\982d1660-830a-4c80-ae71-838dc9ec9d42.webp"
-    },
-    {
-      "id": "13c53676-defa-41d6-9fb0-2ccbd4788f73",
-      "text": "Michael Amir Murillo surpasses Fidel Escobar and reaches Felipe Baloy as 12th Panama, 73rd CONCACAF, 563rd global player with 103 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Michael Amir Murillo",
-        "pais": "Panama",
-        "confederacio": "CONCACAF",
-        "valor": 103,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Fidel Escobar",
-                "pais": "Panama"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Felipe Baloy",
-                "pais": "Panama"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 12,
-        "rank_confederacio": 73,
-        "rank_global": 563,
-        "ambit": "compatriota"
-      },
-      "ts": 1797190847.239875,
-      "collage": "collages\\13c53676-defa-41d6-9fb0-2ccbd4788f73.webp"
-    },
-    {
-      "id": "18527dbf-d084-4fd1-bfad-1ff85c78cb23",
-      "text": "Keylor Navas surpasses Luis Marín as 5th Costa Rica, 29th CONCACAF, 180th global player with 129 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Keylor Navas",
-        "pais": "Costa Rica",
-        "confederacio": "CONCACAF",
-        "valor": 129,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Luis Marín",
-                "pais": "Costa Rica"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 5,
-        "rank_confederacio": 29,
-        "rank_global": 180,
-        "ambit": "compatriota"
-      },
-      "ts": 1797191063.968294,
-      "collage": "collages\\18527dbf-d084-4fd1-bfad-1ff85c78cb23.webp"
-    },
-    {
-      "id": "c94e68e3-32c1-4ef2-b5f1-b52e9447ede7",
-      "text": "Francisco Calvo (7th Costa Rica) surpasses Cuauhtémoc Blanco and Tim Howard and reaches Odelín Molina as 39th CONCACAF, 241st global player with 122 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Francisco Calvo",
-        "pais": "Costa Rica",
-        "confederacio": "CONCACAF",
-        "valor": 122,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Cuauhtémoc Blanco",
-                "pais": "Mexico"
-              },
-              {
-                "nom": "Tim Howard",
-                "pais": "United States"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Odelín Molina",
-                "pais": "Cuba"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 7,
-        "rank_confederacio": 39,
-        "rank_global": 241,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191064.181352,
-      "collage": "collages\\c94e68e3-32c1-4ef2-b5f1-b52e9447ede7.webp"
-    },
-    {
-      "id": "342aad96-60c5-4b31-b1fb-ac14239aa430",
-      "text": "Celso Borges (1st Costa Rica, 4th CONCACAF) surpasses Iván Hurtado and Alexis Sánchez as 18th global player with 169 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Celso Borges",
-        "pais": "Costa Rica",
-        "confederacio": "CONCACAF",
-        "valor": 169,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Iván Hurtado",
-                "pais": "Ecuador"
-              },
-              {
-                "nom": "Alexis Sánchez",
-                "pais": "Chile"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 4,
-        "rank_global": 18,
-        "ambit": "global"
-      },
-      "ts": 1797191064.362916,
-      "collage": "collages\\342aad96-60c5-4b31-b1fb-ac14239aa430.webp"
-    },
-    {
-      "id": "ef9271db-1bc1-4e3a-9275-e968e6f139d8",
-      "text": "Ferjani Sassi surpasses Youssef Msakni and reaches Radhi Jaïdi as 1st Tunisia, 40th CAF, 512th global player with 105 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Ferjani Sassi",
-        "pais": "Tunisia",
-        "confederacio": "CAF",
-        "valor": 105,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Youssef Msakni",
-                "pais": "Tunisia"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Radhi Jaïdi",
-                "pais": "Tunisia"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 40,
-        "rank_global": 512,
-        "ambit": "compatriota"
-      },
-      "ts": 1797191445.056029,
-      "collage": "collages\\ef9271db-1bc1-4e3a-9275-e968e6f139d8.webp"
-    },
-    {
-      "id": "0640c958-dd52-4720-a526-761dfd0b7eb6",
-      "text": "Mohamed Salah (6th Egypt) surpasses Domingues as 11th CAF, 215th global player with 125 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Mohamed Salah",
-        "pais": "Egypt",
-        "confederacio": "CAF",
-        "valor": 125,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Domingues",
-                "pais": "Mozambique"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 6,
-        "rank_confederacio": 11,
-        "rank_global": 215,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191545.162519,
-      "collage": "collages\\0640c958-dd52-4720-a526-761dfd0b7eb6.webp"
-    },
-    {
-      "id": "44ca7591-00f5-48b9-877f-5caf76b7d874",
-      "text": "Trézéguet surpasses Hosny Abd Rabo as 14th Egypt, 51st CAF, 563rd global player with 103 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Trézéguet",
-        "pais": "Egypt",
-        "confederacio": "CAF",
-        "valor": 103,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Hosny Abd Rabo",
-                "pais": "Egypt"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 14,
-        "rank_confederacio": 51,
-        "rank_global": 563,
-        "ambit": "compatriota"
-      },
-      "ts": 1797191545.380546,
-      "collage": "collages\\44ca7591-00f5-48b9-877f-5caf76b7d874.webp"
-    },
-    {
-      "id": "9d4fe118-208a-43e6-8804-51a44ea0aef5",
-      "text": "Moses Simon (2nd Nigeria) surpasses Nader El-Sayed, Erasto Nyoni and Youssef Msakni and reaches Ahmed Shobair, Radhi Jaïdi, Didier Drogba, Islam Slimani, Ryan Mendes, Ferjani Sassi and Achraf Hakimi as 40th CAF, 512th global player with 105 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Moses Simon",
-        "pais": "Nigeria",
-        "confederacio": "CAF",
-        "valor": 105,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Nader El-Sayed",
-                "pais": "Egypt"
-              },
-              {
-                "nom": "Erasto Nyoni",
-                "pais": "Tanzania"
-              },
-              {
-                "nom": "Youssef Msakni",
-                "pais": "Tunisia"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Ahmed Shobair",
-                "pais": "Egypt"
-              },
-              {
-                "nom": "Radhi Jaïdi",
-                "pais": "Tunisia"
-              },
-              {
-                "nom": "Didier Drogba",
-                "pais": "Ivory Coast"
-              },
-              {
-                "nom": "Islam Slimani",
-                "pais": "Algeria"
-              },
-              {
-                "nom": "Ryan Mendes",
-                "pais": "Cape Verde"
-              },
-              {
-                "nom": "Ferjani Sassi",
-                "pais": "Tunisia"
-              },
-              {
-                "nom": "Achraf Hakimi",
-                "pais": "Morocco"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 2,
-        "rank_confederacio": 40,
-        "rank_global": 512,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191590.164708,
-      "collage": "collages\\9d4fe118-208a-43e6-8804-51a44ea0aef5.webp"
-    },
-    {
-      "id": "befbd2c0-b3c3-4ca2-a244-e874a869aa5d",
-      "text": "Simon Msuva (1st Tanzania) surpasses Aaron Mokoena and Haruna Niyonzima and reaches Joseph Musonda and Kalidou Koulibaly as 34th CAF, 449th global player with 108 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Simon Msuva",
-        "pais": "Tanzania",
-        "confederacio": "CAF",
-        "valor": 108,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Aaron Mokoena",
-                "pais": "South Africa"
-              },
-              {
-                "nom": "Haruna Niyonzima",
-                "pais": "Rwanda"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Joseph Musonda",
-                "pais": "Zambia"
-              },
-              {
-                "nom": "Kalidou Koulibaly",
-                "pais": "Senegal"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 34,
-        "rank_global": 449,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191590.531665,
-      "collage": "collages\\befbd2c0-b3c3-4ca2-a244-e874a869aa5d.webp"
-    },
-    {
-      "id": "048b9380-fa79-490e-999e-993905db345b",
-      "text": "Alex Iwobi (2nd Nigeria) surpasses Elijah Tana and Trézéguet and reaches Nader El-Sayed, Erasto Nyoni and Youssef Msakni as 46th CAF, 540th global player with 104 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Alex Iwobi",
-        "pais": "Nigeria",
-        "confederacio": "CAF",
-        "valor": 104,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Elijah Tana",
-                "pais": "Zambia"
-              },
-              {
-                "nom": "Trézéguet",
-                "pais": "Egypt"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Nader El-Sayed",
-                "pais": "Egypt"
-              },
-              {
-                "nom": "Erasto Nyoni",
-                "pais": "Tanzania"
-              },
-              {
-                "nom": "Youssef Msakni",
-                "pais": "Tunisia"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 2,
-        "rank_confederacio": 46,
-        "rank_global": 540,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191590.711373,
-      "collage": "collages\\048b9380-fa79-490e-999e-993905db345b.webp"
-    },
-    {
-      "id": "663b42b8-3bba-4451-8925-08d75c6b1b24",
-      "text": "Idrissa Gueye (1st Senegal, 4th CAF) surpasses Thomas Ravelli, Sergio Busquets, Luis Suárez and Tomás Rincón and reaches Anatoliy Tymoshchuk, Baihakki Khaizan, Baha' Abdel-Rahman, Mauricio Isla and Akram Afif as 77th global player with 144 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Idrissa Gueye",
-        "pais": "Senegal",
-        "confederacio": "CAF",
-        "valor": 144,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Thomas Ravelli",
-                "pais": "Sweden"
-              },
-              {
-                "nom": "Sergio Busquets",
-                "pais": "Spain"
-              },
-              {
-                "nom": "Luis Suárez",
-                "pais": "Uruguay"
-              },
-              {
-                "nom": "Tomás Rincón",
-                "pais": "Venezuela"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Anatoliy Tymoshchuk",
-                "pais": "Ukraine"
-              },
-              {
-                "nom": "Baihakki Khaizan",
-                "pais": "Singapore"
-              },
-              {
-                "nom": "Baha' Abdel-Rahman",
-                "pais": "Jordan"
-              },
-              {
-                "nom": "Mauricio Isla",
-                "pais": "Chile"
-              },
-              {
-                "nom": "Akram Afif",
-                "pais": "Qatar"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 4,
-        "rank_global": 77,
-        "ambit": "global"
-      },
-      "ts": 1797191709.206414,
-      "collage": "collages\\663b42b8-3bba-4451-8925-08d75c6b1b24.webp"
-    },
-    {
-      "id": "a57802aa-1ef0-4418-bdf5-f230ed55c2bf",
-      "text": "Sadio Mané (2nd Senegal) reaches Ahmed Fathy as 6th CAF, 131st global player with 135 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Sadio Mané",
-        "pais": "Senegal",
-        "confederacio": "CAF",
-        "valor": 135,
-        "accions": [
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Ahmed Fathy",
-                "pais": "Egypt"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 2,
-        "rank_confederacio": 6,
-        "rank_global": 131,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191709.453438,
-      "collage": "collages\\a57802aa-1ef0-4418-bdf5-f230ed55c2bf.webp"
-    },
-    {
-      "id": "c60abb79-bd66-440a-ade6-fb38ee1f8006",
-      "text": "Achraf Hakimi (2nd Morocco) surpasses Ahmed Shobair, Radhi Jaïdi, Didier Drogba, Islam Slimani, Ryan Mendes, Ferjani Sassi and Moses Simon and reaches Mohamed Elneny as 39th CAF, 493rd global player with 106 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Achraf Hakimi",
-        "pais": "Morocco",
-        "confederacio": "CAF",
-        "valor": 106,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Ahmed Shobair",
-                "pais": "Egypt"
-              },
-              {
-                "nom": "Radhi Jaïdi",
-                "pais": "Tunisia"
-              },
-              {
-                "nom": "Didier Drogba",
-                "pais": "Ivory Coast"
-              },
-              {
-                "nom": "Islam Slimani",
-                "pais": "Algeria"
-              },
-              {
-                "nom": "Ryan Mendes",
-                "pais": "Cape Verde"
-              },
-              {
-                "nom": "Ferjani Sassi",
-                "pais": "Tunisia"
-              },
-              {
-                "nom": "Moses Simon",
-                "pais": "Nigeria"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Mohamed Elneny",
-                "pais": "Egypt"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 2,
-        "rank_confederacio": 39,
-        "rank_global": 493,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191709.676575,
-      "collage": "collages\\c60abb79-bd66-440a-ade6-fb38ee1f8006.webp"
-    },
-    {
-      "id": "32347b80-49cf-45c6-9351-c148f8a803e5",
-      "text": "Kalidou Koulibaly (3rd Senegal) surpasses Joseph Musonda and Simon Msuva and reaches Asamoah Gyan as 33rd CAF, 429th global player with 109 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Kalidou Koulibaly",
-        "pais": "Senegal",
-        "confederacio": "CAF",
-        "valor": 109,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Joseph Musonda",
-                "pais": "Zambia"
-              },
-              {
-                "nom": "Simon Msuva",
-                "pais": "Tanzania"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Asamoah Gyan",
-                "pais": "Ghana"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 3,
-        "rank_confederacio": 33,
-        "rank_global": 429,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191771.591289,
-      "collage": "collages\\32347b80-49cf-45c6-9351-c148f8a803e5.webp"
-    },
-    {
-      "id": "35a13240-897d-4e43-ae64-b971748622a2",
-      "text": "Franck Kessié reaches Max Gradel as 3rd Ivory Coast, 27th CAF, 354th global player with 113 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Franck Kessié",
-        "pais": "Ivory Coast",
-        "confederacio": "CAF",
-        "valor": 113,
-        "accions": [
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Max Gradel",
-                "pais": "Ivory Coast"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 3,
-        "rank_confederacio": 27,
-        "rank_global": 354,
-        "ambit": "compatriota"
-      },
-      "ts": 1797191798.276764,
-      "collage": "collages\\35a13240-897d-4e43-ae64-b971748622a2.webp"
-    },
-    {
-      "id": "bd30198d-048a-40f2-90d4-1bbe7fb515e9",
-      "text": "Aïssa Mandi (1st Algeria) surpasses Didier Zokora and reaches Domingues as 11th CAF, 224th global player with 124 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Aïssa Mandi",
-        "pais": "Algeria",
-        "confederacio": "CAF",
-        "valor": 124,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Didier Zokora",
-                "pais": "Ivory Coast"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Domingues",
-                "pais": "Mozambique"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 11,
-        "rank_global": 224,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191825.117342,
-      "collage": "collages\\bd30198d-048a-40f2-90d4-1bbe7fb515e9.webp"
-    },
-    {
-      "id": "403baa5a-e2e4-4b0a-912b-af3297edfc44",
-      "text": "Riyad Mahrez (2nd Algeria) surpasses André Ayew as 17th CAF, 249th global player with 121 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Riyad Mahrez",
-        "pais": "Algeria",
-        "confederacio": "CAF",
-        "valor": 121,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "André Ayew",
-                "pais": "Ghana"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 2,
-        "rank_confederacio": 17,
-        "rank_global": 249,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191825.293286,
-      "collage": "collages\\403baa5a-e2e4-4b0a-912b-af3297edfc44.webp"
-    },
-    {
-      "id": "27a115ff-d999-4d45-8d19-56346a44ec24",
-      "text": "Domingues (1st Mozambique) surpasses Aïssa Mandi and reaches Mohamed Salah as 11th CAF, 215th global player with 125 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Domingues",
-        "pais": "Mozambique",
-        "confederacio": "CAF",
-        "valor": 125,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Aïssa Mandi",
-                "pais": "Algeria"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Mohamed Salah",
-                "pais": "Egypt"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 11,
-        "rank_global": 215,
-        "ambit": "confederacio"
-      },
-      "ts": 1797191913.289246,
-      "collage": "collages\\27a115ff-d999-4d45-8d19-56346a44ec24.webp"
-    },
-    {
-      "id": "b9b8ac0c-b029-48f0-ba63-cb99274bf09d",
-      "text": "Ali Ashfaq (2nd Maldives) surpasses Park Sung-hwa, Mahboub Juma'a, Mohammed Rabia, Andranik Teymourian, Alireza Jahanbakhsh and Sarach Yooyen and reaches Cho Young-jeung, Dusit Chalermsan, Mohamed Omar, Park Ji-sung, Ismail Al-Ajmi, Fahad Awadh, Datsakorn Thonglao, Abdulwahab Al-Safi and Aymen Hussein as 179th AFC, 589th global player with 102 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Ali Ashfaq",
-        "pais": "Maldives",
-        "confederacio": "AFC",
-        "valor": 102,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Park Sung-hwa",
-                "pais": "South Korea"
-              },
-              {
-                "nom": "Mahboub Juma'a",
-                "pais": "Kuwait"
-              },
-              {
-                "nom": "Mohammed Rabia",
-                "pais": "Oman"
-              },
-              {
-                "nom": "Andranik Teymourian",
-                "pais": "Iran"
-              },
-              {
-                "nom": "Alireza Jahanbakhsh",
-                "pais": "Iran"
-              },
-              {
-                "nom": "Sarach Yooyen",
-                "pais": "Thailand"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Cho Young-jeung",
-                "pais": "South Korea"
-              },
-              {
-                "nom": "Dusit Chalermsan",
-                "pais": "Thailand"
-              },
-              {
-                "nom": "Mohamed Omar",
-                "pais": "United Arab Emirates"
-              },
-              {
-                "nom": "Park Ji-sung",
-                "pais": "South Korea"
-              },
-              {
-                "nom": "Ismail Al-Ajmi",
-                "pais": "Oman"
-              },
-              {
-                "nom": "Fahad Awadh",
-                "pais": "Kuwait"
-              },
-              {
-                "nom": "Datsakorn Thonglao",
-                "pais": "Thailand"
-              },
-              {
-                "nom": "Abdulwahab Al-Safi",
-                "pais": "Bahrain"
-              },
-              {
-                "nom": "Aymen Hussein",
-                "pais": "Iraq"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 2,
-        "rank_confederacio": 179,
-        "rank_global": 589,
-        "ambit": "confederacio"
-      },
-      "ts": 1797192560.121996,
-      "collage": "collages\\b9b8ac0c-b029-48f0-ba63-cb99274bf09d.webp"
-    },
-    {
-      "id": "c0af8983-24eb-496f-8229-05c171b82641",
-      "text": "Sarach Yooyen reaches Dusit Chalermsan and Datsakorn Thonglao as 5th Thailand, 179th AFC, 589th global player with 102 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Sarach Yooyen",
-        "pais": "Thailand",
-        "confederacio": "AFC",
-        "valor": 102,
-        "accions": [
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Dusit Chalermsan",
-                "pais": "Thailand"
-              },
-              {
-                "nom": "Datsakorn Thonglao",
-                "pais": "Thailand"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 5,
-        "rank_confederacio": 179,
-        "rank_global": 589,
-        "ambit": "compatriota"
-      },
-      "ts": 1797192616.519397,
-      "collage": "collages\\c0af8983-24eb-496f-8229-05c171b82641.webp"
-    },
-    {
-      "id": "187dc394-e8b3-4109-a7a4-ca102f767752",
-      "text": "Hariss Harun (1st Singapore) reaches Adnan Al-Talyani, Salman Isa and Mohamed Husain as 10th AFC, 28th global player with 161 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Hariss Harun",
-        "pais": "Singapore",
-        "confederacio": "AFC",
-        "valor": 161,
-        "accions": [
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Adnan Al-Talyani",
-                "pais": "United Arab Emirates"
-              },
-              {
-                "nom": "Salman Isa",
-                "pais": "Bahrain"
-              },
-              {
-                "nom": "Mohamed Husain",
-                "pais": "Bahrain"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 10,
-        "rank_global": 28,
-        "ambit": "confederacio"
-      },
-      "ts": 1797192717.112809,
-      "collage": "collages\\187dc394-e8b3-4109-a7a4-ca102f767752.webp"
-    },
-    {
-      "id": "aa509176-11d2-4185-9445-4108a4fdbe14",
-      "text": "Safuwan Baharudin surpasses Khairul Amri as 5th Singapore, 39th AFC, 110th global player with 137 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Safuwan Baharudin",
-        "pais": "Singapore",
-        "confederacio": "AFC",
-        "valor": 137,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Khairul Amri",
-                "pais": "Singapore"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 5,
-        "rank_confederacio": 39,
-        "rank_global": 110,
-        "ambit": "compatriota"
-      },
-      "ts": 1797192717.27292,
-      "collage": "collages\\aa509176-11d2-4185-9445-4108a4fdbe14.webp"
-    },
-    {
-      "id": "542ff7a5-1d17-4af5-9a5d-d811f850187a",
-      "text": "Aymen Hussein reaches Emad Mohammed as 9th Iraq, 175th AFC, 563rd global player with 103 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Aymen Hussein",
-        "pais": "Iraq",
-        "confederacio": "AFC",
-        "valor": 103,
-        "accions": [
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Emad Mohammed",
-                "pais": "Iraq"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 9,
-        "rank_confederacio": 175,
-        "rank_global": 563,
-        "ambit": "compatriota"
-      },
-      "ts": 1797193661.028732,
-      "collage": "collages\\542ff7a5-1d17-4af5-9a5d-d811f850187a.webp"
-    },
-    {
-      "id": "98777e5a-b229-437d-a8b3-0a1a915c412b",
-      "text": "Mathew Ryan (3rd Australia) surpasses Abdul Kadir, Khamis Al-Dosari, Ignatiy Nesterov, Karim Ansarifard and Jameel Al-Yahmadi and reaches Hao Haidong, Mubarak Mustafa, Walid Abbas, Jalal Hassan and Tarek Salman as 156th AFC, 493rd global player with 106 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Mathew Ryan",
-        "pais": "Australia",
-        "confederacio": "AFC",
-        "valor": 106,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Abdul Kadir",
-                "pais": "Indonesia"
-              },
-              {
-                "nom": "Khamis Al-Dosari",
-                "pais": "Saudi Arabia"
-              },
-              {
-                "nom": "Ignatiy Nesterov",
-                "pais": "Uzbekistan"
-              },
-              {
-                "nom": "Karim Ansarifard",
-                "pais": "Iran"
-              },
-              {
-                "nom": "Jameel Al-Yahmadi",
-                "pais": "Oman"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Hao Haidong",
-                "pais": "China"
-              },
-              {
-                "nom": "Mubarak Mustafa",
-                "pais": "Qatar"
-              },
-              {
-                "nom": "Walid Abbas",
-                "pais": "United Arab Emirates"
-              },
-              {
-                "nom": "Jalal Hassan",
-                "pais": "Iraq"
-              },
-              {
-                "nom": "Tarek Salman",
-                "pais": "Qatar"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 3,
-        "rank_confederacio": 156,
-        "rank_global": 493,
-        "ambit": "confederacio"
-      },
-      "ts": 1797193731.845974,
-      "collage": "collages\\98777e5a-b229-437d-a8b3-0a1a915c412b.webp"
-    },
-    {
-      "id": "71d7cb10-a226-468b-8854-e4314b00ef23",
-      "text": "Nicolas Hasler (3rd Liechtenstein) surpasses Björn Nordqvist, Kristen Viikmäe, Stipe Pletikosa, Steven Gerrard, Xabi Alonso, Raio Piiroja, Dmitri Kruglov, Sergei Zenjov, Toni Kroos and Piotr Zieliński and reaches Gheorghe Popescu, David Beckham, Andrejs Rubins, Miralem Pjanić and Thibaut Courtois as 111th UEFA, 319th global player with 115 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Nicolas Hasler",
-        "pais": "Liechtenstein",
-        "confederacio": "UEFA",
-        "valor": 115,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Björn Nordqvist",
-                "pais": "Sweden"
-              },
-              {
-                "nom": "Kristen Viikmäe",
-                "pais": "Estonia"
-              },
-              {
-                "nom": "Stipe Pletikosa",
-                "pais": "Croatia"
-              },
-              {
-                "nom": "Steven Gerrard",
-                "pais": "England"
-              },
-              {
-                "nom": "Xabi Alonso",
-                "pais": "Spain"
-              },
-              {
-                "nom": "Raio Piiroja",
-                "pais": "Estonia"
-              },
-              {
-                "nom": "Dmitri Kruglov",
-                "pais": "Estonia"
-              },
-              {
-                "nom": "Sergei Zenjov",
-                "pais": "Estonia"
-              },
-              {
-                "nom": "Toni Kroos",
-                "pais": "Germany"
-              },
-              {
-                "nom": "Piotr Zieliński",
-                "pais": "Poland"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Gheorghe Popescu",
-                "pais": "Romania"
-              },
-              {
-                "nom": "David Beckham",
-                "pais": "England"
-              },
-              {
-                "nom": "Andrejs Rubins",
-                "pais": "Latvia"
-              },
-              {
-                "nom": "Miralem Pjanić",
-                "pais": "Bosnia and Herzegovina"
-              },
-              {
-                "nom": "Thibaut Courtois",
-                "pais": "Belgium"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 3,
-        "rank_confederacio": 111,
-        "rank_global": 319,
-        "ambit": "confederacio"
-      },
-      "ts": 1797193888.732891,
-      "collage": "collages\\71d7cb10-a226-468b-8854-e4314b00ef23.webp"
-    },
-    {
-      "id": "ddf7dd82-52ab-4dbe-a652-fb6bc0f1603b",
-      "text": "Salomón Rondón (3rd Venezuela) surpasses Walter Ayoví as 31st CONMEBOL, 233rd global player with 123 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Salomón Rondón",
-        "pais": "Venezuela",
-        "confederacio": "CONMEBOL",
-        "valor": 123,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Walter Ayoví",
-                "pais": "Ecuador"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 3,
-        "rank_confederacio": 31,
-        "rank_global": 233,
-        "ambit": "confederacio"
-      },
-      "ts": 1797194016.860638,
-      "collage": "collages\\ddf7dd82-52ab-4dbe-a652-fb6bc0f1603b.webp"
-    },
-    {
-      "id": "6c988d6c-f3dd-4525-9e96-71eb4cd2f1ae",
-      "text": "Ryan Mendes (1st Cape Verde) surpasses Ahmed Shobair, Radhi Jaïdi, Didier Drogba, Islam Slimani, Ferjani Sassi and Moses Simon and reaches Mohamed Elneny and Achraf Hakimi as 39th CAF, 493rd global player with 106 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Ryan Mendes",
-        "pais": "Cape Verde",
-        "confederacio": "CAF",
-        "valor": 106,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Ahmed Shobair",
-                "pais": "Egypt"
-              },
-              {
-                "nom": "Radhi Jaïdi",
-                "pais": "Tunisia"
-              },
-              {
-                "nom": "Didier Drogba",
-                "pais": "Ivory Coast"
-              },
-              {
-                "nom": "Islam Slimani",
-                "pais": "Algeria"
-              },
-              {
-                "nom": "Ferjani Sassi",
-                "pais": "Tunisia"
-              },
-              {
-                "nom": "Moses Simon",
-                "pais": "Nigeria"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Mohamed Elneny",
-                "pais": "Egypt"
-              },
-              {
-                "nom": "Achraf Hakimi",
-                "pais": "Morocco"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 39,
-        "rank_global": 493,
-        "ambit": "confederacio"
-      },
-      "ts": 1797194101.619796,
-      "collage": "collages\\6c988d6c-f3dd-4525-9e96-71eb4cd2f1ae.webp"
-    },
-    {
-      "id": "c5549208-81bd-49e4-8932-6a2418ac2337",
-      "text": "Yousef Nasser reaches Waleed Ali as 2nd Kuwait, 41st AFC, 122nd global player with 136 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Yousef Nasser",
-        "pais": "Kuwait",
-        "confederacio": "AFC",
-        "valor": 136,
-        "accions": [
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Waleed Ali",
-                "pais": "Kuwait"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 2,
-        "rank_confederacio": 41,
-        "rank_global": 122,
-        "ambit": "compatriota"
-      },
-      "ts": 1797194287.418119,
-      "collage": "collages\\c5549208-81bd-49e4-8932-6a2418ac2337.webp"
-    },
-    {
-      "id": "51931c7b-b316-436d-884b-08f174faabc4",
-      "text": "Theerathon Bunmathan (4th Thailand) surpasses Fan Zhiyi, Maher Al-Sayed, Odil Ahmedov and Anas Bani Yaseen and reaches Wael Sulaiman, Nohair Al-Shammari and Hassan Abdel-Fattah as 141st AFC, 429th global player with 109 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Theerathon Bunmathan",
-        "pais": "Thailand",
-        "confederacio": "AFC",
-        "valor": 109,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Fan Zhiyi",
-                "pais": "China"
-              },
-              {
-                "nom": "Maher Al-Sayed",
-                "pais": "Syria"
-              },
-              {
-                "nom": "Odil Ahmedov",
-                "pais": "Uzbekistan"
-              },
-              {
-                "nom": "Anas Bani Yaseen",
-                "pais": "Jordan"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Wael Sulaiman",
-                "pais": "Kuwait"
-              },
-              {
-                "nom": "Nohair Al-Shammari",
-                "pais": "Kuwait"
-              },
-              {
-                "nom": "Hassan Abdel-Fattah",
-                "pais": "Jordan"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 4,
-        "rank_confederacio": 141,
-        "rank_global": 429,
-        "ambit": "confederacio"
-      },
-      "ts": 1797194417.691454,
-      "collage": "collages\\51931c7b-b316-436d-884b-08f174faabc4.webp"
-    },
-    {
-      "id": "4cced4be-b85e-49fd-8f9b-e25f667a29ab",
-      "text": "Tarek Salman surpasses Mubarak Mustafa as 12th Qatar, 149th AFC, 473rd global player with 107 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Tarek Salman",
-        "pais": "Qatar",
-        "confederacio": "AFC",
-        "valor": 107,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Mubarak Mustafa",
-                "pais": "Qatar"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 12,
-        "rank_confederacio": 149,
-        "rank_global": 473,
-        "ambit": "compatriota"
-      },
-      "ts": 1797194588.012039,
-      "collage": "collages\\4cced4be-b85e-49fd-8f9b-e25f667a29ab.webp"
-    },
-    {
-      "id": "163fd8ea-0b0d-412c-b438-a3c4dcf5c3c8",
-      "text": "Karim Boudiaf surpasses Abdulaziz Hatem and Abdelkarim Hassan and reaches Boualem Khoukhi as 3rd Qatar, 39th AFC, 110th global player with 137 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Karim Boudiaf",
-        "pais": "Qatar",
-        "confederacio": "AFC",
-        "valor": 137,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Abdulaziz Hatem",
-                "pais": "Qatar"
-              },
-              {
-                "nom": "Abdelkarim Hassan",
-                "pais": "Qatar"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Boualem Khoukhi",
-                "pais": "Qatar"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 3,
-        "rank_confederacio": 39,
-        "rank_global": 110,
-        "ambit": "compatriota"
-      },
-      "ts": 1797194588.20955,
-      "collage": "collages\\163fd8ea-0b0d-412c-b438-a3c4dcf5c3c8.webp"
-    },
-    {
-      "id": "19064f76-3522-4970-8655-dd683d6a79c6",
-      "text": "Akram Afif (2nd Qatar) surpasses Baihakki Khaizan and Baha' Abdel-Rahman and reaches Shahril Ishak as 27th AFC, 73rd global player with 145 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Akram Afif",
-        "pais": "Qatar",
-        "confederacio": "AFC",
-        "valor": 145,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Baihakki Khaizan",
-                "pais": "Singapore"
-              },
-              {
-                "nom": "Baha' Abdel-Rahman",
-                "pais": "Jordan"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Shahril Ishak",
-                "pais": "Singapore"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 2,
-        "rank_confederacio": 27,
-        "rank_global": 73,
-        "ambit": "confederacio"
-      },
-      "ts": 1797194588.38324,
-      "collage": "collages\\19064f76-3522-4970-8655-dd683d6a79c6.webp"
-    },
-    {
-      "id": "03ccc217-4bca-45f5-aef4-fe00a394b261",
-      "text": "Son Heung-min (1st South Korea) reaches Sami Al-Jaber as 15th AFC, 40th global player with 156 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Son Heung-min",
-        "pais": "South Korea",
-        "confederacio": "AFC",
-        "valor": 156,
-        "accions": [
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Sami Al-Jaber",
-                "pais": "Saudi Arabia"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 1,
-        "rank_confederacio": 15,
-        "rank_global": 40,
-        "ambit": "confederacio"
-      },
-      "ts": 1797194588.583372,
-      "collage": "collages\\03ccc217-4bca-45f5-aef4-fe00a394b261.webp"
-    },
-    {
-      "id": "2c32611f-7136-4033-a1f6-3f83a592586a",
-      "text": "Abdulaziz Hatem surpasses Abdelkarim Hassan and reaches Boualem Khoukhi and Karim Boudiaf as 3rd Qatar, 39th AFC, 110th global player with 137 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Abdulaziz Hatem",
-        "pais": "Qatar",
-        "confederacio": "AFC",
-        "valor": 137,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Abdelkarim Hassan",
-                "pais": "Qatar"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Boualem Khoukhi",
-                "pais": "Qatar"
-              },
-              {
-                "nom": "Karim Boudiaf",
-                "pais": "Qatar"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 3,
-        "rank_confederacio": 39,
-        "rank_global": 110,
-        "ambit": "compatriota"
-      },
-      "ts": 1797194588.952737,
-      "collage": "collages\\2c32611f-7136-4033-a1f6-3f83a592586a.webp"
-    },
-    {
-      "id": "182e250f-048c-4d05-87fe-09fbf240a082",
-      "text": "Boualem Khoukhi surpasses Abdulaziz Hatem and Karim Boudiaf as 3rd Qatar, 36th AFC, 104th global player with 138 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Boualem Khoukhi",
-        "pais": "Qatar",
-        "confederacio": "AFC",
-        "valor": 138,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Abdulaziz Hatem",
-                "pais": "Qatar"
-              },
-              {
-                "nom": "Karim Boudiaf",
-                "pais": "Qatar"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 3,
-        "rank_confederacio": 36,
-        "rank_global": 104,
-        "ambit": "compatriota"
-      },
-      "ts": 1797194589.135203,
-      "collage": "collages\\182e250f-048c-4d05-87fe-09fbf240a082.webp"
-    },
-    {
-      "id": "ea192213-ff60-461a-97f8-0dd37288c8bd",
-      "text": "Almoez Ali (7th Qatar) surpasses Hassan Mudhafar, Bashar Abdullah, Taisir Al-Jassim and Waleed Al-Hayam as 48th AFC, 131st global player with 135 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Almoez Ali",
-        "pais": "Qatar",
-        "confederacio": "AFC",
-        "valor": 135,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Hassan Mudhafar",
-                "pais": "Oman"
-              },
-              {
-                "nom": "Bashar Abdullah",
-                "pais": "Kuwait"
-              },
-              {
-                "nom": "Taisir Al-Jassim",
-                "pais": "Saudi Arabia"
-              },
-              {
-                "nom": "Waleed Al-Hayam",
-                "pais": "Bahrain"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 7,
-        "rank_confederacio": 48,
-        "rank_global": 131,
-        "ambit": "confederacio"
-      },
-      "ts": 1797194589.314425,
-      "collage": "collages\\ea192213-ff60-461a-97f8-0dd37288c8bd.webp"
-    },
-    {
-      "id": "a5d9ac9f-59f5-484a-a354-4813ceb15c46",
-      "text": "Lee Jae-sung surpasses Ki Sung-yueng and reaches Kim Young-gwon as 8th South Korea, 116th AFC, 354th global player with 113 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Lee Jae-sung",
-        "pais": "South Korea",
-        "confederacio": "AFC",
-        "valor": 113,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Ki Sung-yueng",
-                "pais": "South Korea"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Kim Young-gwon",
-                "pais": "South Korea"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 8,
-        "rank_confederacio": 116,
-        "rank_global": 354,
-        "ambit": "compatriota"
-      },
-      "ts": 1797194589.498999,
-      "collage": "collages\\a5d9ac9f-59f5-484a-a354-4813ceb15c46.webp"
-    },
-    {
-      "id": "f196faab-129b-4402-ac9c-f3484b0064ef",
-      "text": "Ali Madan surpasses Husain Ali as 12th Bahrain, 86th AFC, 278th global player with 118 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Ali Madan",
-        "pais": "Bahrain",
-        "confederacio": "AFC",
-        "valor": 118,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Husain Ali",
-                "pais": "Bahrain"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 12,
-        "rank_confederacio": 86,
-        "rank_global": 278,
-        "ambit": "compatriota"
-      },
-      "ts": 1797194663.903022,
-      "collage": "collages\\f196faab-129b-4402-ac9c-f3484b0064ef.webp"
-    },
-    {
-      "id": "5da458dc-272f-4412-9588-c5861a042169",
-      "text": "Sayed Dhiya Saeed (5th Bahrain) reaches Abdullah Zubromawi and Amer Deeb as 31st AFC, 87th global player with 142 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Sayed Dhiya Saeed",
-        "pais": "Bahrain",
-        "confederacio": "AFC",
-        "valor": 142,
-        "accions": [
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Abdullah Zubromawi",
-                "pais": "Saudi Arabia"
-              },
-              {
-                "nom": "Amer Deeb",
-                "pais": "Jordan"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 5,
-        "rank_confederacio": 31,
-        "rank_global": 87,
-        "ambit": "confederacio"
-      },
-      "ts": 1797194664.263939,
-      "collage": "collages\\5da458dc-272f-4412-9588-c5861a042169.webp"
-    },
-    {
-      "id": "c7b1cc43-8c4c-4033-afb8-a2dd749b9af7",
-      "text": "Khalid Eisa (13th United Arab Emirates) surpasses Santokh Singh, Nazri Nasir, Hani Al-Dhabit, Noor Sabri, Abdulaziz Al-Muqbali and Rohit Chand and reaches Park Sung-hwa, Mahboub Juma'a, Mohammed Rabia, Andranik Teymourian and Alireza Jahanbakhsh as 188th AFC, 626th global player with 101 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Khalid Eisa",
-        "pais": "United Arab Emirates",
-        "confederacio": "AFC",
-        "valor": 101,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Santokh Singh",
-                "pais": "Malaysia"
-              },
-              {
-                "nom": "Nazri Nasir",
-                "pais": "Singapore"
-              },
-              {
-                "nom": "Hani Al-Dhabit",
-                "pais": "Oman"
-              },
-              {
-                "nom": "Noor Sabri",
-                "pais": "Iraq"
-              },
-              {
-                "nom": "Abdulaziz Al-Muqbali",
-                "pais": "Oman"
-              },
-              {
-                "nom": "Rohit Chand",
-                "pais": "Nepal"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Park Sung-hwa",
-                "pais": "South Korea"
-              },
-              {
-                "nom": "Mahboub Juma'a",
-                "pais": "Kuwait"
-              },
-              {
-                "nom": "Mohammed Rabia",
-                "pais": "Oman"
-              },
-              {
-                "nom": "Andranik Teymourian",
-                "pais": "Iran"
-              },
-              {
-                "nom": "Alireza Jahanbakhsh",
-                "pais": "Iran"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 13,
-        "rank_confederacio": 188,
-        "rank_global": 626,
-        "ambit": "confederacio"
-      },
-      "ts": 1797194751.77548,
-      "collage": "collages\\c7b1cc43-8c4c-4033-afb8-a2dd749b9af7.webp"
-    },
-    {
-      "id": "42f5711a-51df-49cc-b615-438af369686d",
-      "text": "Pedro Miguel (9th Qatar) surpasses Mohammad Al-Shalhoub, Ri Myong-guk, Ahmed Ibrahim Khalaf and Ali Madan and reaches Talal Yousef, Timur Kapadze, Shinji Okazaki and Odai Al-Saify as 82nd AFC, 270th global player with 119 international caps.",
-      "dades": {
-        "categoria": "Partits",
-        "jugador": "Pedro Miguel",
-        "pais": "Qatar",
-        "confederacio": "AFC",
-        "valor": 119,
-        "accions": [
-          {
-            "verb": "surpasses",
-            "jugadors": [
-              {
-                "nom": "Mohammad Al-Shalhoub",
-                "pais": "Saudi Arabia"
-              },
-              {
-                "nom": "Ri Myong-guk",
-                "pais": "North Korea"
-              },
-              {
-                "nom": "Ahmed Ibrahim Khalaf",
-                "pais": "Iraq"
-              },
-              {
-                "nom": "Ali Madan",
-                "pais": "Bahrain"
-              }
-            ]
-          },
-          {
-            "verb": "reaches",
-            "jugadors": [
-              {
-                "nom": "Talal Yousef",
-                "pais": "Bahrain"
-              },
-              {
-                "nom": "Timur Kapadze",
-                "pais": "Uzbekistan"
-              },
-              {
-                "nom": "Shinji Okazaki",
-                "pais": "Japan"
-              },
-              {
-                "nom": "Odai Al-Saify",
-                "pais": "Jordan"
-              }
-            ]
-          }
-        ],
-        "rank_nacional": 9,
-        "rank_confederacio": 82,
-        "rank_global": 270,
-        "ambit": "confederacio"
-      },
-      "ts": 1797194779.45228,
-      "collage": "collages\\42f5711a-51df-49cc-b615-438af369686d.webp"
     }
   ],
   "baseline": {
@@ -16037,12 +14096,11 @@
         "alias": "Celso Borges",
         "pais": "Costa Rica",
         "confederacio": "CONCACAF",
-        "valor": 169,
+        "valor": 168,
         "inici": "2008",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Iván Hurtado": {
         "alias": "Iván Hurtado",
@@ -16198,12 +14256,11 @@
         "alias": "Hariss Harun",
         "pais": "Singapore",
         "confederacio": "AFC",
-        "valor": 161,
+        "valor": 160,
         "inici": "2007",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Essam El-Hadary": {
         "alias": "Essam El-Hadary",
@@ -16279,12 +14336,11 @@
         "alias": "Son Heung-min",
         "pais": "South Korea",
         "confederacio": "AFC",
-        "valor": 156,
+        "valor": 155,
         "inici": "2010",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Guillermo Ochoa": {
         "alias": "Guillermo Ochoa",
@@ -16640,12 +14696,11 @@
         "alias": "Akram Afif",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 145,
+        "valor": 144,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Mauricio Isla": {
         "alias": "Mauricio Isla",
@@ -16691,12 +14746,11 @@
         "alias": "Idrissa Gueye",
         "pais": "Senegal",
         "confederacio": "CAF",
-        "valor": 144,
+        "valor": 143,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-10-04",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-10-04"
       },
       "Thomas Ravelli": {
         "alias": "Thomas Ravelli",
@@ -16812,12 +14866,11 @@
         "alias": "Sayed Dhiya Saeed",
         "pais": "Bahrain",
         "confederacio": "AFC",
-        "valor": 142,
+        "valor": 141,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Pepe": {
         "alias": "Pepe",
@@ -17013,12 +15066,11 @@
         "alias": "Boualem Khoukhi",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 138,
+        "valor": 137,
         "inici": "2013",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Miroslav Klose": {
         "alias": "Miroslav Klose",
@@ -17104,23 +15156,21 @@
         "alias": "Safuwan Baharudin",
         "pais": "Singapore",
         "confederacio": "AFC",
-        "valor": 137,
+        "valor": 136,
         "inici": "2010",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Karim Boudiaf": {
         "alias": "Karim Boudiaf",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 137,
+        "valor": 136,
         "inici": "2013",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Fabio Cannavaro": {
         "alias": "Fabio Cannavaro",
@@ -17156,12 +15206,11 @@
         "alias": "Abdulaziz Hatem",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 137,
+        "valor": 136,
         "inici": "2009",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Ismail Matar": {
         "alias": "Ismail Matar",
@@ -17187,12 +15236,11 @@
         "alias": "Romelu Lukaku",
         "pais": "Belgium",
         "confederacio": "UEFA",
-        "valor": 136,
+        "valor": 135,
         "inici": "2010",
         "final": "2026",
         "actiu": false,
-        "ultim_partit": "2026-10-05",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-10-05"
       },
       "Noel Valladares": {
         "alias": "Noel Valladares",
@@ -17208,12 +15256,11 @@
         "alias": "Yousef Nasser",
         "pais": "Kuwait",
         "confederacio": "AFC",
-        "valor": 136,
+        "valor": 135,
         "inici": "2009",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-09-29",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-09-29"
       },
       "Bashar Abdullah": {
         "alias": "Bashar Abdullah",
@@ -17249,12 +15296,11 @@
         "alias": "Almoez Ali",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 135,
+        "valor": 134,
         "inici": "2013",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Taisir Al-Jassim": {
         "alias": "Taisir Al-Jassim",
@@ -17290,12 +15336,11 @@
         "alias": "Sadio Mané",
         "pais": "Senegal",
         "confederacio": "CAF",
-        "valor": 135,
+        "valor": 134,
         "inici": "2012",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-07-01",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-07-01"
       },
       "Hassan Mudhafar": {
         "alias": "Hassan Mudhafar",
@@ -17721,12 +15766,11 @@
         "alias": "Laurent Jans",
         "pais": "Luxembourg",
         "confederacio": "UEFA",
-        "valor": 129,
+        "valor": 128,
         "inici": "2012",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-16",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-16"
       },
       "Luis Marín": {
         "alias": "Luis Marín",
@@ -17742,12 +15786,11 @@
         "alias": "Keylor Navas",
         "pais": "Costa Rica",
         "confederacio": "CONCACAF",
-        "valor": 129,
+        "valor": 128,
         "inici": "2008",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-10-04",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-10-04"
       },
       "Manuel Neuer": {
         "alias": "Manuel Neuer",
@@ -18143,12 +16186,11 @@
         "alias": "Domingues",
         "pais": "Mozambique",
         "confederacio": "CAF",
-        "valor": 125,
+        "valor": 124,
         "inici": "2004",
         "final": "2026",
         "actiu": false,
-        "ultim_partit": "2026-01-05",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-01-05"
       },
       "Gheorghe Hagi": {
         "alias": "Gheorghe Hagi",
@@ -18174,12 +16216,11 @@
         "alias": "Mohamed Salah",
         "pais": "Egypt",
         "confederacio": "CAF",
-        "valor": 125,
+        "valor": 124,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Carlos Salcido": {
         "alias": "Carlos Salcido",
@@ -18255,12 +16296,11 @@
         "alias": "Aïssa Mandi",
         "pais": "Algeria",
         "confederacio": "CAF",
-        "valor": 124,
+        "valor": 123,
         "inici": "2014",
         "final": "2026",
         "actiu": false,
-        "ultim_partit": "2026-07-02",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-07-02"
       },
       "Blas Pérez": {
         "alias": "Blas Pérez",
@@ -18346,12 +16386,11 @@
         "alias": "Salomón Rondón",
         "pais": "Venezuela",
         "confederacio": "CONMEBOL",
-        "valor": 123,
+        "valor": 122,
         "inici": "2008",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-03-30",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-03-30"
       },
       "Kolo Touré": {
         "alias": "Kolo Touré",
@@ -18407,12 +16446,11 @@
         "alias": "Francisco Calvo",
         "pais": "Costa Rica",
         "confederacio": "CONCACAF",
-        "valor": 122,
+        "valor": 121,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Tim Howard": {
         "alias": "Tim Howard",
@@ -18488,12 +16526,11 @@
         "alias": "Riyad Mahrez",
         "pais": "Algeria",
         "confederacio": "CAF",
-        "valor": 121,
+        "valor": 120,
         "inici": "2014",
         "final": "2026",
         "actiu": false,
-        "ultim_partit": "2026-07-02",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-07-02"
       },
       "Mart Poom": {
         "alias": "Mart Poom",
@@ -18759,12 +16796,11 @@
         "alias": "Pedro Miguel",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 119,
+        "valor": 118,
         "inici": "2016",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-10-03",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-10-03"
       },
       "Karel Poborský": {
         "alias": "Karel Poborský",
@@ -18860,12 +16896,11 @@
         "alias": "Ali Madan",
         "pais": "Bahrain",
         "confederacio": "AFC",
-        "valor": 118,
+        "valor": 117,
         "inici": "2016",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Olof Mellberg": {
         "alias": "Olof Mellberg",
@@ -19271,12 +17306,11 @@
         "alias": "Nicolas Hasler",
         "pais": "Liechtenstein",
         "confederacio": "UEFA",
-        "valor": 115,
+        "valor": 114,
         "inici": "2010",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-10-01",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-10-01"
       },
       "Jalal Hosseini": {
         "alias": "Jalal Hosseini",
@@ -19362,12 +17396,11 @@
         "alias": "Josué Quijano",
         "pais": "Nicaragua",
         "confederacio": "CONCACAF",
-        "valor": 115,
+        "valor": 114,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Ali Rehema": {
         "alias": "Ali Rehema",
@@ -19683,23 +17716,21 @@
         "alias": "Lee Jae-sung",
         "pais": "South Korea",
         "confederacio": "AFC",
-        "valor": 113,
+        "valor": 112,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Franck Kessié": {
         "alias": "Franck Kessié",
         "pais": "Ivory Coast",
         "confederacio": "CAF",
-        "valor": 113,
+        "valor": 112,
         "inici": "2014",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Juraj Kucka": {
         "alias": "Juraj Kucka",
@@ -20435,12 +18466,11 @@
         "alias": "Theerathon Bunmathan",
         "pais": "Thailand",
         "confederacio": "AFC",
-        "valor": 109,
+        "valor": 108,
         "inici": "2010",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Tim Cahill": {
         "alias": "Tim Cahill",
@@ -20496,12 +18526,11 @@
         "alias": "Kalidou Koulibaly",
         "pais": "Senegal",
         "confederacio": "CAF",
-        "valor": 109,
+        "valor": 108,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-12",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-12"
       },
       "Stephan Lichtsteiner": {
         "alias": "Stephan Lichtsteiner",
@@ -20627,12 +18656,11 @@
         "alias": "Juan Barrera",
         "pais": "Nicaragua",
         "confederacio": "CONCACAF",
-        "valor": 108,
+        "valor": 107,
         "inici": "2009",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Ashley Cole": {
         "alias": "Ashley Cole",
@@ -20728,12 +18756,11 @@
         "alias": "Simon Msuva",
         "pais": "Tanzania",
         "confederacio": "CAF",
-        "valor": 108,
+        "valor": 107,
         "inici": "2012",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Jamal Mubarak": {
         "alias": "Jamal Mubarak",
@@ -20769,12 +18796,11 @@
         "alias": "Moisés San Nicolás",
         "pais": "Andorra",
         "confederacio": "UEFA",
-        "valor": 108,
+        "valor": 107,
         "inici": "2012",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-16",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-16"
       },
       "Kim Tae-young": {
         "alias": "Kim Tae-young",
@@ -20960,12 +18986,11 @@
         "alias": "Tarek Salman",
         "pais": "Qatar",
         "confederacio": "AFC",
-        "valor": 107,
+        "valor": 106,
         "inici": "2017",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Diego Simeone": {
         "alias": "Diego Simeone",
@@ -21051,12 +19076,11 @@
         "alias": "Achraf Hakimi",
         "pais": "Morocco",
         "confederacio": "CAF",
-        "valor": 106,
+        "valor": 105,
         "inici": "2016",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Héctor Herrera": {
         "alias": "Héctor Herrera",
@@ -21162,12 +19186,11 @@
         "alias": "Ryan Mendes",
         "pais": "Cape Verde",
         "confederacio": "CAF",
-        "valor": 106,
+        "valor": 105,
         "inici": "2010",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Ignatiy Nesterov": {
         "alias": "Ignatiy Nesterov",
@@ -21203,12 +19226,11 @@
         "alias": "Mathew Ryan",
         "pais": "Australia",
         "confederacio": "AFC",
-        "valor": 106,
+        "valor": 105,
         "inici": "2012",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-07-03",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-07-03"
       },
       "Ahmed Shobair": {
         "alias": "Ahmed Shobair",
@@ -21464,23 +19486,21 @@
         "alias": "Ferjani Sassi",
         "pais": "Tunisia",
         "confederacio": "CAF",
-        "valor": 105,
+        "valor": 104,
         "inici": "2013",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Moses Simon": {
         "alias": "Moses Simon",
         "pais": "Nigeria",
         "confederacio": "CAF",
-        "valor": 105,
+        "valor": 104,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Martin Škrtel": {
         "alias": "Martin Škrtel",
@@ -21666,12 +19686,11 @@
         "alias": "Alex Iwobi",
         "pais": "Nigeria",
         "confederacio": "CAF",
-        "valor": 104,
+        "valor": 103,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Michael Laudrup": {
         "alias": "Michael Laudrup",
@@ -21897,12 +19916,11 @@
         "alias": "Aymen Hussein",
         "pais": "Iraq",
         "confederacio": "AFC",
-        "valor": 103,
+        "valor": 102,
         "inici": "2015",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Park Ji-sung": {
         "alias": "Park Ji-sung",
@@ -21998,12 +20016,11 @@
         "alias": "Michael Amir Murillo",
         "pais": "Panama",
         "confederacio": "CONCACAF",
-        "valor": 103,
+        "valor": 102,
         "inici": "2016",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-15",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-15"
       },
       "Mario Mutsch": {
         "alias": "Mario Mutsch",
@@ -22109,12 +20126,11 @@
         "alias": "Trézéguet",
         "pais": "Egypt",
         "confederacio": "CAF",
-        "valor": 103,
+        "valor": 102,
         "inici": "2014",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Robin van Persie": {
         "alias": "Robin van Persie",
@@ -22180,12 +20196,11 @@
         "alias": "Ali Ashfaq",
         "pais": "Maldives",
         "confederacio": "AFC",
-        "valor": 102,
+        "valor": 101,
         "inici": "2003",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-06-04",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-06-04"
       },
       "Emre Belözoğlu": {
         "alias": "Emre Belözoğlu",
@@ -22531,12 +20546,11 @@
         "alias": "Sarach Yooyen",
         "pais": "Thailand",
         "confederacio": "AFC",
-        "valor": 102,
+        "valor": 101,
         "inici": "2013",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Mohamed Aboutrika": {
         "alias": "Mohamed Aboutrika",
@@ -22682,12 +20696,11 @@
         "alias": "Khalid Eisa",
         "pais": "United Arab Emirates",
         "confederacio": "AFC",
-        "valor": 101,
+        "valor": 100,
         "inici": "2011",
         "final": "2026",
         "actiu": true,
-        "ultim_partit": "2026-11-17",
-        "ultim_cap": "2026-12-13"
+        "ultim_partit": "2026-11-17"
       },
       "Alexandru Epureanu": {
         "alias": "Alexandru Epureanu",
